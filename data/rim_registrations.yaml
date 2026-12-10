@@ -1,0 +1,27 @@
+# Regulatory Information Management (RIM) extract - registrations per market.
+# FICTITIOUS numbers (synthetic demo data). Notified body "0000" and the JP approval number do not exist.
+record_id: RIM-PF-PTCA-RX-2026-11
+product_family_id: PF-PTCA-RX
+EU:
+  regulation: Regulation (EU) 2017/745 (MDR)
+  risk_class: III
+  classification_rule: MDR Annex VIII, Rule 6
+  notified_body_number: "0000"
+  notified_body_note: fictitious notified-body number for the PoC
+  certificate: CERT-0000-PTCA-RX (fictitious)
+  basic_udi_di: 0614141PTCARX01 (fictitious)
+  importer_details_on_manufacturer_label: false
+  importer_labeling: "EU importer applies its own name and address (sticker or accompanying document, MDR Art. 13(3)) under quality agreement QA-EU-IMP-001 (fictitious)"
+  member_state_languages_note: "EN/DE/FR/IT/ES cover only Member States that accept these languages (simplification; MDR Art. 10(11) is per Member State)"
+US:
+  regulator: FDA
+  prescription_device: true
+  udi_database: GUDID
+JP:
+  law: PMD Act (Act on Pharmaceuticals and Medical Devices)
+  classification: highly controlled medical device (class IV)
+  classification_ja: 高度管理医療機器
+  approval_number: "30800BZX00000000"
+  approval_note: fictitious approval number for the PoC
+  sales_name_ja: メドテック PTCA バルーンカテーテル
+  sales_name_en: Medtec PTCA Balloon Catheter

@@ -1,0 +1,73 @@
+# LabelTwin termbase - approved term per language plus known non-approved variants.
+# Synthetic demo data; demo translations - linguist approval required in production.
+meta:
+  termbase_id: TB-MTC-001
+  version: 1.0.0
+  effective_from: "2026-01-15"
+terms:
+  TB-001:
+    concept: balloon catheter
+    approved: {en: "balloon catheter", de: "Ballonkatheter", fr: "cathéter à ballonnet", it: "catetere a palloncino", es: "catéter balón", ja: "バルーンカテーテル"}
+    forbidden:
+      en: ["baloon catheter", "balloon-catheter"]
+      de: ["Ballon-Katheter", "Ballonkateter"]
+      fr: ["cathéter ballon", "sonde à ballonnet"]
+      it: ["catetere a pallone", "catetere con palloncino"]
+      es: ["catéter de globo", "catéter con balón"]
+      ja: ["バルンカテーテル"]
+  TB-002:
+    concept: sterile
+    approved: {en: "sterile", de: "steril", fr: "stérile", it: "sterile", es: "estéril", ja: "滅菌"}
+    forbidden:
+      de: ["keimfrei"]
+      fr: ["aseptique"]
+      es: ["esteril"]
+  TB-003:
+    concept: do not re-use (single use)
+    approved: {en: "Do not re-use", de: "Nicht wiederverwenden", fr: "Ne pas réutiliser", it: "Non riutilizzare", es: "No reutilizar", ja: "再使用禁止"}
+    forbidden:
+      de: ["Nicht wieder verwenden"]
+      fr: ["Ne pas réemployer"]
+      es: ["No volver a usar"]
+  TB-004:
+    concept: consult instructions for use
+    approved: {en: "instructions for use", de: "Gebrauchsanweisung", fr: "notice d'utilisation", it: "istruzioni per l'uso", es: "instrucciones de uso", ja: "電子添文"}
+    forbidden:
+      en: ["directions for usage"]
+      de: ["Bedienungsanleitung"]
+      fr: ["mode d'emploi"]
+      it: ["libretto di istruzioni"]
+      es: ["instrucciones de empleo"]
+  TB-005:
+    concept: use-by date
+    approved: {en: "Use-by date", de: "Verwendbar bis", fr: "Date limite d'utilisation", it: "Data di scadenza", es: "Fecha de caducidad", ja: "使用期限"}
+    forbidden:
+      en: ["Expiry date"]
+      de: ["Haltbarkeitsdatum", "Ablaufdatum"]
+      fr: ["Date de péremption"]
+      es: ["Fecha de vencimiento"]
+      ja: ["有効期限"]
+  TB-006:
+    concept: rated burst pressure
+    approved: {en: "rated burst pressure", de: "Nennberstdruck", fr: "pression de rupture nominale", it: "pressione nominale di rottura", es: "presión nominal de rotura", ja: "定格破裂圧"}
+    forbidden:
+      en: ["burst rating"]
+      de: ["Nenn-Berstdruck", "Berstdruck-Nennwert"]
+      fr: ["pression d'éclatement nominale"]
+      it: ["pressione di scoppio nominale"]
+      es: ["presión de ruptura nominal"]
+      ja: ["最大拡張圧"]
+  TB-007:
+    concept: medical device
+    approved: {en: "medical device", de: "Medizinprodukt", fr: "dispositif médical", it: "dispositivo medico", es: "producto sanitario", ja: "医療機器"}
+    forbidden:
+      de: ["medizinisches Gerät"]
+      fr: ["appareil médical"]
+      es: ["dispositivo médico"]
+  TB-008:
+    concept: rapid exchange
+    approved: {en: "rapid exchange", de: "Rapid-Exchange", fr: "échange rapide", it: "scambio rapido", es: "intercambio rápido", ja: "ラピッドエクスチェンジ"}
+    forbidden:
+      de: ["Schnell-Wechsel"]
+      fr: ["changement rapide"]
+      es: ["cambio rápido"]

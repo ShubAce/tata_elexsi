@@ -1,0 +1,34 @@
+# Organisations master (source system: MDM / RIM).
+# ALL ORGANISATIONS, ADDRESSES AND NUMBERS ARE FICTITIOUS - synthetic demo data for the LabelTwin PoC.
+# "Medtec Company" is the placeholder name used on the case-study sample label.
+record_id: MDM-ORG-2026-11
+manufacturer:
+  id: ORG-MFR-001
+  role: legal manufacturer
+  name: Medtec Company
+  address_lines:
+    - 100 Innovation Drive
+    - Minneapolis, MN 55401
+    - USA
+  city: Minneapolis
+  state: MN
+  postal_code: "55401"
+  country: US
+eu_authorised_representative:
+  id: ORG-EUAR-001
+  role: EU authorised representative (MDR Art. 11)
+  name: EU Rep GmbH
+  address_lines:
+    - Musterstrasse 1
+    - 10115 Berlin
+    - Germany
+  country: DE
+jp_marketing_authorisation_holder:
+  id: ORG-JPMAH-001
+  role: Japanese marketing authorisation holder (MAH, PMD Act)
+  name_en: Medtec Japan K.K.
+  name_ja: メドテック・ジャパン株式会社
+  address_en: 1-2-3 Kaku-machi, Chiyoda-ku, Tokyo 100-0000, Japan
+  address_ja: 〒100-0000 東京都千代田区架空町1-2-3
+  country: JP
+eu_member_states: [AT, BE, BG, HR, CY, CZ, DK, EE, FI, FR, DE, GR, HU, IE, IT, LV, LT, LU, MT, NL, PL, PT, RO, SK, SI, ES, SE]

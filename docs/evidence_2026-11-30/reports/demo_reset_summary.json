@@ -1,0 +1,48 @@
+{
+  "compiled": 45,
+  "compile_wall_s": 4.75,
+  "verify_wall_s": 3.46,
+  "verdicts": {
+    "PASS": 45,
+    "PASS WITH WARNINGS": 0,
+    "FAIL": 0
+  },
+  "graph": {
+    "nodes": 1692,
+    "edges": 6868,
+    "node_types": {
+      "Approval": 2,
+      "ChangeOrder": 1,
+      "Clause": 80,
+      "Element": 1245,
+      "LabelVariant": 45,
+      "Market": 3,
+      "PackLevel": 3,
+      "Phrase": 131,
+      "RiskControl": 8,
+      "RulePack": 5,
+      "SKU": 5,
+      "SourceRecord": 130,
+      "Symbol": 34
+    },
+    "edge_types": {
+      "APPEARS_ON": 1245,
+      "APPLIES_IN": 127,
+      "APPROVED_BY": 90,
+      "AT_LEVEL": 45,
+      "FOR_CHANGE": 2,
+      "FOR_MARKET": 45,
+      "HAS_VARIANT": 45,
+      "MITIGATES": 665,
+      "PART_OF": 79,
+      "RENDERS": 1170,
+      "REQUIRES": 1705,
+      "SOURCED_FROM": 1650
+    }
+  },
+  "ledger": {
+    "ok": true,
+    "records": 94
+  },
+  "total_s": 9.84
+}

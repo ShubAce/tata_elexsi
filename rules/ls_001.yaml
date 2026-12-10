@@ -1,0 +1,121 @@
+# Rule pack: Medtec labeling standard LS-001 (FICTITIOUS company standard for the PoC).
+# Implements ISO 20417 / ISO 15223-1 practice and print-readiness rules for every market.
+pack_id: LS-001
+title: Medtec labeling standard LS-001 - global label content and print readiness
+version: 2.4.0
+effective_from: "2026-01-15"
+status: released
+owner: Labeling Engineering / QA
+market: ALL
+basis: company standard
+changelog:
+  - {version: 2.4.0, date: "2026-11-30", change: "6.4 new - all text of the PDF text layer must be printed (covered, white or invisible text blocks release; hidden text is never evidence); 7.3 tiered type sizes - warnings, precautions and instructions >= 6 pt (Japanese >= 5.5 pt), other text >= 5 pt, label control / proof line >= 4.5 pt; number convention of the language-neutral characteristics line documented"}
+  - {version: 2.3.0, date: "2026-11-30", change: "6.3 new - all label text must be approved copy (approved phrases or master data; unapproved text or claims block release); 6.2 is now the termbase rule only; 4.6 label control / revision raised to major (document-control error); 4.8 N/A justification corrected (EU sterile packaging needs the date of manufacture per MDR 23.3(h))"}
+  - {version: 2.2.0, date: "2026-11-30", change: "clause basis metadata - content and legibility clauses are 'company standard' (they implement regulatory requirements); 6.1 (adopted symbol-pack version for new label versions) and 6.2 (approved terminology) are 'company policy'; an older glyph still accepted by the regulation is reported as a policy deviation"}
+  - {version: 2.1.0, date: "2026-01-15", change: "baseline"}
+source: Company standard (fictitious), aligned with ISO 20417:2021 and ISO 15223-1
+conventions:
+  numbers: >-
+    The device-characteristics lines (size, usable length, guidewire, NP, RBP) of multilingual EU labels are ONE
+    language-neutral line shared by EN/DE/FR/IT/ES ("xx" phrases): numbers use the decimal point, as in the IFU,
+    the catalogue and the UDI database (ISO 80000-1 allows point or comma). Translated running text uses the decimal
+    sign of its language (decimal comma for DE/FR/IT/ES), which Translation QA enforces.
+clauses:
+  - id: LS-001-4.1
+    ref: LS-001 4.1
+    title: Device name, description, size, catalogue number and quantity on every label
+    requires: [device_name, device_description, device_size, catalogue_number, quantity]
+    severity: critical
+  - id: LS-001-4.2
+    ref: LS-001 4.2
+    title: Manufacturer, lot and use-by date on every pack level
+    requires: [manufacturer, lot, use_by_date]
+    severity: critical
+  - id: LS-001-4.3
+    ref: LS-001 4.3
+    title: Sterility, single-use and do-not-resterilize symbols (ISO 15223-1)
+    applies_if: "plm.sterile and plm.single_use"
+    requires: [sterile_state, single_use, do_not_resterilize, package_damaged]
+    severity: critical
+  - id: LS-001-4.4
+    ref: LS-001 4.4
+    title: Storage symbols keep dry / keep away from sunlight
+    requires: [keep_dry, keep_away_from_sunlight]
+    severity: major
+  - id: LS-001-4.5
+    ref: LS-001 4.5
+    title: UDI symbol next to the UDI carrier (ISO 15223-1 5.7.10)
+    requires: [udi_symbol]
+    severity: minor
+  - id: LS-001-4.6
+    ref: LS-001 4.6
+    title: Label control number and revision printed on the label
+    requires: [label_control]
+    severity: major
+  - id: LS-001-4.7
+    ref: LS-001 4.7
+    title: Harmonised global symbol set - medical device, caution and consult-IFU symbols on every label
+    requires: [md_symbol, caution, ifu_reference]
+    severity: major
+  - id: LS-001-4.8
+    ref: LS-001 4.8
+    title: Date of manufacture on box and shipper labels (carried as UDI production identifier AI 11)
+    applies_if: "pack_level in ['BOX', 'SHIPPER']"
+    na_justification: "LS-001 4.8 covers box and shipper labels (date of manufacture also carried as UDI AI (11)). On unit pouches the date of manufacture is printed where a market pack requires it - EU: MDR Annex I 23.3(h) on the sterile packaging - and is not encoded in the UDI there (MDR Annex VI Part C: not needed in the UDI-PI when a use-by date is shown)."
+    requires: [manufacture_date]
+    severity: major
+  - id: LS-001-5.1
+    ref: LS-001 5.1 (ISO 8601)
+    title: All dates in the format YYYY-MM-DD
+    check: date_format
+    params: {format: YYYY-MM-DD}
+    severity: major
+  - id: LS-001-5.2
+    ref: LS-001 5.2
+    title: Use-by and manufacture dates equal the ERP batch record and the UDI production identifiers
+    check: date_consistency
+    severity: critical
+  - id: LS-001-6.1
+    ref: LS-001 6.1
+    title: New label versions use symbols from the adopted ISO 15223-1 symbol-pack version (company policy)
+    check: symbol_versions
+    severity: major
+    basis: company policy
+  - id: LS-001-6.2
+    ref: LS-001 6.2
+    title: Label text uses approved termbase terms (no non-approved term variants)
+    check: termbase
+    severity: major
+    basis: company policy
+  - id: LS-001-6.3
+    ref: LS-001 6.3
+    title: All label text is approved copy - approved phrases of the label's languages or master data (no unapproved text or claims)
+    check: approved_text
+    severity: major
+    basis: company standard (approved copy only - supports MDR Art. 7 and FD&C Act 502(a) on misleading labeling)
+  - id: LS-001-6.4
+    ref: LS-001 6.4
+    title: All text of the PDF text layer is printed - no text covered by a box, set in white or invisible (render mode 3)
+    check: text_printed
+    severity: major
+    basis: company standard (artwork integrity - the verified text must be the printed text; MDR Annex I 23.1(a))
+  - id: LS-001-7.1
+    ref: LS-001 7.1
+    title: All print inside the safe area (at least 1.5 mm from the label edge)
+    check: safe_area
+    params: {min_margin_mm: 1.5}
+    severity: major
+    basis: company standard (legibility - MDR Annex I 23.1(a), 21 CFR 801.15)
+  - id: LS-001-7.2
+    ref: LS-001 7.2
+    title: No overlapping text, symbols or barcodes
+    check: overlap
+    severity: major
+    basis: company standard (legibility - MDR Annex I 23.1(a), 21 CFR 801.15)
+  - id: LS-001-7.3
+    ref: LS-001 7.3
+    title: Minimum type size - warnings, precautions and instructions 6 pt (Japanese 5.5 pt), other text 5 pt, label control / proof line 4.5 pt
+    check: min_font
+    params: {min_pt: 5.0, control_min_pt: 4.5, warning_min_pt: 6.0, warning_min_pt_ja: 5.5, warning_categories: [warning, instruction]}
+    severity: major
+    basis: company standard (legibility - MDR Annex I 23.1(a), 21 CFR 801.15)

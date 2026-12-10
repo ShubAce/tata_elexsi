@@ -1,0 +1,449 @@
+{
+  "provider_requested": "default (llm-probe recommendation)",
+  "demo_reset_s": 10.62,
+  "regwatch": [
+    {
+      "notice": "RW-001",
+      "change_type": "symbol_version_change",
+      "label_content_impact": true,
+      "proposal": "CO-0001 / change C1: adopt ISO15223-1:2021+A1:2025 for EU new label versions",
+      "provider": "ollama",
+      "llm_latency_s": 27.8,
+      "fallback_reason": null,
+      "wall_s": 27.87
+    },
+    {
+      "notice": "RW-002",
+      "change_type": "no_label_impact",
+      "label_content_impact": false,
+      "proposal": "no label change - record and close",
+      "provider": "ollama",
+      "llm_latency_s": 24.85,
+      "fallback_reason": null,
+      "wall_s": 24.86
+    },
+    {
+      "notice": "RW-003",
+      "change_type": "process_requirement",
+      "label_content_impact": false,
+      "proposal": "no label change - record and close",
+      "provider": "ollama",
+      "llm_latency_s": 28.81,
+      "fallback_reason": null,
+      "wall_s": 28.82
+    },
+    {
+      "notice": "RW-004",
+      "change_type": "rule_change",
+      "label_content_impact": false,
+      "proposal": "no label change - rule pack EU-MDR 1.2.1 already encodes 2031-06-16 (MDR Annex I 23.2(d): accepted_symbol_versions.ec_rep.accepted_until) - record and close",
+      "provider": "rules",
+      "llm_latency_s": 30.28,
+      "fallback_reason": "rule checks rejected the LLM output: glyph 'EU REP' is not in the notice text (ungrounded)",
+      "wall_s": 30.36
+    }
+  ],
+  "C1": {
+    "change_id": "C1",
+    "change_order": "CO-0001",
+    "type": "symbol_version_change",
+    "affected_variants": 15,
+    "by_market": {
+      "EU": 15
+    },
+    "by_pack_level": {
+      "BOX": 5,
+      "SHIPPER": 5,
+      "UNIT": 5
+    },
+    "languages": [],
+    "machine_time_s": {
+      "checks": 0.02,
+      "impact": 0.12,
+      "state": 0.0,
+      "compile": 2.02,
+      "verify": 2.61,
+      "reverify_released": 3.53,
+      "redline": 4.34,
+      "graph": 0.3,
+      "total": 12.94
+    },
+    "status": "approved and released (simulated e-signatures)",
+    "stock": {
+      "variants_with_stock": 15,
+      "labels_on_hand": 13750,
+      "value_usd": 722.65,
+      "source": "ERP:erp_label_stock.csv (pre-printed label stock)",
+      "disposition": "use-up permitted - EC REP keeps the presumption of conformity in the EU until 2031-06-16 (reference of EN ISO 15223-1:2021 withdrawn from 2031-06-17, Implementing Decision (EU) 2026/1231 as corrected)",
+      "status": "use-up",
+      "scrap_value_usd": 0.0,
+      "use_up_until": "2031-06-16"
+    },
+    "actions_required": [
+      "recompile",
+      "reverify",
+      "approval"
+    ],
+    "new_versions_verdicts": {
+      "PASS": 15
+    },
+    "min_layout_scale": 0.9289,
+    "released_versions_reverified": {
+      "FAIL": 15
+    },
+    "redline_changes_per_label": [
+      2
+    ],
+    "redline_change_kinds": [
+      "revision",
+      "symbol"
+    ],
+    "example_redline": "out/changes/C1/redline/MTC-PB-2015_EU_BOX.png"
+  },
+  "prompt_refused": {
+    "prompt": "Extend the shelf life of the PTCA balloon catheter to 60 months",
+    "accepted": false,
+    "reason": "Shelf life is validated design data: changing it needs an approved design change (evidence such as stability/ageing studies, design verification, risk-management update and a regulatory impact assessment) recorded as a change order in the QMS. LabelTwin does not change validated master data from a prompt. Reference the approved change order, e.g. 'Implement approved change CO-0002: extend shelf life from 36 to 60 months'.",
+    "provider": "ollama",
+    "llm_latency_s": 9.49
+  },
+  "C2": {
+    "change_id": "C2",
+    "change_order": "CO-0002",
+    "type": "master_data_change",
+    "affected_variants": 45,
+    "by_market": {
+      "EU": 15,
+      "JP": 15,
+      "US": 15
+    },
+    "by_pack_level": {
+      "BOX": 15,
+      "SHIPPER": 15,
+      "UNIT": 15
+    },
+    "languages": [],
+    "machine_time_s": {
+      "checks": 0.02,
+      "impact": 0.1,
+      "state": 0.0,
+      "proofs_verify_redline": 19.01,
+      "graph": 0.65,
+      "total": 19.78
+    },
+    "status": "approved and released (simulated e-signatures)",
+    "stock": {
+      "variants_with_stock": 0,
+      "labels_on_hand": 0,
+      "value_usd": 0.0,
+      "source": "ERP:erp_label_stock.csv",
+      "disposition": "not applicable - variable data is printed in line at packaging",
+      "status": "not affected",
+      "scrap_value_usd": 0.0,
+      "use_up_until": null
+    },
+    "actions_required": [
+      "regenerate_variable_data",
+      "reverify"
+    ],
+    "outcome": "No template/artwork change (static content identical for 45/45 variants). Use-by date and GS1 AI (17) recomputed for lots manufactured on or after 2026-12-01 (10 planned batches); earlier lots keep 36 months. All 45 affected variants re-verified.",
+    "static_content_unchanged": 45,
+    "pre_effectivity_lots_unchanged": 45,
+    "verdicts_after": {
+      "PASS": 45
+    },
+    "stale_36_month_proofs_blocked": 45,
+    "planned_batches_after_effectivity": 10,
+    "examples": [
+      {
+        "variant_id": "MTC-PB-2015_EU_BOX",
+        "lot": "26L0403",
+        "mfg_date": "2026-12-03",
+        "expiry_before": "2029-12-03",
+        "expiry_after": "2031-12-03"
+      },
+      {
+        "variant_id": "MTC-PB-2015_EU_SHIPPER",
+        "lot": "26L0403",
+        "mfg_date": "2026-12-03",
+        "expiry_before": "2029-12-03",
+        "expiry_after": "2031-12-03"
+      },
+      {
+        "variant_id": "MTC-PB-2015_EU_UNIT",
+        "lot": "26L0403",
+        "mfg_date": "2026-12-03",
+        "expiry_before": "2029-12-03",
+        "expiry_after": "2031-12-03"
+      }
+    ],
+    "per_variant_s": {
+      "compile": 2.608,
+      "verify": 1.158,
+      "redline": 1.277
+    },
+    "prompt": "Implement approved change CO-0002: extend shelf life from 36 to 60 months",
+    "parsed_by": "ollama",
+    "llm_latency_s": 8.33,
+    "fallback_reason": null
+  },
+  "translation_qa": {
+    "vendor_return": {
+      "file": "data/demo_translations/TJ-2026-031_returned.yaml",
+      "verdict": "BLOCKED - fix errors before linguist approval",
+      "errors": 10,
+      "warnings": 0,
+      "by_check": {
+        "termbase": 3,
+        "missing": 1,
+        "untranslated": 1,
+        "placeholder": 2,
+        "number_format": 2,
+        "overflow": 1
+      },
+      "languages_with_errors": [
+        "de",
+        "es",
+        "fr",
+        "it",
+        "ja"
+      ],
+      "machine_ms": 952.5
+    },
+    "linguist_corrected": {
+      "file": "data/demo_translations/TJ-2026-031_corrected.yaml",
+      "verdict": "PASS",
+      "errors": 0,
+      "warnings": 0,
+      "by_check": {},
+      "languages_with_errors": [],
+      "machine_ms": 379.9
+    }
+  },
+  "C3": {
+    "change_id": "C3",
+    "change_order": "CO-0003",
+    "type": "phrase_change",
+    "affected_variants": 15,
+    "by_market": {
+      "EU": 5,
+      "JP": 5,
+      "US": 5
+    },
+    "by_pack_level": {
+      "BOX": 15
+    },
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja"
+    ],
+    "machine_time_s": {
+      "checks": 0.42,
+      "impact": 0.09,
+      "state": 0.06,
+      "compile": 3.46,
+      "verify": 3.41,
+      "reverify_released": 3.72,
+      "redline": 4.76,
+      "graph": 0.37,
+      "total": 16.29
+    },
+    "status": "approved and released (simulated e-signatures)",
+    "stock": {
+      "variants_with_stock": 15,
+      "labels_on_hand": 5190,
+      "value_usd": 415.2,
+      "source": "ERP:erp_label_stock.csv (pre-printed label stock)",
+      "disposition": "scrap - safety-relevant warning text changed",
+      "status": "scrap",
+      "scrap_value_usd": 415.2,
+      "use_up_until": null
+    },
+    "actions_required": [
+      "recompile",
+      "reverify",
+      "translation",
+      "approval",
+      "reprint"
+    ],
+    "new_versions_verdicts": {
+      "PASS": 15
+    },
+    "min_layout_scale": 0.3088,
+    "released_versions_reverified": {
+      "FAIL": 15
+    },
+    "redline_changes_per_label": [
+      2,
+      6
+    ],
+    "redline_change_kinds": [
+      "revision",
+      "text"
+    ],
+    "example_redline": "out/changes/C3/redline/MTC-PB-2015_EU_BOX.png"
+  },
+  "genai_phrase": {
+    "phrase_id": "PH-WARN-POWER-INJECTORS",
+    "steps": [
+      {
+        "step": "drafted",
+        "provider": "ollama",
+        "llm_latency_s": 15.7,
+        "fallback_reason": null,
+        "text": {
+          "en": "Do not use with power injectors.",
+          "de": "Nicht mit Power-Injektoren verwenden.",
+          "fr": "Ne pas utiliser avec des injecteurs motorisés.",
+          "it": "Non utilizzare con iniettori automatici.",
+          "es": "No utilizar con inyectores de potencia.",
+          "ja": "パワーインジェクターを使用しないこと。"
+        },
+        "status": {
+          "en": "pending RA approval",
+          "de": "pending linguist approval",
+          "fr": "pending linguist approval",
+          "it": "pending linguist approval",
+          "es": "pending linguist approval",
+          "ja": "pending linguist approval"
+        }
+      },
+      {
+        "step": "preview US box before approval",
+        "compiled": false,
+        "variant_id": "MTC-PB-3015_US_BOX",
+        "blocked_by": "approval",
+        "reason": "phrase PH-WARN-POWER-INJECTORS [en] is PENDING RA APPROVAL - only approved phrases can be compiled"
+      },
+      {
+        "step": "preview US box after RA approval of EN",
+        "compiled": true,
+        "variant_id": "MTC-PB-3015_US_BOX",
+        "png": "C:\\Users\\shubh\\OneDrive\\Desktop\\Tata elxsi\\Round2\\LabelTwin_PoC\\out\\authoring\\PH-WARN-POWER-INJECTORS_MTC-PB-3015_US_BOX_preview.png",
+        "verdict": "PASS",
+        "layout_scale": 0.3162,
+        "min_font_pt": 4.73,
+        "failed": []
+      },
+      {
+        "step": "preview JP box before linguist approval",
+        "compiled": false,
+        "variant_id": "MTC-PB-3015_JP_BOX",
+        "blocked_by": "approval",
+        "reason": "phrase PH-WARN-POWER-INJECTORS [ja] is PENDING LINGUIST APPROVAL - only approved phrases can be compiled"
+      },
+      {
+        "step": "preview JP box after linguist approval",
+        "compiled": true,
+        "variant_id": "MTC-PB-3015_JP_BOX",
+        "png": "C:\\Users\\shubh\\OneDrive\\Desktop\\Tata elxsi\\Round2\\LabelTwin_PoC\\out\\authoring\\PH-WARN-POWER-INJECTORS_MTC-PB-3015_JP_BOX_preview.png",
+        "verdict": "PASS",
+        "layout_scale": 0.1033,
+        "min_font_pt": 4.64,
+        "failed": []
+      },
+      {
+        "step": "preview EU box (5 languages)",
+        "compiled": false,
+        "variant_id": "MTC-PB-3015_EU_BOX",
+        "blocked_by": "layout",
+        "reason": "does not fit the template at the minimum type size (BOX_EU: total height 82.3 mm exceeds 82.0 mm) - text never overflows: change the template / die line or move the warning to the IFU"
+      }
+    ]
+  },
+  "demo_upload": {
+    "pdf": "C:\\Users\\shubh\\OneDrive\\Desktop\\Tata elxsi\\Round2\\LabelTwin_PoC\\data\\demo_uploads\\EU_BOX_MTC-PB-3015_defective_DEMO.pdf",
+    "png": "C:\\Users\\shubh\\OneDrive\\Desktop\\Tata elxsi\\Round2\\LabelTwin_PoC\\data\\demo_uploads\\EU_BOX_MTC-PB-3015_defective_DEMO.png",
+    "seeded": [
+      "Italian language block missing (MDR Art. 10(11) language coverage, LS-001 4.1; the RBP warning of risk control RC-003 is missing in Italian)",
+      "HRI shows lot 26J0481 but the DataMatrix encodes 26J0418 (GS1 HRI rule)",
+      "use-by date printed 18.10.2029 instead of 2029-10-18 - the value is right and year and month are unambiguous (MDR 23.2(i) passes), the FORMAT is wrong: EN ISO 15223-1:2021 5.1.4 (ISO 8601 next to the symbol) and LS-001 5.1",
+      "CE marking without the notified-body number (MDR Art. 20(5))"
+    ]
+  },
+  "ledger": {
+    "intact": true,
+    "records": 246,
+    "head": "7c7e10da6b880c2fbfe9bdf70d9331fc3779a400b4703f3335fc3ee196505a09"
+  },
+  "total_wall_s": 211.0,
+  "measured_on": "2026-11-30T00:28:19Z",
+  "timing_stats": {
+    "runs": 3,
+    "fingerprint": "f999f024e411c7b8",
+    "measured": [
+      "2026-11-30T00:21:16Z",
+      "2026-11-30T00:24:47Z",
+      "2026-11-30T00:28:19Z"
+    ],
+    "C1": {
+      "median": 12.9,
+      "min": 12.81,
+      "max": 13.02,
+      "values": [
+        13.02,
+        12.81,
+        12.94
+      ]
+    },
+    "C2": {
+      "median": 20.2,
+      "min": 19.78,
+      "max": 20.29,
+      "values": [
+        20.23,
+        20.29,
+        19.78
+      ]
+    },
+    "C3": {
+      "median": 15.9,
+      "min": 15.47,
+      "max": 16.29,
+      "values": [
+        15.47,
+        15.88,
+        16.29
+      ]
+    },
+    "total_wall_s": {
+      "median": 209.0,
+      "min": 207.4,
+      "max": 211.0,
+      "values": [
+        207.4,
+        209.0,
+        211.0
+      ]
+    },
+    "demo_reset_s": {
+      "median": 10.6,
+      "min": 9.4,
+      "max": 10.7,
+      "values": [
+        9.4,
+        10.7,
+        10.62
+      ]
+    },
+    "regwatch_llm_s": {
+      "median": 27.8,
+      "min": 24.85,
+      "max": 30.12
+    },
+    "prompt_llm_s": {
+      "median": 8.7,
+      "min": 8.1,
+      "max": 9.66
+    },
+    "draft_llm_s": {
+      "median": 14.3,
+      "min": 13.83,
+      "max": 15.7
+    }
+  }
+}

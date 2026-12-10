@@ -1,0 +1,56 @@
+# QMS risk management file extract (ISO 14971) - label-relevant risk controls.
+# Synthetic demo data. "information for safety" controls are implemented by label elements.
+record_id: RMF-PF-PTCA-RX-REV-D
+risk_controls:
+  RC-001:
+    hazard: H-01 Microbial contamination of the device
+    harm: Infection
+    control: Sterility statement, sterilisation method and do-not-use-if-damaged warning on the label
+    iso14971_option: information for safety (ISO 14971:2019 cl. 7.1 c)
+    elements: [sterile_state, package_damaged]
+  RC-002:
+    hazard: H-02 Re-use / re-processing of a single-use device
+    harm: Cross-infection; device malfunction
+    control: Single-use and do-not-resterilize indications
+    iso14971_option: information for safety (ISO 14971:2019 cl. 7.1 c)
+    elements: [single_use, do_not_resterilize]
+  RC-003:
+    hazard: H-03 Balloon over-inflation beyond rated burst pressure
+    harm: Vessel dissection or perforation
+    control: Rated-burst-pressure warning on the shelf carton plus RBP value in the device characteristics
+    iso14971_option: information for safety (ISO 14971:2019 cl. 7.1 c)
+    elements: [warning_rbp, device_size]
+    label_requirements:
+      - element: warning_rbp
+        pack_levels: [BOX]
+        markets: [US, EU, JP]
+  RC-004:
+    hazard: H-04 Use of an expired device (polymer / sterile-barrier ageing)
+    harm: Device failure; infection
+    control: Use-by date on every pack level
+    iso14971_option: information for safety (ISO 14971:2019 cl. 7.1 c)
+    elements: [use_by_date]
+  RC-005:
+    hazard: H-05 Storage damage (moisture, UV)
+    harm: Device failure
+    control: Storage symbols keep dry / keep away from sunlight
+    iso14971_option: information for safety (ISO 14971:2019 cl. 7.1 c)
+    elements: [keep_dry, keep_away_from_sunlight]
+  RC-006:
+    hazard: H-06 Use error - device used without the instructions for use
+    harm: Procedural complication
+    control: Consult-IFU and caution symbols
+    iso14971_option: information for safety (ISO 14971:2019 cl. 7.1 c)
+    elements: [ifu_reference, caution]
+  RC-007:
+    hazard: H-07 Wrong device size selected
+    harm: Vessel injury; procedural delay
+    control: Balloon size and catalogue number prominent on every label
+    iso14971_option: information for safety (ISO 14971:2019 cl. 7.1 c)
+    elements: [device_size, catalogue_number]
+  RC-008:
+    hazard: H-08 Loss of traceability during field safety corrective action
+    harm: Delayed recall; continued use of affected devices
+    control: Lot number and UDI carrier (AIDC + HRI) on every pack level
+    iso14971_option: information for safety (ISO 14971:2019 cl. 7.1 c)
+    elements: [lot, udi_carrier]

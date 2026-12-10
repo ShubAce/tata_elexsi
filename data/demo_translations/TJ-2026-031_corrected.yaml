@@ -1,0 +1,20 @@
+# Translation job TJ-2026-031 after linguist review (SYNTHETIC demo file). This is the text set
+# that change C3 (CO-0003) compiles once Translation QA passes and each language is approved.
+# Demo translations - linguist approval required in production.
+job: TJ-2026-031
+change_order: CO-0003
+vendor: LinguaMed Translations (fictitious) - corrected after linguist review
+returned_on: "2026-11-27"
+source_lang: en
+target_langs: [de, fr, it, es, ja]
+phrases:
+  PH-WARN-RBP:
+    version: 2
+    slot: lang_row
+    source: "Do not exceed the rated burst pressure (RBP) of {rbp} atm."
+    target:
+      de: "Den Nennberstdruck (RBP) von {rbp} atm nicht überschreiten."
+      fr: "Ne pas dépasser la pression de rupture nominale (RBP) de {rbp} atm."
+      it: "Non superare la pressione nominale di rottura (RBP) di {rbp} atm."
+      es: "No superar la presión nominal de rotura (RBP) de {rbp} atm."
+      ja: "定格破裂圧（RBP）{rbp} atmを超えて加圧しないこと。"

@@ -1,0 +1,27 @@
+# LabelTwin Cockpit - Streamlit configuration (synthetic demo data)
+[server]
+headless = true
+port = 8501
+runOnSave = false
+fileWatcherType = "none"
+maxUploadSize = 25
+enableStaticServing = true      # serves static/ (bundled Inter font) at /app/static/
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = false
+
+[runner]
+magicEnabled = false
+
+[theme]
+# "Midnight & Gold" (see cockpit/ui.py): midnight navy chrome, Teliport cyan accent, Teliport gold highlight
+base = "light"
+primaryColor = "#0A86C2"
+backgroundColor = "#F3F6FA"
+secondaryBackgroundColor = "#EEF2F8"
+textColor = "#0E1A2E"
+font = "sans serif"

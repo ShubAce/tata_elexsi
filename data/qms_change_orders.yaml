@@ -1,0 +1,51 @@
+# QMS change-control register (SIMULATED - synthetic demo data; all numbers, studies and
+# approvals are fictitious). LabelTwin implements label changes only against a referenced,
+# APPROVED change order whose scope matches the request. Runtime approvals given during the
+# demo are kept in out/state/change_orders.json (overlay); this file is never modified.
+change_orders:
+  CO-0001:
+    title: Adopt ISO 15223-1:2021/Amd 1:2025 authorised-representative symbol (EU REP) for new EU label versions
+    type: labeling change (standard update)
+    origin: Reg-Watch notice RW-001
+    status: DRAFT          # approved during the demo by a simulated RA e-signature (Reg-Watch flow)
+    scope: {kind: symbol_version_change, market: EU, symbol: "5.1.2", from_pack: "ISO15223-1:2021",
+            to_pack: "ISO15223-1:2021+A1:2025"}
+    effectivity: {basis: new label versions, from: on approval}
+    disposition_of_existing_stock: "use-up permitted - EC REP keeps the presumption of conformity in the EU until 2031-06-16 (reference of EN ISO 15223-1:2021 withdrawn from 2031-06-17, Implementing Decision (EU) 2026/1231 as corrected)"
+  CO-0002:
+    title: Extend shelf life of the Medtec PTCA Balloon Catheter from 36 to 60 months
+    type: design change (validated)
+    origin: product lifecycle / design change request DCR-0117 (fictitious)
+    status: APPROVED
+    approved_on: "2026-11-20"
+    approvals:
+      - {role: Design Change Board, by: "DCB (simulated)", date: "2026-11-18"}
+      - {role: Regulatory Affairs, by: "RA reviewer (simulated)", date: "2026-11-19"}
+      - {role: Quality Assurance, by: "QA reviewer (simulated)", date: "2026-11-20"}
+    evidence:
+      - "Accelerated and real-time ageing study SR-PTCA-060 (ISO 11607-1, ASTM F1980) - fictitious"
+      - "Design verification report DVR-PTCA-0112 (performance after 60 months ageing) - fictitious"
+      - "Risk management file RMF-PF-PTCA-RX rev E - fictitious"
+      - "Regulatory impact assessment RA-IA-0042 (EU NB change notification, US, JP) - fictitious"
+    scope: {kind: master_data_change, system: ERP, field: shelf_life_months, skus: ALL, from: 36, to: 60}
+    effectivity: {basis: manufacture date, from: "2026-12-01",
+                  note: "lots manufactured on or after 2026-12-01 get 60 months; earlier lots keep 36 months"}
+  CO-0003:
+    title: RBP warning states the rated burst pressure value (risk control RC-003 update)
+    type: labeling change (risk control update)
+    origin: CAPA-0007 - complaint trend, users confused NP and RBP (fictitious)
+    status: APPROVED
+    approved_on: "2026-11-24"
+    approvals:
+      - {role: Regulatory Affairs, by: "RA reviewer (simulated)", date: "2026-11-23"}
+      - {role: Quality Assurance, by: "QA reviewer (simulated)", date: "2026-11-24"}
+    scope: {kind: phrase_change, phrase_id: PH-WARN-RBP, to_version: 2,
+            translation_job: TJ-2026-031}
+    effectivity: {basis: new label versions, from: on release}
+    disposition_of_existing_stock: "scrap - safety-relevant warning text changed"
+  CO-0004:
+    title: Change shipper case quantity from 10 to 12 boxes
+    type: packaging change
+    origin: logistics request (fictitious)
+    status: IN REVIEW
+    scope: {kind: master_data_change, system: ERP, field: boxes_per_shipper, skus: ALL, from: 10, to: 12}

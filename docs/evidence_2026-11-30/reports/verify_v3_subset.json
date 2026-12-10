@@ -1,0 +1,146 @@
+{
+  "version": "v3",
+  "count": 5,
+  "verdicts": {
+    "PASS": 5,
+    "PASS WITH WARNINGS": 0,
+    "FAIL": 0
+  },
+  "wall_s": 1.19,
+  "workers": 5,
+  "mean_ms_per_label": 379.3,
+  "results": [
+    {
+      "variant_id": "MTC-PB-2015_EU_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 41,
+        "fail": 0,
+        "warn": 0,
+        "na": 18,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 174.2,
+        "vision": 190.1,
+        "checks": 13.4,
+        "total": 377.7
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "db97b88c34634a0b51ab0660152d8431212db11359d2dbe2fa021a1613b14623",
+      "symbols": 17
+    },
+    {
+      "variant_id": "MTC-PB-2515_EU_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 41,
+        "fail": 0,
+        "warn": 0,
+        "na": 18,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 180.7,
+        "vision": 190.1,
+        "checks": 13.5,
+        "total": 384.3
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "a08df0527f1058f2950c5e21331ed14bab20f264492b3c9b26516cf9aa1682e1",
+      "symbols": 17
+    },
+    {
+      "variant_id": "MTC-PB-3015_EU_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 41,
+        "fail": 0,
+        "warn": 0,
+        "na": 18,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 174.3,
+        "vision": 189.7,
+        "checks": 13.5,
+        "total": 377.6
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "8498a97d19a751c5a00fe3e9f6e3eacefa13d8db8d0b56d84233116817be4678",
+      "symbols": 17
+    },
+    {
+      "variant_id": "MTC-PB-3515_EU_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 41,
+        "fail": 0,
+        "warn": 0,
+        "na": 18,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 177.9,
+        "vision": 193.0,
+        "checks": 12.6,
+        "total": 383.5
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "c0dfeda6b5454bd01ffaeb8a1258f1544906306d33e701338fe295bd849b1c47",
+      "symbols": 17
+    },
+    {
+      "variant_id": "MTC-PB-4015_EU_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 41,
+        "fail": 0,
+        "warn": 0,
+        "na": 18,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 172.3,
+        "vision": 186.7,
+        "checks": 14.5,
+        "total": 373.5
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "14a494637b9dc1011d07effe351159c8ddc30ac504e7e747494e4041cf774bcf",
+      "symbols": 17
+    }
+  ],
+  "scope": "subset",
+  "report_path": "C:\\Users\\shubh\\OneDrive\\Desktop\\Tata elxsi\\Round2\\LabelTwin_PoC\\out\\reports\\verify_v3_subset.json"
+}

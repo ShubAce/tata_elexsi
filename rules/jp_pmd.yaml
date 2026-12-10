@@ -1,0 +1,77 @@
+# Rule pack (regulation as code): Japan PMD Act container/label items.
+# SIMPLIFIED FOR PoC - TO BE VALIDATED BY JP RA. Clause references are indicative, not legal advice.
+pack_id: JP-PMD
+title: PMD Act - items on the immediate container / package (simplified)
+version: 0.9.0
+effective_from: "2022-12-01"
+status: simplified for PoC - to be validated by JP RA
+owner: Regulatory Affairs JP
+market: JP
+source: Act on Securing Quality, Efficacy and Safety of Products Including Pharmaceuticals and Medical Devices (PMD Act) Art. 63, Art. 68-2, Art. 68-2-5 (simplified)
+clauses:
+  - id: JP-PMD-63-MAH
+    ref: PMD Act Art. 63 (simplified)
+    title: Name and address of the marketing authorisation holder (製造販売業者)
+    requires: [jp_mah]
+    severity: critical
+  - id: JP-PMD-63-NAME
+    ref: PMD Act Art. 63 (simplified)
+    title: Name of the device (販売名) - with English product name per company practice
+    requires: [jp_sales_name, device_name]
+    severity: critical
+  - id: JP-PMD-63-LOT
+    ref: PMD Act Art. 63 (simplified)
+    title: Manufacturing number or code (製造番号又は製造記号)
+    requires: [lot]
+    severity: critical
+  - id: JP-PMD-63-EXP
+    ref: PMD Act Art. 63 (simplified)
+    title: Use-by date (使用の期限)
+    requires: [use_by_date]
+    severity: critical
+  - id: JP-PMD-63-QTY
+    ref: PMD Act Art. 63 (simplified)
+    title: Contents quantity (内容量)
+    requires: [quantity]
+    severity: major
+  - id: JP-PMD-63-CLASS
+    ref: PMD Act Art. 63 (simplified)
+    title: Indication of the classification - highly controlled medical device (高度管理医療機器)
+    requires: [jp_classification]
+    severity: critical
+  - id: JP-PMD-APPROVAL
+    ref: PMD Act Art. 23-2-5 approval (simplified)
+    title: Marketing approval number (承認番号)
+    requires: [jp_approval_number]
+    severity: critical
+  - id: JP-PMD-STERILE
+    ref: MHLW sterile-device labeling notice (simplified)
+    title: Sterile statement in Japanese (滅菌済み) with method
+    requires: [jp_sterile_statement]
+    severity: critical
+  - id: JP-PMD-SINGLE-USE
+    ref: MHLW single-use device notice (simplified)
+    title: Do-not-reuse statement in Japanese (再使用禁止)
+    requires: [jp_single_use_statement]
+    severity: critical
+  - id: JP-PMD-68-2
+    ref: PMD Act Art. 68-2 (electronic package insert, simplified)
+    title: Reference to the electronic package insert (電子添文)
+    requires: [jp_eifu_statement]
+    severity: major
+  - id: JP-PMD-68-2-5
+    ref: PMD Act Art. 68-2-5 (GS1 barcode, mandatory since 2022-12-01, simplified)
+    title: GS1 barcode on the container / package
+    requires: [udi_carrier]
+    severity: critical
+  - id: JP-PMD-STORAGE
+    ref: PMD Act Art. 63 (simplified)
+    title: Storage conditions in Japanese
+    requires: [jp_storage_statement]
+    severity: major
+  - id: JP-PMD-LANG
+    ref: PMD Act Art. 63 (simplified)
+    title: Statements in Japanese
+    requires: [language_coverage]
+    params: {languages: [ja]}
+    severity: major

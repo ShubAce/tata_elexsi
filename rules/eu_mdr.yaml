@@ -1,0 +1,222 @@
+# Rule pack (regulation as code): EU MDR label requirements.
+# Applicability conditions are evaluated against PLM/RIM/organisation master data (safe expression language).
+pack_id: EU-MDR
+title: Regulation (EU) 2017/745 (MDR) - information on the label
+version: 1.2.1
+effective_from: "2021-05-26"
+status: released
+owner: Regulatory Affairs EU
+market: EU
+basis: regulation
+changelog:
+  - {version: 1.2.1, date: "2026-11-30", change: "23.2(d) EC REP coexistence date corrected: presumption of conformity until 2031-06-16, reference of EN ISO 15223-1:2021 withdrawn from 2031-06-17 (Art. 2 of Implementing Decision (EU) 2026/1231 as corrected by the corrigendum, OJ L 2026/90511 of 22.6.2026; 1.1.0-1.2.0 encoded 2031-06-15 from the uncorrected text); 23.2(b) and 23.3(e) judged in any language of the label (language coverage is Art. 10(11)); 23.2(i) judges value and year/month only; new clause EN-ISO15223-DATES (ISO 8601 date next to the date symbols, harmonised standard)"}
+  - {version: 1.2.0, date: "2026-11-30", change: "Annex I 23.3 (particulars on the sterile packaging, unit pouch) encoded incl. 23.3(h) month and year of manufacture; Annex V CE-marking minimum height as its own check (EU-MDR-ANNEXV); Art. 13(3) importer clause; 23.2(d) coexistence basis = Commission Implementing Decision (EU) 2026/1231"}
+  - {version: 1.1.0, date: "2026-11-30", change: "23.2(d): authorised-representative symbol versions accepted in the EU coexistence window (EC REP per EN ISO 15223-1:2021 until 2031-06-15 - date from the uncorrected decision, superseded by 1.2.1; EU REP per Amd 1:2025)"}
+  - {version: 1.0.0, date: "2026-01-15", change: "initial encoding of Annex I 23.2 (a)-(s), Art. 10(11), Art. 20"}
+source: Regulation (EU) 2017/745, consolidated version 2023-03-20 - Annex I Chapter III sections 23.2 and 23.3, Art. 10(11), Art. 13(3), Art. 20, Annex V; Commission Implementing Decision (EU) 2026/1231 (OJ L 17.6.2026) as corrected by the corrigendum OJ L 2026/90511 (22.6.2026); EN ISO 15223-1:2021 (harmonised standard)
+clauses:
+  - id: EU-MDR-23.2a
+    ref: MDR Annex I 23.2(a)
+    title: Name or trade name of the device
+    requires: [device_name]
+    severity: critical
+  - id: EU-MDR-23.2b
+    ref: MDR Annex I 23.2(b)
+    title: Details strictly necessary to identify the device, the contents of the packaging and, where not obvious, the intended purpose
+    requires: [device_description, device_size, catalogue_number, quantity]
+    # The details must be on the label; in WHICH languages is MDR Art. 10(11) (EU-MDR-ART10.11) and LS-001 4.1.
+    params: {language_scope: any}
+    severity: critical
+  - id: EU-MDR-23.2c
+    ref: MDR Annex I 23.2(c)
+    title: Name or registered trade name of the manufacturer and address of its registered place of business
+    requires: [manufacturer]
+    severity: critical
+  - id: EU-MDR-23.2d
+    ref: MDR Annex I 23.2(d)
+    title: Manufacturer outside the Union - name and address of the authorised representative
+    applies_if: "manufacturer.country not in eu_member_states"
+    requires: [authorised_rep]
+    severity: critical
+    params:
+      # Both glyphs are legally acceptable during the EU coexistence window. Which one a NEW label
+      # version uses is company policy (LS-001 6.1 + the adopted symbol pack in the active config).
+      accepted_symbol_versions:
+        eu_rep: {pack: "ISO 15223-1:2021/Amd 1:2025", basis: "EN ISO 15223-1:2021/A1:2025"}
+        ec_rep: {pack: "ISO 15223-1:2021", accepted_until: "2031-06-16", withdrawn_from: "2031-06-17", basis: "Commission Implementing Decision (EU) 2026/1231, Art. 2 and Annex point (5), as corrected by the corrigendum OJ L 2026/90511 of 22.6.2026: the reference of EN ISO 15223-1:2021 is withdrawn from 17 June 2031, so EC REP keeps the presumption of conformity until 16 June 2031 (to be confirmed by RA)"}
+  - id: EU-MDR-23.2e
+    ref: MDR Annex I 23.2(e)
+    title: Indication that the device contains a medicinal substance or tissues/cells of human or animal origin
+    applies_if: "plm.contains_medicinal_substance or plm.contains_human_or_animal_tissue"
+    na_justification: "PLM PF-PTCA-RX rev C: no medicinal substance and no tissues or cells (or derivatives) of human or animal origin."
+  - id: EU-MDR-23.2f
+    ref: MDR Annex I 23.2(f)
+    title: Information labelled in accordance with Section 10.4.5 (CMR / endocrine-disrupting substances)
+    applies_if: "plm.cmr_or_endocrine_disruptor_above_0_1_percent"
+    na_justification: "PLM material declaration: no CMR 1A/1B or endocrine-disrupting substance above 0.1 % w/w."
+  - id: EU-MDR-23.2g
+    ref: MDR Annex I 23.2(g)
+    title: Lot number preceded by LOT NUMBER or an equivalent symbol
+    requires: [lot]
+    severity: critical
+  - id: EU-MDR-23.2h
+    ref: MDR Annex I 23.2(h)
+    title: UDI carrier (Art. 27(4), Annex VI Part C)
+    requires: [udi_carrier]
+    severity: critical
+  - id: EU-MDR-23.2i
+    ref: MDR Annex I 23.2(i)
+    title: Time limit for using the device safely, expressed at least as year and month (unambiguous; equal to the batch record)
+    applies_if: "plm.has_use_by_date"
+    requires: [use_by_date]
+    severity: critical
+  - id: EU-MDR-23.2j
+    ref: MDR Annex I 23.2(j)
+    title: Date of manufacture where no use-by date is given
+    applies_if: "not plm.has_use_by_date"
+    na_justification: "A use-by date is given (23.2(i)). The date of manufacture is still printed: on the sterile packaging (unit pouch) because 23.3(h) requires it, on box and shipper labels per company standard LS-001 4.8."
+  - id: EU-MDR-23.2k
+    ref: MDR Annex I 23.2(k)
+    title: Special storage and/or handling conditions
+    requires: [keep_dry, keep_away_from_sunlight]
+    severity: major
+  - id: EU-MDR-23.2l
+    ref: MDR Annex I 23.2(l)
+    title: Sterile state and sterilisation method
+    applies_if: "plm.sterile"
+    requires: [sterile_state]
+    severity: critical
+  - id: EU-MDR-23.2m
+    ref: MDR Annex I 23.2(m)
+    title: Warnings or precautions to be brought to the immediate attention of the user
+    requires: [caution, package_damaged, do_not_resterilize, ifu_reference]
+    severity: major
+  - id: EU-MDR-23.2n
+    ref: MDR Annex I 23.2(n)
+    title: Indication of single use
+    applies_if: "plm.single_use"
+    requires: [single_use]
+    severity: critical
+  - id: EU-MDR-23.2o
+    ref: MDR Annex I 23.2(o)
+    title: Reprocessed single-use device indication
+    applies_if: "plm.is_reprocessed_single_use_device"
+    na_justification: "Device is not a reprocessed single-use device."
+  - id: EU-MDR-23.2p
+    ref: MDR Annex I 23.2(p)
+    title: The words 'custom-made device'
+    applies_if: "plm.is_custom_made"
+    na_justification: "Device is not custom-made."
+  - id: EU-MDR-23.2q
+    ref: MDR Annex I 23.2(q)
+    title: Indication that the device is a medical device
+    requires: [md_symbol]
+    severity: major
+  - id: EU-MDR-23.2r
+    ref: MDR Annex I 23.2(r)
+    title: Substance-based devices - qualitative and quantitative composition
+    applies_if: "plm.is_substance_based"
+    na_justification: "Device is not composed of substances introduced into the body."
+  - id: EU-MDR-23.2s
+    ref: MDR Annex I 23.2(s)
+    title: Implantable devices - serial number or lot number
+    applies_if: "plm.is_implantable"
+    na_justification: "Device is not implantable (transient use)."
+  - id: EU-MDR-ART20
+    ref: MDR Art. 20(5)
+    title: CE marking followed by the identification number of the notified body
+    requires: [ce_marking]
+    severity: critical
+  - id: EN-ISO15223-DATES
+    ref: EN ISO 15223-1:2021 5.1.3 / 5.1.4 (harmonised standard)
+    title: Date next to the date-of-manufacture / use-by symbol written as in ISO 8601 (YYYY-MM-DD or YYYY-MM)
+    check: symbol_date_format
+    params: {formats: [YYYY-MM-DD, YYYY-MM]}
+    severity: major
+    basis: harmonised standard (EN ISO 15223-1:2021 - presumption of conformity, MDR Art. 8)
+  - id: EU-MDR-ANNEXV
+    ref: MDR Annex V (CE marking)
+    title: CE marking components at least 5 mm high (the minimum may be waived only for small-scale devices)
+    check: ce_marking_height
+    params: {min_height_mm: 5.0, small_device_waiver: false, measurement_tolerance_mm: 0.1}
+    severity: major
+  # ---- Annex I 23.3: particulars on the packaging which maintains the sterile condition ("sterile packaging").
+  # The sterile barrier system of this device is the unit pouch (PLM packaging.UNIT); box and shipper are not.
+  - id: EU-MDR-23.3a
+    ref: MDR Annex I 23.3(a)
+    title: Sterile packaging - indication permitting the sterile packaging to be recognised as such
+    applies_if: "plm.sterile and pack_level == 'UNIT'"
+    na_justification: "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label."
+    requires: [sterile_barrier]
+    severity: major
+  - id: EU-MDR-23.3b
+    ref: MDR Annex I 23.3(b)
+    title: Sterile packaging - declaration that the device is in a sterile condition
+    applies_if: "plm.sterile and pack_level == 'UNIT'"
+    na_justification: "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label."
+    requires: [sterile_state]
+    severity: critical
+  - id: EU-MDR-23.3c
+    ref: MDR Annex I 23.3(c)
+    title: Sterile packaging - method of sterilisation
+    applies_if: "plm.sterile and pack_level == 'UNIT'"
+    na_justification: "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label."
+    requires: [sterile_state]
+    severity: critical
+  - id: EU-MDR-23.3d
+    ref: MDR Annex I 23.3(d)
+    title: Sterile packaging - name and address of the manufacturer
+    applies_if: "plm.sterile and pack_level == 'UNIT'"
+    na_justification: "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label."
+    requires: [manufacturer]
+    severity: critical
+  - id: EU-MDR-23.3e
+    ref: MDR Annex I 23.3(e)
+    title: Sterile packaging - description of the device
+    applies_if: "plm.sterile and pack_level == 'UNIT'"
+    na_justification: "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label."
+    requires: [device_name, device_description]
+    params: {language_scope: any}       # the languages are judged by Art. 10(11) / LS-001 4.1
+    severity: critical
+  - id: EU-MDR-23.3f
+    ref: MDR Annex I 23.3(f)
+    title: Sterile packaging - the words 'exclusively for clinical investigations'
+    applies_if: "plm.sterile and pack_level == 'UNIT' and plm.intended_for_clinical_investigation"
+    na_justification: "Device is CE-marked and placed on the market, not intended for clinical investigations (PLM); box and shipper are not the sterile packaging."
+  - id: EU-MDR-23.3g
+    ref: MDR Annex I 23.3(g)
+    title: Sterile packaging - the words 'custom-made device'
+    applies_if: "plm.sterile and pack_level == 'UNIT' and plm.is_custom_made"
+    na_justification: "Device is not custom-made (PLM); box and shipper are not the sterile packaging."
+  - id: EU-MDR-23.3h
+    ref: MDR Annex I 23.3(h)
+    title: Sterile packaging - month and year of manufacture
+    applies_if: "plm.sterile and pack_level == 'UNIT'"
+    na_justification: "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label."
+    requires: [manufacture_date]
+    severity: major
+  - id: EU-MDR-23.3i
+    ref: MDR Annex I 23.3(i)
+    title: Sterile packaging - time limit for using the device safely, at least year and month
+    applies_if: "plm.sterile and pack_level == 'UNIT'"
+    na_justification: "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label."
+    requires: [use_by_date]
+    severity: critical
+  - id: EU-MDR-23.3j
+    ref: MDR Annex I 23.3(j)
+    title: Sterile packaging - instruction to check the IFU if the sterile packaging is damaged or unintentionally opened
+    applies_if: "plm.sterile and pack_level == 'UNIT'"
+    na_justification: "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label."
+    requires: [package_damaged]
+    severity: major
+  - id: EU-MDR-ART13.3
+    ref: MDR Art. 13(3)
+    title: Importer name, registered trade name and address on the device, its packaging or an accompanying document
+    applies_if: "manufacturer.country not in eu_member_states and rim.EU.importer_details_on_manufacturer_label"
+    na_justification: "Not printed by the manufacturer: the EU importer adds its own details (sticker on the box or an accompanying document, as Art. 13(3) allows) under the importer quality agreement recorded in RIM (EU.importer_labeling). Simplified for the PoC - to be confirmed by RA EU."
+  - id: EU-MDR-ART10.11
+    ref: MDR Art. 10(11)
+    title: Information in the official Union language(s) determined by the Member States of sale
+    requires: [language_coverage]
+    params: {languages: [en, de, fr, it, es]}
+    severity: major

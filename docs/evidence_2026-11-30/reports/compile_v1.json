@@ -1,0 +1,1449 @@
+{
+  "version": "v1",
+  "count": 45,
+  "workers": 16,
+  "wall_s": 4.75,
+  "sum_cpu_ms": 48172.7,
+  "results": [
+    {
+      "variant_id": "MTC-PB-2015_US_UNIT",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "US-FDA": "1.0.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "US-FDA": "ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "c3886ceb43bbedce90e7fef43663b5163d80d4cb4494d7af6b303a6bfb76b5bf",
+      "pdf_sha256": "dff16f9eb466c9100dadf1196d23ab0b66daf4f2412e4200955373b0e23c4097",
+      "png_sha256": "ee0111dd5614419af3b5f7acae7d2f445157e06e5c3ae999cd53487344b1a11f",
+      "bom_sha256": "aa2561ecd140d84a79555a1adf891eb4732c82ae780ea081693e1fdf0cd0c19e",
+      "layout_scale": 1.0,
+      "min_font_pt": 4.8,
+      "elements": 22,
+      "trace_coverage": {
+        "printed_elements": 21,
+        "traced_to_source_and_requirement": 21
+      },
+      "ms": {
+        "spec": 142.2,
+        "layout_render": 443.9,
+        "bom_write": 8.4,
+        "total": 594.5
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2015_US_BOX",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "US-FDA": "1.0.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "US-FDA": "ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "e98a08b144907acc0aaece8fe1ea7c8f1d32a4d90c616c57606a112ad79c2759",
+      "pdf_sha256": "077fe3fc31d771094d2cff21bc015ca1cc7ec5b7e4b6f9e48807e9ca95b7b399",
+      "png_sha256": "753d088d95bf9567f40588da79f276266afe6bdf040d43df26c3bb9971a4d32c",
+      "bom_sha256": "f81138c9dcf5e2c9735897d1a2ce16a46e24c5591442ea01b918773d12e40c33",
+      "layout_scale": 0.3162,
+      "min_font_pt": 4.726,
+      "elements": 24,
+      "trace_coverage": {
+        "printed_elements": 23,
+        "traced_to_source_and_requirement": 23
+      },
+      "ms": {
+        "spec": 155.7,
+        "layout_render": 878.4,
+        "bom_write": 10.1,
+        "total": 1044.1
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2015_US_SHIPPER",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "US-FDA": "1.0.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "US-FDA": "ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "6565c82e57eb2107e2263ebfe83bfe78f2a64aa96fff7ad656304e6a86e9f4f4",
+      "pdf_sha256": "5dc91ebd73d3fb91f8572054dc90fb23d20bd0058604c97294e7fb245099a5c1",
+      "png_sha256": "aecba42382eb60355ebc784a84abc00d11536a03739901c5b83d6b50fd73921a",
+      "bom_sha256": "20f23fc8dc7ad539aa14d08602efacf3612218099c663b4a20c2e97b74fa14c3",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 23,
+      "trace_coverage": {
+        "printed_elements": 22,
+        "traced_to_source_and_requirement": 22
+      },
+      "ms": {
+        "spec": 156.5,
+        "layout_render": 430.2,
+        "bom_write": 9.0,
+        "total": 595.7
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2015_EU_UNIT",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "d2da1b862ca7e8dfb453c643300be5bf4c7367a25c256184b9e535ce2f030110",
+      "pdf_sha256": "c2d9776421bc92f47d7ac24f9f497226190cbdefe691c38041aff93f2f326687",
+      "png_sha256": "4742282606dd86e4e0e16ca71b8b6df40b3a0cca1b6d6d3e10c1e6794b0a458b",
+      "bom_sha256": "1b62a9a75e9c4b66c36c3b0548838662d13de5703640e137c9f6c1c42f894045",
+      "layout_scale": 0.9289,
+      "min_font_pt": 4.779,
+      "elements": 29,
+      "trace_coverage": {
+        "printed_elements": 28,
+        "traced_to_source_and_requirement": 28
+      },
+      "ms": {
+        "spec": 136.5,
+        "layout_render": 780.7,
+        "bom_write": 10.9,
+        "total": 928.2
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2015_EU_BOX",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "1977cb3792230953f7f8acdf85e25bcd09e4faff0f9a32add8679e2f967bb83a",
+      "pdf_sha256": "aafb5969f4f2f798eb7236b6759211c4d7c439a33515b815236606d0eeceb1bc",
+      "png_sha256": "0283b8f951cb60e013b95d55f243f9f8c4aad766c28bd922160d3f8dd3c4558c",
+      "bom_sha256": "1e8939d78b702a24784d80fd05cca623bad37c786dd97a7c5a2889e10cf2f4f5",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 33,
+      "trace_coverage": {
+        "printed_elements": 32,
+        "traced_to_source_and_requirement": 32
+      },
+      "ms": {
+        "spec": 154.4,
+        "layout_render": 533.3,
+        "bom_write": 11.0,
+        "total": 698.8
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2015_EU_SHIPPER",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "7c448e1fccf37db5c8572d7cbe0dae42db4b2a899832d977dcba26f6b43c14b9",
+      "pdf_sha256": "bdc30b1cb3006438d11a3b57b72026f6427f8806b913f5742bb5cbc1a12af60b",
+      "png_sha256": "36ec2fedc66905f86181cf6fa30de7fd8d4db69bac25fd52d5815bfdb625126e",
+      "bom_sha256": "75b1de1a7ca15542ed303a12f3f9c04953177e75785fb4d3ff176198c00d1bc3",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 28,
+      "trace_coverage": {
+        "printed_elements": 27,
+        "traced_to_source_and_requirement": 27
+      },
+      "ms": {
+        "spec": 162.8,
+        "layout_render": 496.4,
+        "bom_write": 11.7,
+        "total": 670.9
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2015_JP_UNIT",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "JP-PMD": "fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "4b6b5cd36d418820dd31af5e0e2325a2ec9c927069fc95c3b399f80a5535a990",
+      "pdf_sha256": "1f6bd857e93e150add0155614357721d32bb433db246fd99e555cabed45dadf6",
+      "png_sha256": "97f2cb27465811745860f638983dd21de95872771275072d9425d51a450a8c69",
+      "bom_sha256": "66bd912123b05da22e634e61f6aff03be9bf49652778febdaafc847817aa5439",
+      "layout_scale": 0.5349,
+      "min_font_pt": 4.66,
+      "elements": 29,
+      "trace_coverage": {
+        "printed_elements": 28,
+        "traced_to_source_and_requirement": 28
+      },
+      "ms": {
+        "spec": 154.0,
+        "layout_render": 2322.5,
+        "bom_write": 11.2,
+        "total": 2487.6
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2015_JP_BOX",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "JP-PMD": "fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "889500ae7a255622eafafc7a070a34b38f16c6ce76a0f8913356ea06210e01bd",
+      "pdf_sha256": "3a760fd08eed2caa10d439f05afdb7100b04f7f0429c934f40c0b7bdc95093f5",
+      "png_sha256": "f0c4fe51a8b62b726b77d69025464cf4275273a517f4e4d9e0eda78af1554f89",
+      "bom_sha256": "8d516d94a7e00e169e4ec183e6bd452d0876b70f4d030c047415c4cb2dafc5f5",
+      "layout_scale": 0.3088,
+      "min_font_pt": 4.724,
+      "elements": 31,
+      "trace_coverage": {
+        "printed_elements": 30,
+        "traced_to_source_and_requirement": 30
+      },
+      "ms": {
+        "spec": 144.6,
+        "layout_render": 2503.3,
+        "bom_write": 10.2,
+        "total": 2658.1
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2015_JP_SHIPPER",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "JP-PMD": "fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "008757fdc60f7f23e33e293de3655e56705034a224569d4d810773c706d42b00",
+      "pdf_sha256": "07af60f70f95cfe65a060f58480fc585ad99cfa9b4ff7a675e4817ee6c65e2a3",
+      "png_sha256": "9cfdf198f06facbde7bd5f7578a1f3a65ad3c2876829836d5831cb46b02978d5",
+      "bom_sha256": "d706e1d162d11108917bfaaed653276566a9b73c78c9c6e8a85373e00f70ca28",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 30,
+      "trace_coverage": {
+        "printed_elements": 29,
+        "traced_to_source_and_requirement": 29
+      },
+      "ms": {
+        "spec": 139.7,
+        "layout_render": 1703.6,
+        "bom_write": 8.4,
+        "total": 1851.8
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2515_US_UNIT",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "US-FDA": "1.0.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "US-FDA": "ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "95e5c6076893fe7e441a111a1c559b98368545f2912e791fd89f8b1f19120ce7",
+      "pdf_sha256": "304db88c6e89a647f84a4f9cc1ef40c50c798c50ca838d6f9f3d1262a33bec47",
+      "png_sha256": "bec9c35ff1330771dd8f278b8e5741ddcd1d54da3277e0de654431445ccfe014",
+      "bom_sha256": "a5b81977a1c27c3bf31e4613295b874f2cb1b7f52bd3f9c988d9317d1e6b968b",
+      "layout_scale": 1.0,
+      "min_font_pt": 4.8,
+      "elements": 22,
+      "trace_coverage": {
+        "printed_elements": 21,
+        "traced_to_source_and_requirement": 21
+      },
+      "ms": {
+        "spec": 132.0,
+        "layout_render": 395.9,
+        "bom_write": 8.3,
+        "total": 536.2
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2515_US_BOX",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "US-FDA": "1.0.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "US-FDA": "ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "b367b594954e383bd9527b739c5e3222a63004ded48c60ff4b6f58b05400a717",
+      "pdf_sha256": "6fdf9c4bb455709cf9734e14a60f0b1b4f022c0b8f83a4762076b6c57409fad0",
+      "png_sha256": "553e28606c30aad00662a07ebc1cf57272cac7e5d19a4709a2e94e43131e22b4",
+      "bom_sha256": "82c3ed8f62492b3bda9116a285f37fc38b2ca2916a4be3944b23589810a8b322",
+      "layout_scale": 0.3162,
+      "min_font_pt": 4.726,
+      "elements": 24,
+      "trace_coverage": {
+        "printed_elements": 23,
+        "traced_to_source_and_requirement": 23
+      },
+      "ms": {
+        "spec": 139.2,
+        "layout_render": 867.0,
+        "bom_write": 9.9,
+        "total": 1016.1
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2515_US_SHIPPER",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "US-FDA": "1.0.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "US-FDA": "ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "424b101d5630b2fe4f224bd22bc28759c7e71b2aaae46e63e30a19154fe2656a",
+      "pdf_sha256": "c8f3e8e65b9fb578303201ebfbb7fb633ff9eadf5d4caba6a844baa960f274a1",
+      "png_sha256": "0e58896a28354c8a831f387f45ca246571c32010d635e18f4ab9c3e005e6801e",
+      "bom_sha256": "84d6ee5c5d8bec4c26f2efc5f2cea55196ff8ff52171e7be45ef2e0277324d94",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 23,
+      "trace_coverage": {
+        "printed_elements": 22,
+        "traced_to_source_and_requirement": 22
+      },
+      "ms": {
+        "spec": 151.2,
+        "layout_render": 419.4,
+        "bom_write": 8.2,
+        "total": 578.7
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2515_EU_UNIT",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "07a8cbbc0a8b622ea927a2d09518b57e94c3b6e1d3f359fd56721562bed2850a",
+      "pdf_sha256": "332f77ade1990a409119ca721edc7ef00a8ebd1c1957df2e576f7ffe3a49a1d9",
+      "png_sha256": "ba681826f0c92a223224d0aa38965b1f6cc610a1c0f44511877b3f9fcbb30ac4",
+      "bom_sha256": "4fdabd6ea35ff676791c4dac7854b6a180afa6add75942afa86b0bd0619e923b",
+      "layout_scale": 0.9289,
+      "min_font_pt": 4.779,
+      "elements": 29,
+      "trace_coverage": {
+        "printed_elements": 28,
+        "traced_to_source_and_requirement": 28
+      },
+      "ms": {
+        "spec": 158.8,
+        "layout_render": 780.3,
+        "bom_write": 11.3,
+        "total": 950.5
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2515_EU_BOX",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "517992127a17432a25eac2ce08ace0dd81f18dff529ebda4845efa99fd5ec92a",
+      "pdf_sha256": "7438172bef01ede716328c5505a544fb385820b73516b7068b74b091943086ed",
+      "png_sha256": "1504dfb3da4310ee33a4bea824ddeb77d7f7f780f3bd3f2718ec295a210c81d2",
+      "bom_sha256": "bd4bf146f8f7d6bc95d2d6e3ec3a9674d912bafe81f11ea3f1e252969e297007",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 33,
+      "trace_coverage": {
+        "printed_elements": 32,
+        "traced_to_source_and_requirement": 32
+      },
+      "ms": {
+        "spec": 148.7,
+        "layout_render": 524.4,
+        "bom_write": 11.4,
+        "total": 684.5
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2515_EU_SHIPPER",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "8cbb0a12ce94058916ee5e84fbb63d8794ada48265b332c93e7c9d3cc9b23dea",
+      "pdf_sha256": "c5d74acd7121336e24faa14b1ac044a1aa83bf36cd5b6f6b7927437caae620e2",
+      "png_sha256": "f3b2f35b9798bc415b2052eea001d80de2d4b3b0d2f52267d8ee0555520d17d6",
+      "bom_sha256": "5867d0b48c2e92d10fe5d961dc7c9a63e42b0f0517254f9d0dd0c1fb6a88fc8a",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 28,
+      "trace_coverage": {
+        "printed_elements": 27,
+        "traced_to_source_and_requirement": 27
+      },
+      "ms": {
+        "spec": 157.7,
+        "layout_render": 469.3,
+        "bom_write": 10.1,
+        "total": 637.0
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2515_JP_UNIT",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "JP-PMD": "fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "042b30716136647f28322908aa0897f0346d56cde6661565d8c677115b710686",
+      "pdf_sha256": "71976d835bc178aee9caf585963cb250478cc5d29e89786c22891688181d1522",
+      "png_sha256": "2e822c545e0b14caf69740be40dffd4de69b7fab3ee3ff8e95fa8f58a72cceec",
+      "bom_sha256": "7fc8d9a0968e0cc26163d4486b96d8454e44f5d58f8627f73ca2d09e47967ccb",
+      "layout_scale": 0.5349,
+      "min_font_pt": 4.66,
+      "elements": 29,
+      "trace_coverage": {
+        "printed_elements": 28,
+        "traced_to_source_and_requirement": 28
+      },
+      "ms": {
+        "spec": 165.5,
+        "layout_render": 2361.5,
+        "bom_write": 10.7,
+        "total": 2537.8
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2515_JP_BOX",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "JP-PMD": "fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "184fc41b58c189043c4b34ae37f427ae0267a6b82894d9c1f528835128351f8a",
+      "pdf_sha256": "001cacba58246d758ed0f875437a4ac710bc64c7688ba6c5f79bd7ac7c193464",
+      "png_sha256": "c7f5d3236ce479ffd01221dc29ec4d592a46bf6e0bc6c4766237858bc1738b57",
+      "bom_sha256": "a4ed6710f178a86bb50086b0a9efa8813721ac16ad9641a52d207bd0f6fa808a",
+      "layout_scale": 0.3088,
+      "min_font_pt": 4.724,
+      "elements": 31,
+      "trace_coverage": {
+        "printed_elements": 30,
+        "traced_to_source_and_requirement": 30
+      },
+      "ms": {
+        "spec": 89.3,
+        "layout_render": 2201.3,
+        "bom_write": 6.7,
+        "total": 2297.3
+      }
+    },
+    {
+      "variant_id": "MTC-PB-2515_JP_SHIPPER",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "JP-PMD": "fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "0d423c569c729507c83794dad871208e5e4da4c1d4e9e20c7178d929f04fde58",
+      "pdf_sha256": "4508ba3086306860a93ef7984d484c900e5ae71e8378e0e64d2bd8f7a7f8afab",
+      "png_sha256": "33fdc8b058ef64a0d8c642b2a3bd52913a28683fdaa0e1f847006e34977f6adc",
+      "bom_sha256": "6a5864b5d83d5d4c3bbf800175a230e946a2b9731b2bec9c25f988a01e940181",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 30,
+      "trace_coverage": {
+        "printed_elements": 29,
+        "traced_to_source_and_requirement": 29
+      },
+      "ms": {
+        "spec": 87.7,
+        "layout_render": 1734.9,
+        "bom_write": 11.1,
+        "total": 1833.7
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3015_US_UNIT",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "US-FDA": "1.0.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "US-FDA": "ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "7aa90df82ccc6ca6e541e1e99e8d88a1276f9fc06a541e3444a9143fd90694e4",
+      "pdf_sha256": "eddd088ea5d6e99039013a04d99e1926bc94291d6f3c9a86666237982ff23a13",
+      "png_sha256": "20a8db32f4a40e82f9fdc42677e163ca4b30c5ab20b4eef0009eb3a36409d8a4",
+      "bom_sha256": "ff41d9e54788648aa0ff9e76b67ad10e77c9980881ccd1cba8bd43b1d24bd3d4",
+      "layout_scale": 1.0,
+      "min_font_pt": 4.8,
+      "elements": 22,
+      "trace_coverage": {
+        "printed_elements": 21,
+        "traced_to_source_and_requirement": 21
+      },
+      "ms": {
+        "spec": 89.0,
+        "layout_render": 273.5,
+        "bom_write": 9.7,
+        "total": 372.2
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3015_US_BOX",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "US-FDA": "1.0.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "US-FDA": "ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "886663efefc436da68b3ad99c7fe5bc3ecf8fb2cc406e1deba1054925660e2af",
+      "pdf_sha256": "61b2325aa12292fe70bb4824c9aece5eee867690f3cc17062034119cfa02c232",
+      "png_sha256": "29fa4fba1aeb44389eda01dad10f0f7e16cdfe13ea8acbd7836fd7bfd8568f7c",
+      "bom_sha256": "8a4d00d4cd5b407ffeba97c4e6c73f862399ce3ead36365b2e3251a186b7542e",
+      "layout_scale": 0.3162,
+      "min_font_pt": 4.726,
+      "elements": 24,
+      "trace_coverage": {
+        "printed_elements": 23,
+        "traced_to_source_and_requirement": 23
+      },
+      "ms": {
+        "spec": 78.4,
+        "layout_render": 746.5,
+        "bom_write": 8.8,
+        "total": 833.6
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3015_US_SHIPPER",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "US-FDA": "1.0.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "US-FDA": "ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "b4cbc1c1c9b5ce3f583ceaec4facfb0189948ea38034bebbee9f8e2666541009",
+      "pdf_sha256": "cc335179c028057ee9cbae8e56d479086b996ee59e713f75b670d47b42862ebe",
+      "png_sha256": "c0ac4006c16a2f14cb7d1b0eb4d05eb3ec8fec4c4511454feab2444278661f99",
+      "bom_sha256": "08e0b57c24bb143aa0f1de9eb6ab42cb562064b17f6b4b1042d5b32f0667e29c",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 23,
+      "trace_coverage": {
+        "printed_elements": 22,
+        "traced_to_source_and_requirement": 22
+      },
+      "ms": {
+        "spec": 81.0,
+        "layout_render": 294.7,
+        "bom_write": 9.6,
+        "total": 385.3
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3015_EU_UNIT",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "22f3b28a4df3e2026be5e89637d5d88f475466d969ce5b7a8b72edcecdd91a86",
+      "pdf_sha256": "c4b586493ba7a3822b52e4c04c62991313b6557e7abc48bf4e193a02db7e1588",
+      "png_sha256": "d7d2329504342b238f7000fb0343ee3525bd936c78f275535d3e3aec6da9fe60",
+      "bom_sha256": "7f897f6581882435c1a6675b74cfdaac5e56bc9c2140771e3ec035176ed926d5",
+      "layout_scale": 0.9289,
+      "min_font_pt": 4.779,
+      "elements": 29,
+      "trace_coverage": {
+        "printed_elements": 28,
+        "traced_to_source_and_requirement": 28
+      },
+      "ms": {
+        "spec": 89.1,
+        "layout_render": 729.7,
+        "bom_write": 9.3,
+        "total": 828.0
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3015_EU_BOX",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "03715aa1818556964f55f36ff24a40e770ce0b2c2d5e1f0e2d8fe2d36e7a1763",
+      "pdf_sha256": "9c57bee218a70b01c8c6b022134d887e38f6470993a9658e37bcff17c5a38c30",
+      "png_sha256": "03d49df43d71795ccb9aea1b9c1afeadeef75e1b4bc59b64b523138f88cc6654",
+      "bom_sha256": "c382976c602f5546c3928a231684f4a958785c6304a503b56df84701c6fe5f7e",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 33,
+      "trace_coverage": {
+        "printed_elements": 32,
+        "traced_to_source_and_requirement": 32
+      },
+      "ms": {
+        "spec": 94.2,
+        "layout_render": 419.8,
+        "bom_write": 13.5,
+        "total": 527.6
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3015_EU_SHIPPER",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "d358b40712dbe50e724d641c7cd4a473a4083b92b07af1f170999c5d6b971450",
+      "pdf_sha256": "874471b00433f0dc43de988a124dd8dafcfd66f59af63c626e77290acb898139",
+      "png_sha256": "05065b0e9070c5b0ba65c796935f215341b2b96656567cc182b5a8902a5ec1c9",
+      "bom_sha256": "ed446f76327679fc2ca841b60bc7bd888b007155ee055bff660b62e26bf7384a",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 28,
+      "trace_coverage": {
+        "printed_elements": 27,
+        "traced_to_source_and_requirement": 27
+      },
+      "ms": {
+        "spec": 94.1,
+        "layout_render": 379.9,
+        "bom_write": 10.7,
+        "total": 484.7
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3015_JP_UNIT",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "JP-PMD": "fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "9f40525e6793160feb596c394ff15e7a384f43a8ffa9d9b94ab22a40dd3b542d",
+      "pdf_sha256": "f2a0eabfa244090609037eaa8cf494bfff6e7a29b5d3530abacd4bca69d6ff83",
+      "png_sha256": "e7644a36f9751e5eeda96c6432ff4b460519892db6524386dfefdaad5fc92deb",
+      "bom_sha256": "297782b13f1e444b7add62046c2d5dce78266786ba0f49befe98206d52ed7649",
+      "layout_scale": 0.5349,
+      "min_font_pt": 4.66,
+      "elements": 29,
+      "trace_coverage": {
+        "printed_elements": 28,
+        "traced_to_source_and_requirement": 28
+      },
+      "ms": {
+        "spec": 94.0,
+        "layout_render": 1865.3,
+        "bom_write": 6.7,
+        "total": 1966.0
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3015_JP_BOX",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "JP-PMD": "fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "3fcb5e4484a9755c7292c5b42acfb3ab4abee38f57e0cf86a9433ce707262368",
+      "pdf_sha256": "74cb7b3c97dd1a1018701736743fabf58776b4c85261b1bd143bd4620d5742d1",
+      "png_sha256": "62ded543d3afcebceed75a4c368b55bff71446ba882ca4fbf36a31408a053ced",
+      "bom_sha256": "a981117f3bfabb2d4eb4ed25b13db983df75ad8544571fbe72ebaa9797f61897",
+      "layout_scale": 0.3088,
+      "min_font_pt": 4.724,
+      "elements": 31,
+      "trace_coverage": {
+        "printed_elements": 30,
+        "traced_to_source_and_requirement": 30
+      },
+      "ms": {
+        "spec": 99.3,
+        "layout_render": 2041.5,
+        "bom_write": 8.6,
+        "total": 2149.4
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3015_JP_SHIPPER",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "JP-PMD": "fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "3a6708c9c67c621c08ca9bf11d6f839da3e2533787bcdd06bcce6d4041531758",
+      "pdf_sha256": "d993b2e41fddd29df39f48434baef48a587dde49c1c6ca0f225803c22d6762dc",
+      "png_sha256": "7414f746c5d46f1ef81e5fdc5913dc4b80dac16335b12d46370aa3eea838ab99",
+      "bom_sha256": "4000f6a0db4f9ed93f0c942fae2423e3f6f71c0d222322d1dfb7a2eea7dd485e",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 30,
+      "trace_coverage": {
+        "printed_elements": 29,
+        "traced_to_source_and_requirement": 29
+      },
+      "ms": {
+        "spec": 91.2,
+        "layout_render": 1695.7,
+        "bom_write": 10.7,
+        "total": 1797.7
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3515_US_UNIT",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "US-FDA": "1.0.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "US-FDA": "ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "27667478e27ea2ae730fc25aaf9a2a9e1032b0a48e8dbbfe7c3c7ef596a8d22c",
+      "pdf_sha256": "d8bad5c14c73992230da0044595145f3131563671f7dea7bdbfba5c7e26bdc72",
+      "png_sha256": "f4e8accd6a6ef466e511fc543bf2b2ecd309d4265d333d926516452cf53e7215",
+      "bom_sha256": "b1cac8faae56bc276b7e14ca0e7a80f59ce957f71a2be0b0c59e87b49adbbe73",
+      "layout_scale": 1.0,
+      "min_font_pt": 4.8,
+      "elements": 22,
+      "trace_coverage": {
+        "printed_elements": 21,
+        "traced_to_source_and_requirement": 21
+      },
+      "ms": {
+        "spec": 96.2,
+        "layout_render": 302.4,
+        "bom_write": 10.1,
+        "total": 408.7
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3515_US_BOX",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "US-FDA": "1.0.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "US-FDA": "ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "82c46fd304bea6bf579b2360807d2078fd23aed0deef158ec57d41e115e04fb8",
+      "pdf_sha256": "6a190fee7b418b13a4378d01cfd019a23f163b8d3bf850c23ffc7b5b5c250b11",
+      "png_sha256": "20b4f6b789f9ab077efbe58809543a4a6d1af044b9d48886c003c29ed33a564d",
+      "bom_sha256": "0e1a0cbf8b94aa5dd18985390af0f6a66f6f56dab4afc171d2a9b0fdf8d857a4",
+      "layout_scale": 0.3162,
+      "min_font_pt": 4.726,
+      "elements": 24,
+      "trace_coverage": {
+        "printed_elements": 23,
+        "traced_to_source_and_requirement": 23
+      },
+      "ms": {
+        "spec": 94.2,
+        "layout_render": 709.1,
+        "bom_write": 10.7,
+        "total": 814.1
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3515_US_SHIPPER",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "US-FDA": "1.0.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "US-FDA": "ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "35eebf3ca8cdf7715211956303d44089fa791a00eaf28f6f454d871362e99a96",
+      "pdf_sha256": "7d0b02ced8c51e0211fb051d53af0d734d219bde19dbd64ca24a3e0f234e23bd",
+      "png_sha256": "bd47b6e0bcf76690912910cfab587fd5174680a5109a1038b90bf8deac34b2d0",
+      "bom_sha256": "3910a7fcceb05173db1c0a765b91e17886fa4fca6a780ed343c23713cdd089ac",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 23,
+      "trace_coverage": {
+        "printed_elements": 22,
+        "traced_to_source_and_requirement": 22
+      },
+      "ms": {
+        "spec": 110.8,
+        "layout_render": 308.4,
+        "bom_write": 8.3,
+        "total": 427.5
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3515_EU_UNIT",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "69ab95ce25278eb51c35126d6060044fb5e8d6e4e7a22cdc6acbed79acc018d8",
+      "pdf_sha256": "b988a6f1ea4f079f0633769982b5706d336e8322540354b697c4194409bc3a88",
+      "png_sha256": "2666b4a37059e8cfb2110c1f31949ef3bc0e1bbcd35164883788db63ab988a37",
+      "bom_sha256": "1470631634273c6d2a021870bad6939bba421d423237384ff34c8a1a71f62b48",
+      "layout_scale": 0.9289,
+      "min_font_pt": 4.779,
+      "elements": 29,
+      "trace_coverage": {
+        "printed_elements": 28,
+        "traced_to_source_and_requirement": 28
+      },
+      "ms": {
+        "spec": 86.7,
+        "layout_render": 665.1,
+        "bom_write": 10.9,
+        "total": 762.7
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3515_EU_BOX",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "3ceb34e57d24e3fc1b45d5acf56a1d14ddc623ff055f9c0b25c4d27f7fde2cbd",
+      "pdf_sha256": "ddb7a37eebbf830975fa3ad4dcd9fe317996888ba3cbde11015d4393418f9fe8",
+      "png_sha256": "503e5eada58cf82ed38ce7703b675dde99c5383e80ab43c8ac6c126ac4590621",
+      "bom_sha256": "2264afb6051e0e41a7f650c68fdd7e5a48f8a7db38e7731e4e03108f9c580360",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 33,
+      "trace_coverage": {
+        "printed_elements": 32,
+        "traced_to_source_and_requirement": 32
+      },
+      "ms": {
+        "spec": 86.3,
+        "layout_render": 404.7,
+        "bom_write": 11.3,
+        "total": 502.3
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3515_EU_SHIPPER",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "e3b7affe502c01209a61942ce0cf2391f7f6b1e980fcb54d8833336385385da6",
+      "pdf_sha256": "aad4e0fa2ddb6c3f4984198400e6bb9f14980f98750941c04ecdb32f4a287a2a",
+      "png_sha256": "06f050f9a675e589c29fd801190f1772f16530448b126c09240b512d6ccfcd3b",
+      "bom_sha256": "444f44e3039d4f8078b4377502dcf712356f8055407c80053a1e55ead992a569",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 28,
+      "trace_coverage": {
+        "printed_elements": 27,
+        "traced_to_source_and_requirement": 27
+      },
+      "ms": {
+        "spec": 86.4,
+        "layout_render": 322.0,
+        "bom_write": 10.7,
+        "total": 419.1
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3515_JP_UNIT",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "JP-PMD": "fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "50f81b30e1d09e34fbfa461be83f9e8ab4a8ca9ea04b44e038bf1e088eb3f6b9",
+      "pdf_sha256": "8917acc2dad687a0ad41ba36192ad74292a38f6ada8d15dfc2c068ea692f15c3",
+      "png_sha256": "60b274863a89d1e702348bfac9550842a5f4f47a208acfdd515a53f727a2c998",
+      "bom_sha256": "2d9f3f20bca6573f4926d3de36af61202d2b01190036c371ee450960b6833e76",
+      "layout_scale": 0.5349,
+      "min_font_pt": 4.66,
+      "elements": 29,
+      "trace_coverage": {
+        "printed_elements": 28,
+        "traced_to_source_and_requirement": 28
+      },
+      "ms": {
+        "spec": 111.5,
+        "layout_render": 1795.9,
+        "bom_write": 6.0,
+        "total": 1913.4
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3515_JP_BOX",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "JP-PMD": "fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "257ffbeae16ec1362f95c8e5fdb29629dc9faaca9407afaa4854e895eb0b04db",
+      "pdf_sha256": "10eac12daa0e36c65ff37be6b70f8646362591d0f1130576670659b908f30ab2",
+      "png_sha256": "87e7f69e4cfe80d792e2fc2be4a63afd0e12c9a0e6dd881fdbfd5efeb54372b0",
+      "bom_sha256": "978f1ddd694575c848e3b424cfc536c564cf7dc7e8c9be2fc41da9007eda95da",
+      "layout_scale": 0.3088,
+      "min_font_pt": 4.724,
+      "elements": 31,
+      "trace_coverage": {
+        "printed_elements": 30,
+        "traced_to_source_and_requirement": 30
+      },
+      "ms": {
+        "spec": 84.2,
+        "layout_render": 1940.0,
+        "bom_write": 7.7,
+        "total": 2031.9
+      }
+    },
+    {
+      "variant_id": "MTC-PB-3515_JP_SHIPPER",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "JP-PMD": "fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "8572f76c3a540e670ff87aed003c1e202e8d78ed1aa67177bd87ec882293b63b",
+      "pdf_sha256": "bc187f9a6f34281fdce165e5d0dcebc1ec3f4534b5ccb2f92def13efbcdbba86",
+      "png_sha256": "f20f58239ad3740da11417fd9eafec4f20d611bba404c7da4b6d2fbd3c3ab82c",
+      "bom_sha256": "ccce4e846ab2ee7592967fa819253f4dd05e0aafaa3437ade6c2d5b71de008f7",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 30,
+      "trace_coverage": {
+        "printed_elements": 29,
+        "traced_to_source_and_requirement": 29
+      },
+      "ms": {
+        "spec": 96.9,
+        "layout_render": 1432.9,
+        "bom_write": 7.7,
+        "total": 1537.5
+      }
+    },
+    {
+      "variant_id": "MTC-PB-4015_US_UNIT",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "US-FDA": "1.0.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "US-FDA": "ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "266d2442e222f92e0ce0606fb5c3206529ad26c48d1770cbad8d3502d033774c",
+      "pdf_sha256": "0786322c656f48b7ae953c48f958674512fa262050173b5323395cb02fc1283d",
+      "png_sha256": "ba620376eda7d86fc41a7b1b88b918ab49c2894eddbfaf0e7cb5b80dc4f82bc4",
+      "bom_sha256": "134b293d4343fcef80876c5ca13f10b715b134ae9f44bbf86f131fb6c3921345",
+      "layout_scale": 1.0,
+      "min_font_pt": 4.8,
+      "elements": 22,
+      "trace_coverage": {
+        "printed_elements": 21,
+        "traced_to_source_and_requirement": 21
+      },
+      "ms": {
+        "spec": 70.1,
+        "layout_render": 298.4,
+        "bom_write": 9.2,
+        "total": 377.7
+      }
+    },
+    {
+      "variant_id": "MTC-PB-4015_US_BOX",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "US-FDA": "1.0.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "US-FDA": "ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "85fae8498684512284b14d91c7f26f168692421080e5daa21b684a541dd78d75",
+      "pdf_sha256": "e132d783ed5a593efc3f2456756c39902169cf9f22231aa48b05302a3c03c9c1",
+      "png_sha256": "eefa4888e9cdcdea9bfd7221ba219e85abfad61437c5e6a59214d9e29670b160",
+      "bom_sha256": "e8a0ad0874c5c34f840f900c086c713dae7adebfc3e1dbe005de63afa20f2a0d",
+      "layout_scale": 0.3162,
+      "min_font_pt": 4.726,
+      "elements": 24,
+      "trace_coverage": {
+        "printed_elements": 23,
+        "traced_to_source_and_requirement": 23
+      },
+      "ms": {
+        "spec": 98.1,
+        "layout_render": 738.9,
+        "bom_write": 9.3,
+        "total": 846.3
+      }
+    },
+    {
+      "variant_id": "MTC-PB-4015_US_SHIPPER",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "US-FDA": "1.0.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "US-FDA": "ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "022a1f7a6792c14903772b1d5db7952b4b535831a9bc5b224e3900adcc3e9630",
+      "pdf_sha256": "2f2aebc29f5b05d35cb83e60172a7a0a59b69db4ea9a51111907e95e05165988",
+      "png_sha256": "ca28fb2eb757542c0d711be6e2faadc3395d04f7ddfa620f2eb7a68596535976",
+      "bom_sha256": "6d9da4077703110cb8cfee6c8b6af296337c1604aabfb369b4f1f999ec1993e0",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 23,
+      "trace_coverage": {
+        "printed_elements": 22,
+        "traced_to_source_and_requirement": 22
+      },
+      "ms": {
+        "spec": 91.3,
+        "layout_render": 307.0,
+        "bom_write": 9.3,
+        "total": 407.6
+      }
+    },
+    {
+      "variant_id": "MTC-PB-4015_EU_UNIT",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "c0d97f7bb4e0435fd621a77ff47cc0b50d192770e57840bc9a7b6774fc476d65",
+      "pdf_sha256": "2aed65b908cebfc7594c88dde33ebe22083b2c885c36cc8052fe85fcc83663d8",
+      "png_sha256": "7213d9bef6acc35b856a4389fd2882340c99c499a195d116d5de3502f51029ee",
+      "bom_sha256": "5f1c9c1a12438901b9cd4c5cb08f67d35c21158310cbbdd3ebfb9eaca5c8f060",
+      "layout_scale": 0.9289,
+      "min_font_pt": 4.779,
+      "elements": 29,
+      "trace_coverage": {
+        "printed_elements": 28,
+        "traced_to_source_and_requirement": 28
+      },
+      "ms": {
+        "spec": 99.2,
+        "layout_render": 668.7,
+        "bom_write": 9.7,
+        "total": 777.6
+      }
+    },
+    {
+      "variant_id": "MTC-PB-4015_EU_BOX",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "3cf4ed26de6dbc63699f383d63928560de1e8ed91a696560861ff4d0c5939825",
+      "pdf_sha256": "57462fe3207093eb042f86a04f020fd8bd936804b82af62dc1a49a4f746bf9f4",
+      "png_sha256": "0f76b43fc2b4a61cb55f0ec093e3a2e21978f488219dd9a0d794ee4fa22fc7a3",
+      "bom_sha256": "6306367bb6223cb802fc2c5815419074ff89e6c235080a067db8e5b38b53daff",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 33,
+      "trace_coverage": {
+        "printed_elements": 32,
+        "traced_to_source_and_requirement": 32
+      },
+      "ms": {
+        "spec": 100.6,
+        "layout_render": 404.9,
+        "bom_write": 12.1,
+        "total": 517.6
+      }
+    },
+    {
+      "variant_id": "MTC-PB-4015_EU_SHIPPER",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "aebdcc91a57e0e664fbfa5bcb6b3d5c038065d2093a51da966f01d81bcb0ebe4",
+      "pdf_sha256": "ab4536b9dafcf30762811ac62d664b764f0c4af3a785fb1faa264ab196a399ed",
+      "png_sha256": "e41b21f393f76f04f1c392973b349fb60cd30b7121cea587462bf8793a4a7fe2",
+      "bom_sha256": "33e0493c6f6ee38a1061068591ff469ec1ebdd3e866c3d888443b9afc59d54db",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 28,
+      "trace_coverage": {
+        "printed_elements": 27,
+        "traced_to_source_and_requirement": 27
+      },
+      "ms": {
+        "spec": 94.8,
+        "layout_render": 345.9,
+        "bom_write": 13.7,
+        "total": 454.4
+      }
+    },
+    {
+      "variant_id": "MTC-PB-4015_JP_UNIT",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "JP-PMD": "fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "4f8a2e7a1292572c9988a2bb0bb3fba4806ec487185a5b5cedea4ad111927594",
+      "pdf_sha256": "eea62309e22997bf13e75d3f9df7b68da5642518b8b180aa8d92e68bfdd92104",
+      "png_sha256": "7dba522b4522f623e7a4cd188d5a3ce64ce3b63a7cf2c89b0d3e4f8dfb2afef9",
+      "bom_sha256": "bed768ef0b3d0ec54d3fa8d42dc5174a4f1419dabdd1dc07cbe7640d32ca839b",
+      "layout_scale": 0.5349,
+      "min_font_pt": 4.66,
+      "elements": 29,
+      "trace_coverage": {
+        "printed_elements": 28,
+        "traced_to_source_and_requirement": 28
+      },
+      "ms": {
+        "spec": 95.3,
+        "layout_render": 1346.9,
+        "bom_write": 6.4,
+        "total": 1448.6
+      }
+    },
+    {
+      "variant_id": "MTC-PB-4015_JP_BOX",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "JP-PMD": "fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "ae3c9dedaeada737334898b2a685cc53c862fb99bf879291d251d50d2f28fb56",
+      "pdf_sha256": "7dfd9bbeedbb6cb091b24b2a8d5993af13cb5db60f41dd32d2042068debef640",
+      "png_sha256": "a24bf04f2180bf144f3f3aba0abe6d2a0fb90d76698e8b99cee5cc0832a443ff",
+      "bom_sha256": "9b5e3e6b2e122cbb1781818b93aa7563806a7aee2749563950ea7ce4ad803a57",
+      "layout_scale": 0.3088,
+      "min_font_pt": 4.724,
+      "elements": 31,
+      "trace_coverage": {
+        "printed_elements": 30,
+        "traced_to_source_and_requirement": 30
+      },
+      "ms": {
+        "spec": 97.5,
+        "layout_render": 1395.2,
+        "bom_write": 6.0,
+        "total": 1498.7
+      }
+    },
+    {
+      "variant_id": "MTC-PB-4015_JP_SHIPPER",
+      "version": "v1",
+      "symbol_pack": "ISO15223-1:2021",
+      "rule_packs": {
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "rule_pack_sha256": {
+        "JP-PMD": "fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb",
+        "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+        "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+      },
+      "spec_sha256": "ac86d8af6ecb25f0bdc077cde99456257a4bc56da9ab13739e6df42f40282469",
+      "pdf_sha256": "44a27eff45df5f1d70670653f4970f0275699f3e3e1d9995cd1b821815337a59",
+      "png_sha256": "dda979aa3ab0c2e06a7980541fe919bd1cd4c21c6cd9a08e7d3f886e7d9db757",
+      "bom_sha256": "6be65bf27501134f5460496fcf5327b1a2020395d971586d42c5b0b1b8acdfe4",
+      "layout_scale": 1.0,
+      "min_font_pt": 5.0,
+      "elements": 30,
+      "trace_coverage": {
+        "printed_elements": 29,
+        "traced_to_source_and_requirement": 29
+      },
+      "ms": {
+        "spec": 88.0,
+        "layout_render": 986.0,
+        "bom_write": 7.0,
+        "total": 1081.0
+      }
+    }
+  ]
+}

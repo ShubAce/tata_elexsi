@@ -1,0 +1,14 @@
+# Baseline active configuration (v1 labels). Runtime changes (e.g. change C1 activating
+# ISO 15223-1 Amd 1:2025 for the EU) are written to out/state/active.yaml by later stages;
+# "python -m labeltwin demo-reset" restores this baseline.
+rule_packs:
+  EU-MDR: 1.2.1
+  US-FDA: 1.0.0
+  JP-PMD: 0.9.0
+  GS1-UDI: 1.1.1
+  LS-001: 2.4.0
+symbol_pack:
+  US: ISO15223-1:2021
+  EU: ISO15223-1:2021
+  JP: ISO15223-1:2021
+label_version: v1

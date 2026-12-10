@@ -1,0 +1,72 @@
+# Rule pack (standard as code): GS1 system / UDI carrier rules (all markets).
+pack_id: GS1-UDI
+title: GS1 Application Identifiers, symbologies and HRI for UDI carriers
+version: 1.1.1
+effective_from: "2024-01-01"
+status: released
+owner: Labeling Engineering
+market: ALL
+source: GS1 General Specifications (AI definitions, check digit, HRI rules, 5.12.3 symbol specification tables); ISO/IEC 16022 (Data Matrix ECC 200); ISO/IEC 15417 (Code 128)
+changelog:
+  - {version: 1.1.1, date: "2026-11-30", change: "the declared symbol specification names its GS1 table (regulated healthcare, non-retail, not scanned in general distribution); the shipper GS1-128 is NOT sized for general-distribution scanning (README limitations)"}
+  - {version: 1.1.0, date: "2026-11-30", change: "AI (11) accepts DD=00 like AI (17); symbol dimensions (X-dimension, GS1-128 bar height) checked against a declared symbol specification; GS1-XDIM raised to major"}
+  - {version: 1.0.0, date: "2024-01-01", change: "baseline"}
+application_identifiers:
+  "01": {title: GTIN, format: N14, fixed: true, check_digit: true}
+  "10": {title: Batch or lot number, format: X..20, fixed: false}
+  "11": {title: Production date, format: N6, fixed: true, date: YYMMDD, day_00_allowed: true}
+  "17": {title: Expiration date, format: N6, fixed: true, date: YYMMDD, day_00_allowed: true}
+  "21": {title: Serial number, format: X..20, fixed: false}
+symbology:
+  UNIT: GS1_DATAMATRIX
+  BOX: GS1_DATAMATRIX
+  SHIPPER: GS1_128
+quiet_zone_modules:
+  GS1_DATAMATRIX: 1
+  GS1_128: 10
+min_x_dimension_mm: 0.25
+# Declared symbol specification (SIMPLIFIED - Labeling Engineering values for regulated healthcare trade items
+# scanned manually in hospitals and healthcare distribution; confirm against the current GS1 General
+# Specifications 5.12.3 before production). Automated general-distribution scanning of cases needs GS1-128 with
+# X >= 0.495 mm and >= 31.75 mm bar height - the PoC shipper label does NOT meet that (README limitations).
+symbol_specification:
+  basis: "GS1 General Specifications 5.12.3 - symbol specification table for regulated healthcare non-retail trade items NOT scanned in general distribution (manual scanning in hospitals and healthcare distribution; simplified, to be confirmed). Not met: the general-distribution table (GS1-128 X 0.495-1.016 mm, bar height >= 31.75 mm)"
+  table: regulated healthcare non-retail, not scanned in general distribution
+  GS1_DATAMATRIX: {min_x_mm: 0.254, max_x_mm: 0.615}
+  GS1_128: {min_x_mm: 0.250, max_x_mm: 1.016, min_height_mm: 12.7}
+clauses:
+  - id: GS1-SYNTAX
+    ref: GS1 General Specifications - AI definitions and element string rules
+    title: Encoded element string is valid GS1 syntax (known AIs, lengths, character set, valid dates, FNC1)
+    check: gs1_syntax
+    severity: critical
+  - id: GS1-GTIN-CD
+    ref: GS1 General Specifications 7.9 - check digit calculation
+    title: GTIN-14 mod-10 check digit is correct
+    check: gtin_check_digit
+    severity: critical
+  - id: GS1-HRI
+    ref: GS1 General Specifications - human readable interpretation (HRI) rules
+    title: Human-readable interpretation is present and equals the encoded data
+    check: hri_matches
+    severity: critical
+  - id: GS1-SYMBOLOGY
+    ref: ISO/IEC 16022 / ISO/IEC 15417
+    title: Expected GS1 symbology for the pack level (GS1 DataMatrix on unit and box, GS1-128 on shipper)
+    check: symbology
+    severity: major
+  - id: GS1-QZ
+    ref: ISO/IEC 16022 (1X) / ISO/IEC 15417 (10X)
+    title: Quiet zone free of print (at least 1 module for 2D, 10X for linear)
+    check: quiet_zone
+    severity: major
+  - id: GS1-XDIM
+    ref: GS1 General Specifications 5.12.3 - symbol specification tables (regulated healthcare, simplified)
+    title: Symbol dimensions within the declared symbol specification (X-dimension; GS1-128 bar height) - below the minimum blocks release
+    check: x_dimension
+    severity: major
+  - id: UDI-MASTER
+    ref: MDR Annex VI Part C / 21 CFR 830 / company UDI procedure
+    title: UDI-DI equals ERP GTIN for the SKU and pack level; production identifiers equal the ERP batch record
+    check: udi_matches_master
+    severity: critical

@@ -1,0 +1,27 @@
+class,title,group,severity,markets,n,caught,blocked,recall,lower_95_one_sided,n_misses,seed_failed,extra_failing_checks_per_caught
+D01,GTIN check-digit error in barcode,main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.33
+D02,HRI differs from barcode data,main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.0
+D03,Use-by date differs from ERP batch,main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.11
+D04,Use-by date as MM/DD/YYYY,main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.04
+D05,LOT missing,main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.0
+D07,Market statement missing (Rx only / NB no. / JP approval no.),main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.11
+D08,EU language block missing,main,critical,EU,90,90,90,1.0,0.96726,0,0,0.0
+D11,Barcode GTIN of another pack level,main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.0
+D12,Barcode data of another batch,main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.0
+D13,Wrong catalogue number (REF),main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.0
+D14,Wrong balloon diameter,main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,1.0
+D15,Wrong quantity,main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.82
+D16,Manufacturer address line missing,main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.11
+D17,Unapproved text or claim added,main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.0
+D20,Wrong device characteristic (NP / RBP / GW / length),main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.0
+D21,Shipper breakdown contradicts ERP,main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.0
+D22,Conflicting duplicate date or stray HRI,main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.33
+D23,Required text in PDF but not printed,main,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.06
+D06,EC REP under adopted Amd 1:2025 pack,main,major,EU,90,90,90,1.0,0.96726,0,0,0.0
+D09,Termbase violation,main,major,US+EU+JP,90,90,90,1.0,0.96726,0,0,2.3
+D10,Layout: safe area / overlap / quiet zone,main,major,US+EU+JP,90,90,90,1.0,0.96726,0,0,1.31
+D18,CE marking below 5 mm,main,major,EU,90,90,90,1.0,0.96726,0,0,0.0
+D19,Additional date in a non-ISO format,main,major,US+EU+JP,90,90,90,1.0,0.96726,0,0,1.0
+H01,HOLD-OUT: transposed characters in HRI lot,holdout,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.0
+H02,HOLD-OUT: sterilisation symbol missing,holdout,critical,US+EU+JP,90,90,90,1.0,0.96726,0,0,0.22
+CLEAN,Clean labels (false alarms),clean,,,270,,0,,,,,

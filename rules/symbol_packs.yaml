@@ -1,0 +1,59 @@
+# Symbol packs (versioned symbol library). ISO 15223-1 references with versions.
+# Glyphs are ILLUSTRATIVE simplified vector renderings drawn by labeltwin/symbols.py;
+# production uses licensed ISO artwork.
+element_symbols:
+  manufacturer: "5.1.1"
+  authorised_rep: "5.1.2"
+  manufacture_date: "5.1.3"
+  use_by_date: "5.1.4"
+  lot: "5.1.5"
+  catalogue_number: "5.1.6"
+  sterile_state: "5.2.3"
+  sterile_barrier: "5.2.11"
+  do_not_resterilize: "5.2.6"
+  package_damaged: "5.2.8"
+  keep_away_from_sunlight: "5.3.2"
+  keep_dry: "5.3.4"
+  single_use: "5.4.2"
+  ifu_reference: "5.4.3"
+  caution: "5.4.4"
+  md_symbol: "5.7.7"
+  udi_symbol: "5.7.10"
+packs:
+  ISO15223-1:2021:
+    title: ISO 15223-1:2021 Medical devices - Symbols to be used with information to be supplied by the manufacturer - Part 1
+    edition: "2021"
+    published: "2021-07"
+    status: superseded-in-transition
+    symbols:
+      "5.1.1": {title: Manufacturer, glyph: manufacturer}
+      "5.1.2": {title: Authorized representative in the European Community/European Union, glyph: ec_rep}
+      "5.1.3": {title: Date of manufacture, glyph: date_of_manufacture}
+      "5.1.4": {title: Use-by date, glyph: use_by}
+      "5.1.5": {title: Batch code, glyph: lot}
+      "5.1.6": {title: Catalogue number, glyph: ref}
+      "5.2.3": {title: Sterilized using ethylene oxide, glyph: sterile_eo}
+      "5.2.6": {title: Do not resterilize, glyph: do_not_resterilize}
+      "5.2.8": {title: Do not use if package is damaged and consult instructions for use, glyph: package_damaged}
+      "5.2.11": {title: Single sterile barrier system, glyph: sterile_barrier_single}
+      "5.3.2": {title: Keep away from sunlight, glyph: keep_away_from_sunlight}
+      "5.3.4": {title: Keep dry, glyph: keep_dry}
+      "5.4.2": {title: Do not re-use, glyph: do_not_reuse}
+      "5.4.3": {title: Consult instructions for use or consult electronic instructions for use, glyph: consult_ifu}
+      "5.4.4": {title: Caution, glyph: caution}
+      "5.7.7": {title: Medical device, glyph: md}
+      "5.7.10": {title: Unique device identifier, glyph: udi}
+  ISO15223-1:2021+A1:2025:
+    title: ISO 15223-1:2021 + Amd 1:2025
+    edition: "2021+A1:2025"
+    published: "2025-03"
+    base: ISO15223-1:2021
+    status: current
+    transition_note: "Amd 1:2025 replaced [EC] in symbol 5.1.2 with a jurisdiction placeholder [XX]; for the EU the glyph reads EU REP. EU coexistence: Commission Implementing Decision (EU) 2026/1231, as corrected by the corrigendum OJ L 2026/90511 (22.6.2026), keeps the reference of EN ISO 15223-1:2021 (EC REP) in the Official Journal until 16 June 2031; it is withdrawn from 17 June 2031 (EC REP then loses the presumption of conformity)."
+    overrides:
+      "5.1.2": {title: Authorized representative, glyph: eu_rep, jurisdiction: EU}
+# Glyph variants that represent the same symbol id in different pack versions (used by the
+# blind verifier to report an outdated symbol version instead of a missing symbol).
+glyph_versions:
+  ec_rep: {symbol: "5.1.2", pack: ISO15223-1:2021}
+  eu_rep: {symbol: "5.1.2", pack: ISO15223-1:2021+A1:2025}

@@ -1,0 +1,17 @@
+# Secrets - never commit or zip these (Gemini API key)
+.env
+.env.*
+web/.env
+web/.env.*
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.benchmarks/
+
+# Local demo state and environments (rebuilt by demo-reset and the README's install steps)
+/out/
+/.venv/
+node_modules/

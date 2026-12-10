@@ -1,0 +1,38 @@
+{
+  "_comment": "PLM device specification (synthetic demo data - fictitious product).",
+  "record_id": "PLM-PF-PTCA-RX-REV-C",
+  "product_family_id": "PF-PTCA-RX",
+  "product_family": "Medtec PTCA Balloon Catheter",
+  "trade_name": "Medtec PTCA Balloon Catheter",
+  "device_type": "PTCA balloon catheter, rapid exchange",
+  "design_revision": "C",
+  "sterile": true,
+  "sterilization_method": "ethylene oxide",
+  "single_use": true,
+  "prescription_device": true,
+  "has_use_by_date": true,
+  "contains_medicinal_substance": false,
+  "contains_human_or_animal_tissue": false,
+  "cmr_or_endocrine_disruptor_above_0_1_percent": false,
+  "is_reprocessed_single_use_device": false,
+  "is_custom_made": false,
+  "is_substance_based": false,
+  "is_implantable": false,
+  "intended_for_clinical_investigation": false,
+  "storage": {
+    "keep_dry": true,
+    "keep_away_from_sunlight": true
+  },
+  "technical": {
+    "usable_length_cm": 142,
+    "guidewire_max_in": 0.014,
+    "guidewire_max_mm": 0.36,
+    "nominal_pressure_atm": 6,
+    "rated_burst_pressure_atm": 14
+  },
+  "packaging": {
+    "UNIT": {"description": "Sterile barrier pouch, 1 catheter", "contains_units": 1},
+    "BOX": {"description": "Shelf carton, 5 pouches", "contains_units": 5},
+    "SHIPPER": {"description": "Shipper case, 10 shelf cartons", "contains_units": 50, "contains_boxes": 10}
+  }
+}

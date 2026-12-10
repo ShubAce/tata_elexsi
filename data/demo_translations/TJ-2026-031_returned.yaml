@@ -1,0 +1,51 @@
+# Translation job as RETURNED by an external vendor - SYNTHETIC demo file with SEEDED
+# inconsistencies for the Translation QA demo (see the comments; the QA engine does not read them).
+# Demo translations - linguist approval required in production. Vendor name is fictitious.
+job: TJ-2026-031
+change_order: CO-0003
+vendor: LinguaMed Translations (fictitious)
+returned_on: "2026-11-25"
+source_lang: en
+target_langs: [de, fr, it, es, ja]
+phrases:
+  PH-WARN-RBP:
+    version: 2
+    slot: lang_row
+    source: "Do not exceed the rated burst pressure (RBP) of {rbp} atm."
+    target:
+      de: "Den Nenn-Berstdruck (RBP) von {rbp} atm nicht überschreiten."        # seeded: non-approved term
+      fr: "Ne pas dépasser la pression de rupture nominale (RBP) de {rbp} atm."
+      it: ""                                                                    # seeded: missing
+      es: "Do not exceed the rated burst pressure (RBP) of {rbp} atm."          # seeded: untranslated
+      ja: "定格破裂圧（RBP）{rbp} atmを超えて加圧しないこと。"
+  PH-PRESSURE-LINE:
+    version: 2
+    slot: lang_row
+    source: "Guidewire ≤ {gw_in} in ({gw_mm} mm) · NP {np} atm · RBP {rbp} atm"
+    target:
+      de: "Führungsdraht ≤ {gw_in} in ({gw_mm} mm) · NP {np} atm · RBP {rpb} atm"   # seeded: renamed placeholder
+      fr: "Guide ≤ 0.014 in (0.36 mm) · PN {np} atm · RBP {rbp} atm"              # seeded: hard-coded values, decimal point
+      it: "Filo guida ≤ {gw_in} in ({gw_mm} mm) · NP {np} atm · RBP {rbp} atm"
+      es: "Guía ≤ {gw_in} in ({gw_mm} mm) · NP {np} atm · RBP {rbp} atm"
+      ja: "適合ガイドワイヤー {gw_in} in（{gw_mm} mm）以下／NP {np} atm／RBP {rbp} atm"
+  PH-DEV-DESC:
+    version: 1
+    slot: lang_row
+    langs: [es]
+    source: "PTCA balloon catheter, rapid exchange"
+    target:
+      es: "Catéter de globo para ACTP, de intercambio rápido"                    # seeded: non-approved term
+  PH-SYM-5.2.8:
+    version: 1
+    slot: symbol_caption
+    langs: [ja]
+    source: "Do not use if package is damaged and consult instructions for use"
+    target:
+      ja: "包装が破損している場合は使用せず、使用前に必ず電子添文を参照し、異常がないことを確認すること"   # seeded: overflow
+  PH-SYM-5.1.4:
+    version: 1
+    slot: symbol_caption
+    langs: [ja]
+    source: "Use-by date"
+    target:
+      ja: "有効期限"                                                              # seeded: non-approved term

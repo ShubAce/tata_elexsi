@@ -1,0 +1,46 @@
+# Markets and pack levels (synthetic demo configuration).
+markets:
+  US:
+    name: United States
+    regulator: FDA
+    languages: [en]
+    rule_packs: [US-FDA, GS1-UDI, LS-001]
+    udi_database: GUDID
+  EU:
+    name: European Union
+    regulator: EU MDR - Regulation (EU) 2017/745
+    languages: [en, de, fr, it, es]
+    rule_packs: [EU-MDR, GS1-UDI, LS-001]
+    udi_database: EUDAMED
+  JP:
+    name: Japan
+    regulator: MHLW / PMDA - PMD Act (simplified for PoC)
+    languages: [ja]
+    extra_text: English product name
+    rule_packs: [JP-PMD, GS1-UDI, LS-001]
+pack_levels:
+  UNIT:
+    name: Unit pouch label
+    code: U
+    gtin_field: gtin_unit
+    gtin_indicator: "0"
+    barcode: GS1_DATAMATRIX
+  BOX:
+    name: Box / shelf-carton label
+    code: B
+    gtin_field: gtin_box
+    gtin_indicator: "1"
+    barcode: GS1_DATAMATRIX
+  SHIPPER:
+    name: Shipper case label
+    code: S
+    gtin_field: gtin_shipper
+    gtin_indicator: "5"
+    barcode: GS1_128
+language_names:
+  en: English
+  de: Deutsch
+  fr: Français
+  it: Italiano
+  es: Español
+  ja: 日本語

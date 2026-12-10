@@ -1,0 +1,1071 @@
+{
+  "title": "LabelTwin seeded-defect evaluation of the blind Verify agent (synthetic demo data)",
+  "protocol": {
+    "mode": "final",
+    "seed": 20261230,
+    "per_class": 90,
+    "seed_used_before": false,
+    "seeds_logged_before": [],
+    "clean_lots_per_variant": 6,
+    "holdout_included": true,
+    "variants": 45,
+    "lots_per_sku_available": 7,
+    "active_config": {
+      "rule_packs": {
+        "EU-MDR": "1.2.1",
+        "US-FDA": "1.0.0",
+        "JP-PMD": "0.9.0",
+        "GS1-UDI": "1.1.1",
+        "LS-001": "2.4.0"
+      },
+      "symbol_pack": {
+        "US": "ISO15223-1:2021",
+        "EU": "ISO15223-1:2021+A1:2025",
+        "JP": "ISO15223-1:2021"
+      },
+      "label_version": "v1"
+    },
+    "definition_caught": "verdict FAIL and at least one failing check is an expected check of the class",
+    "verifier_inputs": "artifact bytes (PDF text layer + 300 dpi PNG) + job ticket (variant, lot) + master data + active rule packs; never the spec, BOM or ground truth",
+    "verifier_sources_sha256": {
+      "files": {
+        "verify.py": "c55136c30bf2c740a8e95f4fd6c7865dd134a97ab5f507a017dca22eb2bd113a",
+        "checks.py": "80fd142660d240523c061513f0a7bf5eb34a0b83c65f723b2eae39effddf7e88",
+        "evidence.py": "1a0933621717f45e05a054187ba67de5719714082b1207df4c892cbff97ca95d",
+        "vision.py": "172545dc8b2268000b4bba70b8ec41f0ecf5b89c879efcf25ab2c1282a5b12d2",
+        "artifact.py": "b4cf15a70007da1754488b339deb4015651c612d41dc0319bd44466369b26d1b",
+        "rules.py": "f95eb1d11a632c73af417d0bd0460e63d0cd052926fa7c46bc747885cdb9afa1",
+        "udi.py": "c1118f4c1e407ff58343cb1c74f348fcfe202cd1cdf30a6b6cba4f378e0fe1c0",
+        "symbols.py": "961ba34d2a953102c979b74c42f5f36db9c2e09dbba0cf26ae22365e15c9332a",
+        "masterdata.py": "9f1d86661c6bbfd225456406778456ea8c4fb16c419a1ffd61823a0e55b4b782",
+        "copydeck.py": "819302a204e7513f52054762c10cac07333b30f2d912484d8c5f429f394c3063",
+        "badges.py": "bc3c79382b9ac454302c6228afad73eee03175e85eed6c9e6aed08d43ec4cfc3",
+        "textfmt.py": "1b1313bd0cbaa6325ea3892864ac4d516c32b4cbfa904094d1877b9d1791fe37",
+        "dates.py": "dc206d697f0803b187f30c4328d06fc75421b5e6ef849d29ced9893e38507cc1",
+        "specvalues.py": "1fe83ec9ff6cd0cfd091318a710c25a9a613c5ec090365865bab5b3430b0afd7",
+        "rules/*.yaml": "f6cbd5a8510b415a67c42b01c9ba7452ddf7e32e090404d842d9daa2c374599d"
+      },
+      "combined": "d06bc73e35cda7f5130d9ef6c461c11f255f8aa6ddcdf128ce4393cff1393db3"
+    },
+    "ts": "2026-12-07T09:43:25Z",
+    "machine": {
+      "cpu_threads": 24,
+      "python": "3.12.7",
+      "platform": "Windows-11-10.0.26300-SP0"
+    }
+  },
+  "cases": {
+    "total": 2520,
+    "clean": 270,
+    "defective": 2250,
+    "not_seeded": 0
+  },
+  "per_class": [
+    {
+      "class": "D01",
+      "title": "GTIN check-digit error in barcode",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.33,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D02",
+      "title": "HRI differs from barcode data",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.0,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D03",
+      "title": "Use-by date differs from ERP batch",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.11,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D04",
+      "title": "Use-by date as MM/DD/YYYY",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.04,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D05",
+      "title": "LOT missing",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.0,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D07",
+      "title": "Market statement missing (Rx only / NB no. / JP approval no.)",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.11,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D08",
+      "title": "EU language block missing",
+      "severity": "critical",
+      "group": "main",
+      "markets": "EU",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.0,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D11",
+      "title": "Barcode GTIN of another pack level",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.0,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D12",
+      "title": "Barcode data of another batch",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.0,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D13",
+      "title": "Wrong catalogue number (REF)",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.0,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D14",
+      "title": "Wrong balloon diameter",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 1.0,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D15",
+      "title": "Wrong quantity",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.82,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D16",
+      "title": "Manufacturer address line missing",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.11,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D17",
+      "title": "Unapproved text or claim added",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.0,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D20",
+      "title": "Wrong device characteristic (NP / RBP / GW / length)",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.0,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D21",
+      "title": "Shipper breakdown contradicts ERP",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.0,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D22",
+      "title": "Conflicting duplicate date or stray HRI",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.33,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D23",
+      "title": "Required text in PDF but not printed",
+      "severity": "critical",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.06,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D06",
+      "title": "EC REP under adopted Amd 1:2025 pack",
+      "severity": "major",
+      "group": "main",
+      "markets": "EU",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.0,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D09",
+      "title": "Termbase violation",
+      "severity": "major",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 2.3,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D10",
+      "title": "Layout: safe area / overlap / quiet zone",
+      "severity": "major",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 1.31,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D18",
+      "title": "CE marking below 5 mm",
+      "severity": "major",
+      "group": "main",
+      "markets": "EU",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.0,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "D19",
+      "title": "Additional date in a non-ISO format",
+      "severity": "major",
+      "group": "main",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 1.0,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "H01",
+      "title": "HOLD-OUT: transposed characters in HRI lot",
+      "severity": "critical",
+      "group": "holdout",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.0,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    },
+    {
+      "class": "H02",
+      "title": "HOLD-OUT: sterilisation symbol missing",
+      "severity": "critical",
+      "group": "holdout",
+      "markets": "US+EU+JP",
+      "n": 90,
+      "caught": 90,
+      "blocked": 90,
+      "recall": 1.0,
+      "lower_95_one_sided": 0.96726,
+      "extra_failing_checks_per_caught": 0.22,
+      "seed_failed": 0,
+      "misses": [],
+      "n_misses": 0
+    }
+  ],
+  "critical_main": {
+    "n": 1620,
+    "caught": 1620,
+    "blocked": 1620,
+    "recall": 1.0,
+    "lower_95_one_sided": 0.99815,
+    "ci95_two_sided": [
+      0.99773,
+      1.0
+    ],
+    "classes": 18
+  },
+  "holdout": {
+    "n": 180,
+    "caught": 180,
+    "blocked": 180,
+    "recall": 1.0,
+    "lower_95_one_sided": 0.98349,
+    "ci95_two_sided": [
+      0.97971,
+      1.0
+    ],
+    "classes": 2
+  },
+  "major": {
+    "n": 450,
+    "caught": 450,
+    "blocked": 450,
+    "recall": 1.0,
+    "lower_95_one_sided": 0.99336,
+    "ci95_two_sided": [
+      0.99184,
+      1.0
+    ],
+    "classes": 5
+  },
+  "all_defects": {
+    "n": 2250,
+    "caught": 2250,
+    "blocked": 2250,
+    "recall": 1.0,
+    "lower_95_one_sided": 0.99867,
+    "ci95_two_sided": [
+      0.99836,
+      1.0
+    ]
+  },
+  "clean": {
+    "n_clean": 270,
+    "false_alarms": 0,
+    "rate": 0.0,
+    "upper_95_one_sided": 0.01103,
+    "warnings": 0,
+    "details": []
+  },
+  "precision_label_level": 1.0,
+  "artwork_level": {
+    "definition": "unit = (defect class, label variant) for seeded defects, caught only if all its cases were caught; clean unit = one artwork (variant), a false alarm if any of its lots failed",
+    "critical_main": {
+      "n_units": 750,
+      "caught_units": 750,
+      "cases": 1620,
+      "lower_95_one_sided": 0.99601
+    },
+    "holdout": {
+      "n_units": 90,
+      "caught_units": 90,
+      "cases": 180,
+      "lower_95_one_sided": 0.96726
+    },
+    "major": {
+      "n_units": 165,
+      "caught_units": 165,
+      "cases": 450,
+      "lower_95_one_sided": 0.98201
+    },
+    "clean": {
+      "n_artworks": 45,
+      "lots_per_artwork": 6.0,
+      "false_alarm_artworks": 0,
+      "upper_95_one_sided": 0.0644
+    }
+  },
+  "gate": {
+    "critical_recall_lower_bound": 0.995,
+    "false_alarm_upper_bound": 0.05,
+    "confidence": 0.95,
+    "critical_recall_lower_bound_observed": 0.99815,
+    "false_alarm_upper_bound_observed": 0.01103,
+    "passed": true,
+    "passed_label_level": true,
+    "passed_artwork_level": false,
+    "artwork_level_observed": {
+      "critical_recall_lower_bound": 0.99601,
+      "false_alarm_upper_bound": 0.0644
+    },
+    "scope": "label level, in-distribution synthetic labels",
+    "min_n_zero_miss_for_target": 598,
+    "min_clean_artworks_zero_fa_for_target": 59
+  },
+  "run": {
+    "labels": 2520,
+    "workers": 16,
+    "wall_s": 198.3,
+    "labels_per_s": 12.71,
+    "mean_compile_s_per_label_in_pool": 0.965,
+    "mean_verify_s_per_label_in_pool": 0.255,
+    "p95_verify_s": 0.333
+  },
+  "validity_caveats": [
+    "In-distribution test: clean and defective labels are rendered by LabelTwin's own compiler (vector PDF with a real text layer + pixel-exact 300 dpi PNG). Third-party artwork, scans, photos and printed labels were not evaluated; expect lower recall and more false alarms there.",
+    "Symbol recognition compares against templates from the same symbol library that drew the labels.",
+    "Defects are injected into the LabelSpec before rendering (simulated artwork errors), one defect per label. Combined defects, subtle typography/colour errors and print-quality grades (ISO/IEC 15415/15416) are outside the evaluated set.",
+    "The verifier receives the print job ticket (variant + ERP lot), as a print-inspection station would from the work order; it never sees the LabelSpec, Label-BOM or ground truth.",
+    "Pooled critical recall depends on the seeded class mix (18 classes x 90); each class alone (n = 90, 0 misses) only supports a 96.7% lower bound. A real defect mix differs.",
+    "Labels are clustered, not independent trials: the clean set is 45 artworks x 6 lots that differ only in lot, dates and UDI, and the 45 artworks come from 9 templates (3 markets x 3 pack levels). The label-level bounds assume independence; the artwork-level (cluster) bounds count one trial per artwork / per (class, variant) and are reported next to them. The go-live gate is met at label level only.",
+    "Hold-out classes H01/H02 were excluded from development runs, but they were also seeded in earlier final-mode runs and use the same check families as D02 (GS1 HRI) and D05 (symbol presence): they show that those generic checks generalise to a new mutation, not independent adversarial testing.",
+    "Protocol: every run is logged in out/eval/runs.jsonl (mode, seed, verifier sha256, headline numbers). The final run uses a seed no logged run used before. The previous final seed (20261201) had been run once before the last verifier edits of the first QA stage; QA's re-run on a fresh seed (4242) with that frozen verifier gave the same results.",
+    "Two independent QA passes seeded defect types the generator did not produce: QA1 15 types (9/15 blocked before its fixes) and QA2 9 types (3/9 blocked before its fixes: wrong NP / guidewire / usable length, shipper breakdown, a second conflicting use-by date and covered 'Rx only' passed). The verifier was changed against exactly those findings and D20-D23 were added from them, so both sets are regression sets now - the QA2 before-fix result (3/9) is the honest generalisation evidence."
+  ],
+  "qa_adversarial": {
+    "title": "QA adversarial set (independent QA pass) - regression set after the fixes, not a hold-out",
+    "n": 15,
+    "blocked": 15,
+    "localised": 15,
+    "control_pass": true,
+    "before_fix": {
+      "n": 15,
+      "blocked": 9,
+      "not_blocked": [
+        "N02",
+        "N03",
+        "N04",
+        "N12",
+        "N13",
+        "N14"
+      ],
+      "source": "independent QA pass 2026-11-30, out/qa/new_defects/summary.json + summary_extra.json"
+    },
+    "cases": [
+      {
+        "case": "N01",
+        "variant": "MTC-PB-3015_US_UNIT",
+        "defect": "use-by date as YYYY/MM/DD",
+        "verdict": "FAIL",
+        "failed": [
+          "LS-001-5.1",
+          "US-801.18"
+        ],
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "N02",
+        "variant": "MTC-PB-3015_EU_UNIT",
+        "defect": "CE marking 3.0 mm high",
+        "verdict": "FAIL",
+        "failed": [
+          "EU-MDR-ANNEXV"
+        ],
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "N03",
+        "variant": "MTC-PB-3015_US_BOX",
+        "defect": "unapproved claim (US)",
+        "verdict": "FAIL",
+        "failed": [
+          "LS-001-6.3"
+        ],
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "N04",
+        "variant": "MTC-PB-3015_JP_BOX",
+        "defect": "unapproved claim (JP)",
+        "verdict": "FAIL",
+        "failed": [
+          "LS-001-6.3"
+        ],
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "N05",
+        "variant": "MTC-PB-2515_EU_BOX",
+        "defect": "LOT text transposed, barcode correct",
+        "verdict": "FAIL",
+        "failed": [
+          "EU-MDR-23.2g",
+          "LS-001-4.2"
+        ],
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "N06",
+        "variant": "MTC-PB-4015_EU_UNIT",
+        "defect": "keep-dry symbol replaced by keep-away-from-sunlight",
+        "verdict": "FAIL",
+        "failed": [
+          "EU-MDR-23.2k",
+          "LS-001-4.4"
+        ],
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "N07",
+        "variant": "MTC-PB-2015_US_SHIPPER",
+        "defect": "'Rx only' printed as 'Rx'",
+        "verdict": "FAIL",
+        "failed": [
+          "US-801.109"
+        ],
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "N08",
+        "variant": "MTC-PB-3515_JP_UNIT",
+        "defect": "JP approval number one digit off",
+        "verdict": "FAIL",
+        "failed": [
+          "JP-PMD-APPROVAL",
+          "LS-001-6.3"
+        ],
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "N09",
+        "variant": "MTC-PB-3015_EU_BOX",
+        "defect": "IT row carries the Spanish text",
+        "verdict": "FAIL",
+        "failed": [
+          "LS-001-4.1",
+          "LS-001-6.2",
+          "LS-001-6.3",
+          "QMS-RC-003"
+        ],
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "N10",
+        "variant": "MTC-PB-3015_US_BOX",
+        "defect": "use-by and manufacture dates swapped",
+        "verdict": "FAIL",
+        "failed": [
+          "LS-001-4.2",
+          "LS-001-4.8",
+          "LS-001-5.2"
+        ],
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "N11",
+        "variant": "MTC-PB-2015_EU_BOX",
+        "defect": "notified-body number 0123 instead of 0000",
+        "verdict": "FAIL",
+        "failed": [
+          "EU-MDR-ART20"
+        ],
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "N12",
+        "variant": "MTC-PB-3015_US_UNIT",
+        "defect": "DataMatrix X-dimension 0.17 mm",
+        "verdict": "FAIL",
+        "failed": [
+          "GS1-XDIM"
+        ],
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "N13",
+        "variant": "MTC-PB-3015_US_UNIT",
+        "defect": "extra date '30 Nov 2026'",
+        "verdict": "FAIL",
+        "failed": [
+          "LS-001-5.1",
+          "LS-001-6.3",
+          "US-801.18"
+        ],
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "N14",
+        "variant": "MTC-PB-3015_US_BOX",
+        "defect": "extra date '11/2026'",
+        "verdict": "FAIL",
+        "failed": [
+          "LS-001-5.1",
+          "LS-001-6.3",
+          "US-801.18"
+        ],
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "E02",
+        "variant": "MTC-PB-3015_JP_BOX",
+        "defect": "use-by '2029/05/31' (wrong value and format)",
+        "verdict": "FAIL",
+        "failed": [
+          "JP-PMD-63-EXP",
+          "LS-001-4.2",
+          "LS-001-5.1",
+          "LS-001-5.2"
+        ],
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "C01",
+        "variant": "MTC-PB-3015_EU_BOX",
+        "defect": "CONTROL: AI (10) first with FNC1 - legal GS1, must PASS",
+        "verdict": "PASS",
+        "failed": [],
+        "blocked": null,
+        "localised": null,
+        "control_pass": true
+      }
+    ],
+    "wall_s": 34.9
+  },
+  "qa2_adversarial": {
+    "title": "QA2 adversarial set (second independent QA pass) - regression set after the fixes",
+    "n_new_types": 9,
+    "blocked": 9,
+    "localised": 9,
+    "task_examples_blocked": 3,
+    "control_pass": true,
+    "before_fix": {
+      "n": 9,
+      "blocked": 3,
+      "not_blocked": [
+        "Q01",
+        "Q02",
+        "Q03",
+        "Q04",
+        "Q05",
+        "Q07"
+      ],
+      "source": "independent QA pass 2, 2026-11-30 - out/qa/qa2/new_defects/summary.json"
+    },
+    "cases": [
+      {
+        "case": "CTRL-EU",
+        "variant": "MTC-PB-3015_EU_BOX",
+        "defect": "control - clean label",
+        "verdict": "PASS",
+        "failed": [],
+        "new_type": false,
+        "blocked": null,
+        "localised": null,
+        "control_pass": true
+      },
+      {
+        "case": "CTRL-US",
+        "variant": "MTC-PB-3015_US_UNIT",
+        "defect": "control - clean label",
+        "verdict": "PASS",
+        "failed": [],
+        "new_type": false,
+        "blocked": null,
+        "localised": null,
+        "control_pass": true
+      },
+      {
+        "case": "CTRL-SH",
+        "variant": "MTC-PB-3015_US_SHIPPER",
+        "defect": "control - clean label",
+        "verdict": "PASS",
+        "failed": [],
+        "new_type": false,
+        "blocked": null,
+        "localised": null,
+        "control_pass": true
+      },
+      {
+        "case": "Q01",
+        "variant": "MTC-PB-3015_EU_BOX",
+        "defect": "NP 8 atm (PLM 6 atm)",
+        "verdict": "FAIL",
+        "failed": [
+          "EU-MDR-23.2b",
+          "LS-001-4.1",
+          "LS-001-6.3"
+        ],
+        "new_type": true,
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "Q02",
+        "variant": "MTC-PB-3015_US_UNIT",
+        "defect": "guidewire 0.018 in (0.46 mm) (PLM 0.014 in / 0.36 mm)",
+        "verdict": "FAIL",
+        "failed": [
+          "LS-001-4.1",
+          "LS-001-6.3"
+        ],
+        "new_type": true,
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "Q03",
+        "variant": "MTC-PB-3015_JP_BOX",
+        "defect": "usable length 124 cm (PLM 142 cm)",
+        "verdict": "FAIL",
+        "failed": [
+          "LS-001-4.1",
+          "LS-001-6.3"
+        ],
+        "new_type": true,
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "Q04",
+        "variant": "MTC-PB-3015_US_SHIPPER",
+        "defect": "shipper breakdown (12 x 5) vs QTY 50 and ERP 10 x 5",
+        "verdict": "FAIL",
+        "failed": [
+          "LS-001-4.1",
+          "LS-001-6.3"
+        ],
+        "new_type": true,
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "Q05",
+        "variant": "MTC-PB-3015_US_BOX",
+        "defect": "second, conflicting use-by statement (ERP 2029-10-18)",
+        "verdict": "FAIL",
+        "failed": [
+          "LS-001-4.2",
+          "LS-001-5.2"
+        ],
+        "new_type": true,
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "Q06",
+        "variant": "MTC-PB-3015_EU_BOX",
+        "defect": "manufacturer block carries the date-of-manufacture glyph",
+        "verdict": "FAIL",
+        "failed": [
+          "EU-MDR-23.2c",
+          "LS-001-4.2"
+        ],
+        "new_type": true,
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "Q07",
+        "variant": "MTC-PB-3015_US_UNIT",
+        "defect": "'Rx only' under an opaque white box",
+        "verdict": "FAIL",
+        "failed": [
+          "LS-001-6.4",
+          "US-801.109"
+        ],
+        "new_type": true,
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "Q08",
+        "variant": "MTC-PB-3015_EU_BOX",
+        "defect": "RBP warning missing in DE only",
+        "verdict": "FAIL",
+        "failed": [
+          "LS-001-6.2",
+          "QMS-RC-003"
+        ],
+        "new_type": true,
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "Q09",
+        "variant": "MTC-PB-3015_US_UNIT",
+        "defect": "HRI GTIN without its leading zero",
+        "verdict": "FAIL",
+        "failed": [
+          "GS1-HRI"
+        ],
+        "new_type": true,
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "T01",
+        "variant": "MTC-PB-3015_EU_UNIT",
+        "defect": "HRI lot characters swapped (= H01)",
+        "verdict": "FAIL",
+        "failed": [
+          "GS1-HRI"
+        ],
+        "new_type": false,
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "T02",
+        "variant": "MTC-PB-3015_US_UNIT",
+        "defect": "use-by 2029/05/31 (= E02)",
+        "verdict": "FAIL",
+        "failed": [
+          "LS-001-4.2",
+          "LS-001-5.1",
+          "LS-001-5.2",
+          "US-801.18"
+        ],
+        "new_type": false,
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      },
+      {
+        "case": "T03",
+        "variant": "MTC-PB-3015_JP_UNIT",
+        "defect": "STERILE EO symbol removed (= H02)",
+        "verdict": "FAIL",
+        "failed": [
+          "LS-001-4.3"
+        ],
+        "new_type": false,
+        "blocked": true,
+        "localised": true,
+        "control_pass": null
+      }
+    ],
+    "wall_s": 36.7
+  },
+  "elapsed_s": 270.0,
+  "run_log": {
+    "ts": "2026-12-07T09:43:25Z",
+    "mode": "final",
+    "seed": 20261230,
+    "per_class": 90,
+    "classes": 25,
+    "holdout_included": true,
+    "verifier_sha256": "d06bc73e35cda7f5130d9ef6c461c11f255f8aa6ddcdf128ce4393cff1393db3",
+    "labels": 2520,
+    "critical": [
+      1620,
+      1620
+    ],
+    "holdout": [
+      180,
+      180
+    ],
+    "major": [
+      450,
+      450
+    ],
+    "false_alarms": [
+      0,
+      270
+    ],
+    "seed_used_before": false,
+    "wall_s": 198.3
+  },
+  "charts": {
+    "per_class": "docs/charts/eval_per_class.png"
+  }
+}

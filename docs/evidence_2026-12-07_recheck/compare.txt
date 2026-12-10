@@ -1,0 +1,5 @@
+compared 548 values: 548 identical, 0 different
+verifier source files changed since the frozen run (text-only edits expected): ['artifact.py', 'checks.py', 'evidence.py', 'masterdata.py', 'verify.py']
+frozen fingerprint 755cea8d4af9150b4a16578511f7ae96dcd98a72275f139cbbb2a4039dbaa8c5
+new fingerprint    d06bc73e35cda7f5130d9ef6c461c11f255f8aa6ddcdf128ce4393cff1393db3
+headline new: {'critical_main.caught': 1620, 'critical_main.lower_95_one_sided': 0.99815, 'holdout.caught': 180, 'major.caught': 450, 'clean.false_alarms': 0, 'clean.upper_95_one_sided': 0.01103, 'cases.total': 2520}

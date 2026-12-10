@@ -1,0 +1,579 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   LabelTwin Studio - "Midnight & Gold". Dark is the default; a complete light
+   theme is applied by <html data-theme="light"> (ThemeProvider, no flash).
+   A deep midnight canvas; content sits on one raised panel; cards step up in
+   lightness and carry a hairline border plus an inset top highlight.
+   Cyan = interaction (focus, selection, links, live state). Gold = signature
+   only (one hero action or highlight per view). Status colours are for
+   verdicts and always come with a label/icon.
+   Every colour, shadow and glow below is a token: pages never hard-code hex,
+   white/black tints or rgb() - they use these tokens (bg-tint/[.04] for lifts),
+   so both themes work without page changes.
+   ========================================================================== */
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+@custom-variant light (&:where([data-theme=light], [data-theme=light] *));
+
+@theme {
+  --font-sans: var(--font-inter), "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), "Cascadia Mono", Consolas, ui-monospace, monospace;
+
+  /* ---- surfaces (midnight-tinted, darkest -> lightest) ---- */
+  --color-canvas: #050a14;   /* window + sidebar */
+  --color-panel: #08111f;    /* the main content panel */
+  --color-card: #0c172a;     /* cards on the panel */
+  --color-raised: #111f37;   /* hover, nested blocks, inputs */
+  --color-raised-2: #15253f; /* hover of raised controls */
+  --color-overlay: #0f1b31;  /* popovers, menus, dialogs, sheets */
+  --color-paper: #fbfcfe;    /* label artwork "paper" */
+  --color-well: #071020;     /* the dotted well that label artwork sits on */
+
+  /* ---- lift tint: white on dark, midnight on light. Use bg-tint/[.04] for hovers and nested fills ---- */
+  --color-tint: #ffffff;
+
+  /* ---- hairlines (blue-tinted alpha, so they melt into the midnight) ---- */
+  --color-line: rgb(150 180 225 / 0.09);
+  --color-line-2: rgb(150 180 225 / 0.14);
+  --color-line-3: rgb(150 180 225 / 0.24);
+
+  /* ---- text ---- */
+  --color-fg: #e8eef8;         /* primary */
+  --color-fg-2: #a6b4c8;       /* secondary */
+  --color-fg-3: #8293ab;       /* tertiary, captions, axis (>= 5.2:1 on every surface) */
+  --color-fg-4: #4d5d75;       /* disabled, faint rules - never for important text */
+  --color-fg-inverse: #06101f; /* text on bg-fg (the light primary button) */
+
+  /* ---- accent: Teliport cyan (interaction) ---- */
+  --color-accent: #22b8f0;
+  --color-accent-2: #5cc8f0;               /* text / icons */
+  --color-accent-soft: rgb(34 184 240 / 0.12);
+  --color-accent-line: rgb(34 184 240 / 0.35);
+  --color-on-accent: #03111f;              /* text on bg-accent */
+
+  /* ---- signature: Teliport gold (sparingly) ---- */
+  --color-gold: #f4a90c;
+  --color-gold-2: #ffc23d;                  /* text / icons */
+  --color-gold-soft: rgb(244 169 12 / 0.12);
+  --color-gold-line: rgb(244 169 12 / 0.38);
+  --color-on-gold: #1b1203;                 /* text on bg-gold */
+
+  /* ---- status (verdicts only; always with a word or icon) ---- */
+  --color-pass: #10b77f;
+  --color-pass-2: #3fd99a;
+  --color-pass-soft: rgb(16 183 127 / 0.13);
+  --color-warn: #f08a24;
+  --color-warn-2: #ffad5c;
+  --color-warn-soft: rgb(240 138 36 / 0.13);
+  --color-fail: #ef4757;
+  --color-fail-2: #ff7a87;
+  --color-fail-soft: rgb(239 71 87 / 0.13);
+
+  /* ---- chart series, fixed order cyan, pink, lime, violet (validated per theme, all pairs, CVD-safe) ---- */
+  --color-series-1: #2ea4dc;
+  --color-series-2: #dd63a7;
+  --color-series-3: #83af3e;
+  --color-series-4: #9172fe;
+  --color-chart-grid: rgb(150 180 225 / 0.08);
+  --color-chart-axis: rgb(150 180 225 / 0.18);
+
+  /* ---- brand scales (landing page, artwork, illustrations; theme-independent) ---- */
+  --color-midnight-950: #06122a;
+  --color-midnight-900: #0a1b36;
+  --color-midnight-800: #0f2850;
+  --color-midnight-700: #12305a;
+  --color-midnight-600: #1a3f72;
+  --color-azure-300: #5cc8f0;
+  --color-azure-400: #22b8f0;
+  --color-azure-500: #009cd8;
+  --color-azure-600: #0a86c2;
+  --color-azure-700: #0a6e9f;
+  --color-gold-300: #ffc23d;
+  --color-gold-400: #f9b51f;
+  --color-gold-500: #f4a90c;
+  --color-gold-700: #915c00;
+
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+
+  /* shadows are themed: the utilities point at --sh-* (defined per theme below) */
+  --shadow-card: var(--sh-card);
+  --shadow-raised: var(--sh-raised);
+  --shadow-overlay: var(--sh-overlay);
+  --shadow-glow-accent: var(--sh-glow-accent);
+  --shadow-glow-gold: var(--sh-glow-gold);
+  --shadow-artwork: var(--sh-artwork);   /* label artwork lifted off its well */
+  --shadow-control: var(--sh-control);   /* raised controls: thumbs, active pills */
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  --animate-fade-up: fade-up 0.5s var(--ease-out) both;
+  --animate-fade-in: fade-in 0.3s var(--ease-out) both;
+  --animate-shimmer: shimmer 1.8s linear infinite;
+  --animate-pulse-dot: pulse-dot 2s ease-in-out infinite;
+  --animate-spin-slow: spin 6s linear infinite;
+  --animate-dash: dash 1.2s linear infinite;
+  --animate-scan: scan 2.4s var(--ease-in-out) infinite;
+  --animate-sheet-in: sheet-in 0.38s var(--ease-out) both;
+  --animate-dialog-in: dialog-in 0.24s var(--ease-out) both;
+  --animate-overlay-in: fade-in 0.2s ease-out both;
+  --animate-progress: progress-indeterminate 1.4s var(--ease-in-out) infinite;
+  --animate-pop-in: pop-in 0.32s var(--ease-out) both;
+  --animate-flash: flash 1.2s var(--ease-out) both;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-glow-pulse: glow-pulse 2.4s ease-in-out infinite;
+  --animate-flow: flow 4.5s cubic-bezier(.45, 0, .55, 1) infinite;
+  --animate-beam: beam 7s cubic-bezier(.45, 0, .55, 1) infinite;
+
+  @keyframes sheet-in {
+    from { opacity: 0; transform: translateX(28px); }
+    to { opacity: 1; transform: none; }
+  }
+  /* centring comes from the element's own -translate-x/y-1/2 (Tailwind v4 `translate` property); the keyframes only
+     add the rise + scale on `transform`, so the two never stack (they did: every Modal sat half its size up-left) */
+  @keyframes dialog-in {
+    from { opacity: 0; transform: translateY(10px) scale(0.97); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes beam {
+    0% { transform: translateX(-320px); }
+    100% { transform: translateX(2100px); }
+  }
+  @keyframes flow {
+    0% { left: -8%; opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { left: 100%; opacity: 0; }
+  }
+  @keyframes progress-indeterminate {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(250%); }
+  }
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes pop-in {
+    from { opacity: 0; transform: scale(0.94); }
+    to { opacity: 1; transform: none; }
+  }
+  /* a value that just changed: brief accent wash that fades out */
+  @keyframes flash {
+    0% { background-color: color-mix(in srgb, var(--color-accent) 22%, transparent); }
+    100% { background-color: transparent; }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+  }
+  @keyframes glow-pulse {
+    0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, currentColor 0%, transparent); }
+    50% { box-shadow: 0 0 0 6px color-mix(in srgb, currentColor 14%, transparent); }
+  }
+  @keyframes shimmer {
+    from { background-position: -480px 0; }
+    to { background-position: 480px 0; }
+  }
+  @keyframes pulse-dot {
+    0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, currentColor 55%, transparent); }
+    50% { box-shadow: 0 0 0 5px color-mix(in srgb, currentColor 0%, transparent); }
+  }
+  @keyframes dash {
+    to { stroke-dashoffset: -24; }
+  }
+  @keyframes scan {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(100%); }
+  }
+}
+
+@layer base {
+  /* ---------- dark (default) values of the theme-only variables ---------- */
+  :root {
+    --sh-card: inset 0 1px 0 rgb(255 255 255 / 0.04), 0 1px 2px rgb(0 0 0 / 0.35);
+    --sh-raised: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 1px 2px rgb(0 0 0 / 0.4), 0 8px 24px -12px rgb(0 0 0 / 0.6);
+    --sh-overlay: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 0 0 1px rgb(150 180 225 / 0.14), 0 24px 64px -16px rgb(0 0 0 / 0.75);
+    --sh-glow-accent: 0 0 0 1px rgb(34 184 240 / 0.4), 0 0 24px -4px rgb(34 184 240 / 0.45);
+    --sh-glow-gold: 0 0 0 1px rgb(244 169 12 / 0.45), 0 0 28px -6px rgb(244 169 12 / 0.5);
+    --sh-artwork: 0 18px 40px -18px rgb(0 0 0 / 0.9), 0 2px 6px rgb(0 0 0 / 0.35);
+    --sh-control: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 1px 2px rgb(0 0 0 / 0.4);
+    --grid-line: rgb(150 180 225 / 0.06);
+    --dot: rgb(150 180 225 / 0.14);
+    --sk-a: rgb(150 180 225 / 0.05);
+    --sk-b: rgb(150 180 225 / 0.11);
+    --sb: rgb(150 180 225 / 0.16);
+    --sb-hover: rgb(150 180 225 / 0.28);
+    --tg-a: #ffffff;
+    --tg-b: #a6b4c8;
+    --noise-o: 0.05;
+    --panel-glow: rgb(34 184 240 / 0.07);
+    color-scheme: dark;
+  }
+
+  /* ---------- light theme: every token, re-stepped for a white world ---------- */
+  :root[data-theme="light"] {
+    --color-canvas: #eceff4;
+    --color-panel: #f7f9fc;
+    --color-card: #ffffff;
+    --color-raised: #f1f4f9;
+    --color-raised-2: #e8ecf2;
+    --color-overlay: #ffffff;
+    --color-paper: #ffffff;
+    --color-well: #e8ecf2;
+    --color-tint: #0a1b36;
+
+    --color-line: rgb(10 27 54 / 0.08);
+    --color-line-2: rgb(10 27 54 / 0.12);
+    --color-line-3: rgb(10 27 54 / 0.2);
+
+    --color-fg: #0a1b36;
+    --color-fg-2: #3b4a63;
+    --color-fg-3: #5b6a82;
+    --color-fg-4: #98a3b5;
+    --color-fg-inverse: #ffffff;
+
+    --color-accent: #0094d0;
+    --color-accent-2: #0070a3;
+    --color-accent-soft: rgb(0 148 208 / 0.1);
+    --color-accent-line: rgb(0 148 208 / 0.38);
+    --color-on-accent: #03111f;
+
+    --color-gold: #f4a90c;
+    --color-gold-2: #8a5a00;
+    --color-gold-soft: rgb(244 169 12 / 0.16);
+    --color-gold-line: rgb(200 130 0 / 0.45);
+    --color-on-gold: #1b1203;
+
+    --color-pass: #0f9d6b;
+    --color-pass-2: #0a7a52;
+    --color-pass-soft: rgb(15 157 107 / 0.11);
+    --color-warn: #e8820c;
+    --color-warn-2: #a84d08;
+    --color-warn-soft: rgb(232 130 12 / 0.12);
+    --color-fail: #dc3545;
+    --color-fail-2: #c0283a;
+    --color-fail-soft: rgb(220 53 69 / 0.1);
+
+    --color-series-1: #0a74b5;
+    --color-series-2: #c23f86;
+    --color-series-3: #5c9420;
+    --color-series-4: #8f73f5;
+    --color-chart-grid: rgb(10 27 54 / 0.07);
+    --color-chart-axis: rgb(10 27 54 / 0.18);
+
+    --sh-card: 0 1px 2px rgb(10 27 54 / 0.05), 0 1px 3px rgb(10 27 54 / 0.04);
+    --sh-raised: 0 1px 2px rgb(10 27 54 / 0.06), 0 10px 28px -14px rgb(10 27 54 / 0.22);
+    --sh-overlay: 0 0 0 1px rgb(10 27 54 / 0.08), 0 24px 64px -16px rgb(10 27 54 / 0.3);
+    --sh-glow-accent: 0 0 0 1px rgb(0 148 208 / 0.45), 0 0 24px -6px rgb(0 148 208 / 0.35);
+    --sh-glow-gold: 0 0 0 1px rgb(214 140 0 / 0.55), 0 0 28px -8px rgb(244 169 12 / 0.5);
+    --sh-artwork: 0 18px 40px -18px rgb(10 27 54 / 0.35), 0 2px 6px rgb(10 27 54 / 0.12);
+    --sh-control: 0 1px 2px rgb(10 27 54 / 0.12), 0 0 0 1px rgb(10 27 54 / 0.06);
+    --grid-line: rgb(10 27 54 / 0.06);
+    --dot: rgb(10 27 54 / 0.12);
+    --sk-a: rgb(10 27 54 / 0.04);
+    --sk-b: rgb(10 27 54 / 0.08);
+    --sb: rgb(10 27 54 / 0.16);
+    --sb-hover: rgb(10 27 54 / 0.28);
+    --tg-a: #0a1b36;
+    --tg-b: #3b4a63;
+    --noise-o: 0.03;
+    --panel-glow: rgb(0 148 208 / 0.06);
+    color-scheme: light;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-canvas text-fg font-sans text-[14px] leading-[1.5];
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    font-optical-sizing: auto;
+  }
+  h1, h2, h3, h4 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  ::selection { background: color-mix(in srgb, var(--color-accent) 28%, transparent); color: var(--color-fg); }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; border-radius: 6px; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-thumb { background: var(--sb); border-radius: 999px; border: 3px solid transparent; background-clip: content-box; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--sb-hover); border: 3px solid transparent; background-clip: content-box; }
+  ::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent; }
+
+  /* theme switch: the new theme is revealed by a circle growing from the toggle (ThemeProvider) */
+  ::view-transition-old(root),
+  ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+  ::view-transition-old(root) { z-index: 1; }
+  ::view-transition-new(root) { z-index: 2; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
+  }
+}
+
+@layer components {
+  .tnum { font-variant-numeric: tabular-nums; }
+  .mono { font-family: var(--font-mono); font-feature-settings: normal; letter-spacing: 0; }
+
+  /* the standard card */
+  .card {
+    background: var(--color-card);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--sh-card);
+  }
+  /* interactive card: hairline brightens and a soft accent edge appears on hover (no lift) */
+  .card-hover {
+    transition: border-color 0.18s var(--ease-out), box-shadow 0.25s var(--ease-out), background-color 0.18s;
+  }
+  .card-hover:hover {
+    border-color: var(--color-line-3);
+    box-shadow: var(--sh-card), 0 0 0 1px color-mix(in srgb, var(--color-accent) 10%, transparent), 0 12px 32px -18px color-mix(in srgb, var(--color-accent) 35%, transparent);
+  }
+  /* a card with a softly lit top edge (hero metrics, focus areas) */
+  .card-lit {
+    background:
+      radial-gradient(120% 90% at 0% 0%, color-mix(in srgb, var(--color-accent) 8%, transparent), transparent 55%),
+      linear-gradient(180deg, color-mix(in srgb, var(--color-tint) 2%, transparent), transparent 40%),
+      var(--color-card);
+    border: 1px solid var(--color-line-2);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--sh-raised);
+  }
+  /* gold-edged card for the single signature element of a view */
+  .card-gold {
+    background:
+      radial-gradient(120% 100% at 100% 0%, color-mix(in srgb, var(--color-gold) 9%, transparent), transparent 55%),
+      var(--color-card);
+    border: 1px solid var(--color-gold-line);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--sh-raised);
+  }
+  /* 1px gradient border (gold -> cyan) via mask, for hero frames */
+  .ring-gradient { position: relative; }
+  .ring-gradient::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, color-mix(in srgb, var(--color-gold) 75%, transparent), color-mix(in srgb, var(--color-accent) 45%, transparent) 45%, var(--color-line) 75%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+  .bg-grid {
+    background-image:
+      linear-gradient(var(--grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+  .bg-dots {
+    background-image: radial-gradient(var(--dot) 1px, transparent 1px);
+    background-size: 18px 18px;
+  }
+  .mask-fade-b { mask-image: linear-gradient(180deg, #000 55%, transparent); }
+  .mask-fade-x { mask-image: linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent); }
+  .mask-radial { mask-image: radial-gradient(70% 60% at 50% 40%, #000 30%, transparent 100%); }
+  .text-gradient {
+    background: linear-gradient(180deg, var(--tg-a) 10%, var(--tg-b) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .text-gradient-gold {
+    background: linear-gradient(100deg, #ffe39a 0%, #ffc23d 30%, #f4a90c 62%, #ffcf5c 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  :root[data-theme="light"] .text-gradient-gold {
+    background: linear-gradient(100deg, #8a5a00 0%, #b47600 34%, #cf8c00 64%, #a46c00 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+  .noise::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: var(--noise-o);
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  .skeleton {
+    background: linear-gradient(90deg, var(--sk-a) 0%, var(--sk-b) 50%, var(--sk-a) 100%);
+    background-size: 960px 100%;
+    animation: var(--animate-shimmer);
+  }
+  /* eyebrow / kicker label */
+  .eyebrow {
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-gold-2);
+  }
+  .label-xs {
+    font-size: 11.5px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-fg-3);
+  }
+  /* inputs */
+  .field {
+    height: 38px;
+    width: 100%;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-line-2);
+    background: var(--color-raised);
+    padding: 0 12px;
+    color: var(--color-fg);
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+  .field::placeholder { color: var(--color-fg-4); }
+  .field:hover { border-color: var(--color-line-3); }
+  .field:focus { border-color: var(--color-accent-line); box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-accent) 15%, transparent); }
+  textarea.field { height: auto; padding: 10px 12px; line-height: 1.55; resize: vertical; }
+
+  /* ==========================================================================
+     Studio shell - "one plane" (components/shell/frame.tsx, sidebar.tsx, topbar.tsx)
+     Sidebar and content are ONE surface, no inset panel. One 52 px header band
+     runs the full width (brand cell | page context + actions) under ONE hairline;
+     one vertical hairline marks the sidebar column below it - the lines meet in
+     a T. The column is a translucent shade of the plane, so the plane's top glow
+     shows through it. Every sidebar glyph is centred on x = 32 in both widths
+     (240 / 64 px): collapsing only fades labels. The page column and the band's
+     inner box share one geometry (--page-max, --page-pad, --gutter), so the
+     breadcrumb, the H1 and the cards start on the same x.
+     Sidebar state: html[data-sidebar] (applied before the first paint).
+     ========================================================================== */
+  [data-shell] {
+    --band: 52px;            /* header band: brand, breadcrumb and actions share its centre line */
+    --side: 240px;           /* sidebar width (rail: 64 px) */
+    --gutter: 10px;          /* scrollbar width of #studio-scroll (measured by the frame) */
+    --page-max: 1440px;
+    --page-pad: 32px;
+    --seam: var(--color-line-2);                                         /* the two shell hairlines */
+    --shade: color-mix(in srgb, var(--color-canvas) 85%, transparent);   /* sidebar column over the plane */
+    --shade-solid: color-mix(in srgb, var(--color-canvas) 85%, var(--color-panel)); /* ...as one colour (dot rings) */
+    --plane-glow: color-mix(in srgb, var(--color-accent) 10%, transparent);
+  }
+  :root[data-theme="light"] [data-shell] {
+    --seam: var(--color-line);
+    --shade: color-mix(in srgb, var(--color-canvas) 58%, transparent);
+    --shade-solid: color-mix(in srgb, var(--color-canvas) 58%, var(--color-panel));
+    --plane-glow: var(--panel-glow);
+  }
+  :root[data-sidebar="collapsed"] [data-shell] { --side: 64px; }
+
+  /* the plane: panel + a faint cyan glow at the top. Viewport-fixed, so the scroll fade under the band matches it. */
+  .sh-plane {
+    background:
+      radial-gradient(1250px 560px at 60% -250px, var(--plane-glow), transparent 72%) fixed,
+      var(--color-panel);
+  }
+
+  /* ---- sidebar column ---- */
+  .sh-side { width: var(--side); transition: width 0.26s var(--ease-out); }
+  :root[data-sidebar="collapsed"] .sh-side { transition-delay: 0.07s; } /* collapsing: labels fade first, then it narrows */
+  .sh-col { background: var(--shade); }
+  .sh-vline {
+    position: absolute; top: var(--band); right: 0; bottom: 0; width: 1px;
+    background: var(--seam); pointer-events: none; transform-origin: 50% 0;
+  }
+  .sh-hline {
+    position: absolute; top: calc(var(--band) - 1px); left: 0; right: 0; height: 1px; z-index: 25;
+    background: var(--seam); pointer-events: none; transform-origin: var(--side) 0;
+  }
+  /* labels fade while the column narrows / widens; icons never move */
+  .sh-fade { transition: opacity 0.2s var(--ease-out) 0.08s; }
+  :root[data-sidebar="collapsed"] .sh-fade { opacity: 0; pointer-events: none; transition: opacity 0.09s ease-out; }
+  :root[data-sidebar="collapsed"] .sh-snap { transition: none; } /* the collapse button: gone at once, never slides over the wordmark */
+  .sh-unfade { opacity: 0; pointer-events: none; transition: opacity 0.1s ease-out; }
+  :root[data-sidebar="collapsed"] .sh-unfade { opacity: 1; pointer-events: auto; transition: opacity 0.2s var(--ease-out) 0.12s; }
+  /* syncing a stored state (not a click): no transition */
+  [data-shell][data-instant], [data-shell][data-instant] * { transition: none !important; }
+
+  /* active pill: a key cut from the cards' own material (bg-card), so the selected tab and the page it opens are
+     one stuff - a navy key with a hairline in dark, a white key on the grey column in light. Hover (sidebar.tsx) is
+     the same material at 60 %, the search field at 55 %. */
+  .sh-pill { background: var(--color-card); box-shadow: var(--sh-card), inset 0 0 0 1px var(--color-line-2); }
+  :root[data-theme="light"] .sh-pill { box-shadow: var(--sh-control); }
+  /* the gold tick lives INSIDE the pill, so it glides with it (the shell's one gold mark besides the logo) */
+  .sh-tick { background: var(--color-gold); box-shadow: 0 0 10px 0 color-mix(in srgb, var(--color-gold) 55%, transparent); }
+  :root[data-theme="light"] .sh-tick { box-shadow: none; }
+  /* rail dots on an icon cut a ring out of whatever is behind them (the column, or the active pill) */
+  .sh-dot { box-shadow: 0 0 0 2px var(--shade-solid); }
+  .sh-link[aria-current] .sh-dot { box-shadow: 0 0 0 2px var(--color-card); }
+  /* keyboard focus: a ring on the item's own 9 px shape (drawn above the pill), not the global 6 px outline */
+  .sh-link:focus-visible { outline: none; }
+  .sh-link:focus-visible::after {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+    box-shadow: inset 0 0 0 2px var(--color-accent);
+  }
+  /* search: a quiet field on the column, of the same card material */
+  .sh-search { background: color-mix(in srgb, var(--color-card) 55%, transparent); border: 1px solid var(--color-line); }
+  .sh-search:hover { background: var(--color-card); border-color: var(--color-line-2); }
+  :root[data-theme="light"] .sh-search {
+    background: var(--color-card); border-color: var(--color-line-2);
+    box-shadow: 0 1px 1px color-mix(in srgb, var(--color-tint) 4%, transparent);
+  }
+  :root[data-theme="light"] .sh-search:hover { border-color: var(--color-line-3); }
+
+  /* ---- header band + page column (one geometry) ---- */
+  .sh-bandbox, .sh-page { width: 100%; max-width: var(--page-max); margin-inline: auto; padding-inline: var(--page-pad); }
+  .sh-page { padding-top: 28px; padding-bottom: 80px; transition: opacity 0.18s var(--ease-out); }
+  /* once scrolled, content dissolves just before it reaches the band hairline */
+  .sh-scrollfade {
+    -webkit-mask-image: linear-gradient(to bottom, #000, transparent);
+    mask-image: linear-gradient(to bottom, #000, transparent);
+    opacity: 0; transition: opacity 0.2s var(--ease-out);
+  }
+  .sh-scrollfade[data-on] { opacity: 1; }
+  /* a clicked route is loading: the page dims (after 120 ms, so quick switches never flash) until it commits */
+  #studio-scroll[data-pending] > .sh-page { opacity: 0.55; transition: opacity 0.3s var(--ease-out) 0.12s; }
+  /* while the column animates, the page is laid out ONCE at its final width and slides with the column, instead of
+     re-flowing the wall / graph canvas / charts on every frame (data-resizing is set by StudioProviders) */
+  [data-shell][data-resizing] #studio-scroll { overflow-x: hidden; }
+  [data-shell][data-resizing] .sh-page {
+    --final: calc(100vw - var(--side) - var(--gutter));
+    width: min(var(--final), var(--page-max));
+    max-width: none;
+    margin-inline: calc((var(--final) - min(var(--final), var(--page-max))) / 2) 0;
+  }
+  /* route enter (app/(studio)/template.tsx): CSS, so it runs before hydration and on every client navigation */
+  .sh-route { animation: sh-route-in 0.26s var(--ease-out) both; }
+
+  /* first paint only (CSS, before hydration; the layout persists, so client navigations never replay it): the two
+     hairlines draw out of the T junction, the column slides in, the band's controls fade in */
+  @media (prefers-reduced-motion: no-preference) {
+    .sh-hline { animation: sh-draw-x 0.55s var(--ease-out) 0.05s both; }
+    .sh-vline { animation: sh-draw-y 0.6s var(--ease-out) 0.18s both; }
+    .sh-col > * { animation: sh-col-in 0.45s var(--ease-out) 0.16s both; }
+    .sh-col > :nth-child(2) { animation-delay: 0.22s; }
+    .sh-col > :nth-child(3) { animation-delay: 0.3s; }
+    .sh-enter { animation: sh-fade-in 0.45s var(--ease-out) 0.1s both; }
+  }
+}
+
+@keyframes sh-draw-x { from { transform: scaleX(0); } }
+@keyframes sh-draw-y { from { transform: scaleY(0); } }
+@keyframes sh-col-in { from { opacity: 0; transform: translateX(-8px); } }
+@keyframes sh-fade-in { from { opacity: 0; } }
+@keyframes sh-route-in { from { opacity: 0; transform: translateY(6px); } }

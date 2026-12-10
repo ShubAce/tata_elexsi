@@ -1,0 +1,46 @@
+sku,lot,mfg_date,status,expiry_date,work_order,qty_units,note
+MTC-PB-2015,25C0624,2025-03-24,RELEASED,2028-03-24,WO-41007,300,released batch
+MTC-PB-2015,25F0627,2025-06-27,RELEASED,2028-06-27,WO-41014,250,released batch
+MTC-PB-2015,25L0622,2025-12-22,RELEASED,2028-12-22,WO-41021,300,released batch
+MTC-PB-2015,26A0626,2026-01-26,RELEASED,2029-01-26,WO-41028,400,released batch
+MTC-PB-2015,26G0306,2026-07-06,RELEASED,2029-07-06,WO-41035,500,released batch
+MTC-PB-2015,26H0601,2026-08-01,RELEASED,2029-08-01,WO-41042,400,released batch
+MTC-PB-2015,26J0412,2026-10-12,RELEASED,2029-10-12,WO-41045,500,current production lot (erp_master.csv)
+MTC-PB-2015,26L0403,2026-12-03,PLANNED,,WO-41047,500,planned batch - expiry computed at batch creation from the shelf life valid on the manufacture date
+MTC-PB-2015,27A0412,2027-01-12,PLANNED,,WO-41048,500,planned batch - expiry computed at batch creation from the shelf life valid on the manufacture date
+MTC-PB-2515,25B0326,2025-02-26,RELEASED,2028-02-26,WO-41049,400,released batch
+MTC-PB-2515,25D0207,2025-04-07,RELEASED,2028-04-07,WO-41056,400,released batch
+MTC-PB-2515,25E0203,2025-05-03,RELEASED,2028-05-03,WO-41063,300,released batch
+MTC-PB-2515,25H0307,2025-08-07,RELEASED,2028-08-07,WO-41070,250,released batch
+MTC-PB-2515,26F0126,2026-06-26,RELEASED,2029-06-26,WO-41077,400,released batch
+MTC-PB-2515,26H0509,2026-08-09,RELEASED,2029-08-09,WO-41084,500,released batch
+MTC-PB-2515,26J0415,2026-10-15,RELEASED,2029-10-15,WO-41087,500,current production lot (erp_master.csv)
+MTC-PB-2515,26L0405,2026-12-05,PLANNED,,WO-41089,500,planned batch - expiry computed at batch creation from the shelf life valid on the manufacture date
+MTC-PB-2515,27A0414,2027-01-14,PLANNED,,WO-41090,500,planned batch - expiry computed at batch creation from the shelf life valid on the manufacture date
+MTC-PB-3015,25B0112,2025-02-12,RELEASED,2028-02-12,WO-41091,250,released batch
+MTC-PB-3015,25F0418,2025-06-18,RELEASED,2028-06-18,WO-41098,500,released batch
+MTC-PB-3015,25K0218,2025-11-18,RELEASED,2028-11-18,WO-41105,300,released batch
+MTC-PB-3015,25L0614,2025-12-14,RELEASED,2028-12-14,WO-41112,250,released batch
+MTC-PB-3015,26A0506,2026-01-06,RELEASED,2029-01-06,WO-41119,250,released batch
+MTC-PB-3015,26G0605,2026-07-05,RELEASED,2029-07-05,WO-41126,250,released batch
+MTC-PB-3015,26J0418,2026-10-18,RELEASED,2029-10-18,WO-41129,500,current production lot (erp_master.csv)
+MTC-PB-3015,26L0407,2026-12-07,PLANNED,,WO-41131,500,planned batch - expiry computed at batch creation from the shelf life valid on the manufacture date
+MTC-PB-3015,27A0416,2027-01-16,PLANNED,,WO-41132,500,planned batch - expiry computed at batch creation from the shelf life valid on the manufacture date
+MTC-PB-3515,25E0315,2025-05-15,RELEASED,2028-05-15,WO-41133,300,released batch
+MTC-PB-3515,25F0107,2025-06-07,RELEASED,2028-06-07,WO-41140,400,released batch
+MTC-PB-3515,25J0317,2025-10-17,RELEASED,2028-10-17,WO-41147,300,released batch
+MTC-PB-3515,25K0225,2025-11-25,RELEASED,2028-11-25,WO-41154,400,released batch
+MTC-PB-3515,26B0106,2026-02-06,RELEASED,2029-02-06,WO-41161,250,released batch
+MTC-PB-3515,26E0227,2026-05-27,RELEASED,2029-05-27,WO-41168,500,released batch
+MTC-PB-3515,26J0421,2026-10-21,RELEASED,2029-10-21,WO-41171,500,current production lot (erp_master.csv)
+MTC-PB-3515,26L0409,2026-12-09,PLANNED,,WO-41173,500,planned batch - expiry computed at batch creation from the shelf life valid on the manufacture date
+MTC-PB-3515,27A0418,2027-01-18,PLANNED,,WO-41174,500,planned batch - expiry computed at batch creation from the shelf life valid on the manufacture date
+MTC-PB-4015,25B0621,2025-02-21,RELEASED,2028-02-21,WO-41175,500,released batch
+MTC-PB-4015,25H0415,2025-08-15,RELEASED,2028-08-15,WO-41182,400,released batch
+MTC-PB-4015,25I0422,2025-09-22,RELEASED,2028-09-22,WO-41189,500,released batch
+MTC-PB-4015,25J0616,2025-10-16,RELEASED,2028-10-16,WO-41196,500,released batch
+MTC-PB-4015,26E0412,2026-05-12,RELEASED,2029-05-12,WO-41203,500,released batch
+MTC-PB-4015,26H0113,2026-08-13,RELEASED,2029-08-13,WO-41210,400,released batch
+MTC-PB-4015,26J0424,2026-10-24,RELEASED,2029-10-24,WO-41213,500,current production lot (erp_master.csv)
+MTC-PB-4015,26L0411,2026-12-11,PLANNED,,WO-41215,500,planned batch - expiry computed at batch creation from the shelf life valid on the manufacture date
+MTC-PB-4015,27A0420,2027-01-20,PLANNED,,WO-41216,500,planned batch - expiry computed at batch creation from the shelf life valid on the manufacture date

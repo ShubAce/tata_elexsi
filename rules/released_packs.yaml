@@ -1,0 +1,16 @@
+# Release register of the rule packs: content sha256 per released version (written by
+# `python -m labeltwin release-packs`; a released version is never overwritten).
+released:
+  EU-MDR:
+    1.2.0: 513b780d9cb59fbf92685f7c5bed37ebbe0b46e7f71c2ca95f1c3cc3a9b7942c
+    1.2.1: 1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780
+  GS1-UDI:
+    1.1.0: 1b702fc705c1349e9d9d8ecb275180b496ae537ee8a94e64aa5554bcbc22a9e6
+    1.1.1: 5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c
+  JP-PMD:
+    0.9.0: fdac37eb60173fec6c2a7220bb42ceb66eaa12c0d77fedc5687f84f89a3715cb
+  LS-001:
+    2.3.0: 390cba500b5e309401aaefe045cb4baadd24103526dc19277be92750f7155f5c
+    2.4.0: 4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257
+  US-FDA:
+    1.0.0: ba2c0f3eed1edb22f9dd897675a5303db3f2e406da6d2a070b404be125ebf861

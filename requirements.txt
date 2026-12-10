@@ -1,0 +1,27 @@
+# LabelTwin PoC - tested with Python 3.12.7 on Windows 11 (Python 3.14+ has no wheels for the Pillow 10 that Streamlit 1.37.1 needs)
+PyMuPDF==1.26.3          # PDF generation, text layer, rasterisation (import fitz)
+zint-bindings==1.2.2     # libzint: GS1 DataMatrix / GS1-128 encoding (import zint)
+zxing-cpp==3.1.1         # barcode decoding (import zxingcpp)
+opencv-python>=4.9       # symbol detection / pixel analysis (import cv2)
+numpy>=1.26
+pillow>=10.4
+fonttools>=4.50          # glyph outlines for letters inside symbols
+networkx>=3.2
+PyYAML>=6.0
+pytest>=8.0
+# stage 2: LLM output validation, exact confidence bounds, charts
+jsonschema>=4.20          # JSON-schema validation of every LLM output
+scipy>=1.11               # Clopper-Pearson bounds (scipy.stats.beta)
+matplotlib>=3.8           # evaluation charts (docs/charts/)
+# stage 3: LabelTwin Cockpit (app.py + screens/) and the screenshot tool
+streamlit==1.37.1         # cockpit UI (st.navigation, st.graphviz_chart renders in the browser: no Graphviz binary)
+pandas>=2.0
+plotly>=5.20              # interactive charts on the Validation and Translation QA pages
+playwright==1.53.0        # tools/screenshots.py drives the installed Google Chrome (channel="chrome")
+# stage 6: LabelTwin API (FastAPI bridge for LabelTwin Studio; versions as tested on the demo laptop)
+fastapi==0.141.1
+uvicorn==0.53.0
+python-multipart==0.0.20  # file uploads (Label Inspector, Translation QA)
+httpx==0.28.1             # TestClient: API start-up warm-up and API tests
+# optional LLM providers: local Ollama server (gemma4:12b) over HTTP; Google Gemini via GEMINI_API_KEY (urllib, no SDK)
+# optional OCR for raster-only uploads: rapidocr-onnxruntime

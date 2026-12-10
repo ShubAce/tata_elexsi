@@ -1,0 +1,188 @@
+# LabelTwin approved-phrase library (synthetic demo data).
+# EN source phrases are "approved". All other languages are DEMO TRANSLATIONS -
+# linguist approval required in production. Symbol titles follow ISO 15223-1:2021 wording.
+# "xx" = language-neutral rendering (numbers, units, abbreviations) used on multilingual EU labels.
+meta:
+  library_id: PL-MTC-001
+  version: 1.1.0
+  effective_from: "2026-01-15"
+  translation_status_note: demo translations - linguist approval required in production
+  changelog: "1.1.0 (2026-11-30): category warning / instruction for the type-size rule LS-001 7.3"
+phrases:
+  PH-DEV-DESC:
+    title: Device description (identification and contents, MDR Annex I 23.2(b))
+    version: 1
+    text:
+      en: "PTCA balloon catheter, rapid exchange"
+      de: "PTCA-Ballonkatheter, Rapid-Exchange"
+      fr: "Cathéter à ballonnet pour ACTP, à échange rapide"
+      it: "Catetere a palloncino per PTCA, a scambio rapido"
+      es: "Catéter balón para ACTP, de intercambio rápido"
+      ja: "PTCA用バルーンカテーテル（ラピッドエクスチェンジ型）"
+  PH-WARN-RBP:
+    title: Warning - do not exceed rated burst pressure (risk control RC-003)
+    version: 1
+    category: warning         # LS-001 7.3: warnings / instructions >= 6 pt (JA >= 5.5 pt)
+    risk_control: RC-003
+    text:
+      en: "Do not exceed the rated burst pressure (RBP)."
+      de: "Den Nennberstdruck (RBP) nicht überschreiten."
+      fr: "Ne pas dépasser la pression de rupture nominale (RBP)."
+      it: "Non superare la pressione nominale di rottura (RBP)."
+      es: "No superar la presión nominal de rotura (RBP)."
+      ja: "定格破裂圧（RBP）を超えて加圧しないこと。"
+  PH-SPEC-LINE:
+    title: Device characteristics - balloon size and usable length
+    version: 1
+    placeholders: [diameter, length, usable_length]
+    text:
+      en: "Balloon Ø {diameter} mm × {length} mm · Usable length {usable_length} cm"
+      xx: "Ø {diameter} mm × {length} mm · {usable_length} cm"
+      ja: "バルーン径 {diameter} mm／バルーン長 {length} mm／有効長 {usable_length} cm"
+  PH-PRESSURE-LINE:
+    title: Device characteristics - guidewire and pressures
+    version: 1
+    placeholders: [gw_in, gw_mm, np, rbp]
+    text:
+      en: "Guidewire ≤ {gw_in} in ({gw_mm} mm) · NP {np} atm · RBP {rbp} atm"
+      xx: "GW ≤ {gw_in} in ({gw_mm} mm) · NP {np} atm · RBP {rbp} atm"
+      ja: "適合ガイドワイヤー {gw_in} in（{gw_mm} mm）以下／NP {np} atm／RBP {rbp} atm"
+  PH-QTY:
+    title: Quantity label
+    version: 1
+    placeholders: [qty]
+    text:
+      en: "QTY {qty}"
+      xx: "QTY {qty}"
+      ja: "入数 {qty}本"
+  PH-QTY-SHIPPER:
+    title: Quantity label - shipper case
+    version: 1
+    placeholders: [qty, boxes, per_box]
+    text:
+      en: "QTY {qty} ({boxes} × {per_box})"
+      xx: "QTY {qty} ({boxes} × {per_box})"
+      ja: "入数 {qty}本（{per_box}本×{boxes}箱）"
+  PH-RX-ONLY:
+    title: US prescription device statement (21 CFR 801.109(b)(1))
+    version: 1
+    text:
+      en: "Rx only"
+  PH-JP-SALES-NAME:
+    title: JP sales name label
+    version: 1
+    text:
+      ja: "販売名"
+  PH-JP-APPROVAL:
+    title: JP approval number label
+    version: 1
+    text:
+      ja: "承認番号"
+  PH-JP-HCMD:
+    title: JP classification indication - highly controlled medical device
+    version: 1
+    text:
+      ja: "高度管理医療機器"
+  PH-JP-STERILE:
+    title: JP sterile statement
+    version: 1
+    text:
+      ja: "滅菌済み（EOG滅菌）"
+  PH-JP-NO-REUSE:
+    title: JP single-use statement
+    version: 1
+    category: warning         # LS-001 7.3: warnings / instructions >= 6 pt (JA >= 5.5 pt)
+    text:
+      ja: "再使用禁止"
+  PH-JP-STORAGE:
+    title: JP storage statement
+    version: 1
+    category: instruction         # LS-001 7.3: warnings / instructions >= 6 pt (JA >= 5.5 pt)
+    text:
+      ja: "高温多湿、直射日光を避けて保管すること"
+  PH-JP-EIFU:
+    title: JP electronic package insert reference
+    version: 1
+    category: instruction         # LS-001 7.3: warnings / instructions >= 6 pt (JA >= 5.5 pt)
+    text:
+      ja: "使用前に電子添文を参照すること"
+  PH-JP-MAH:
+    title: JP marketing authorisation holder label
+    version: 1
+    text:
+      ja: "製造販売業者"
+  PH-JP-FOREIGN-MFR:
+    title: JP foreign manufacturer label
+    version: 1
+    text:
+      ja: "外国製造業者"
+  PH-SPECIMEN:
+    title: Proof marking for synthetic PoC artwork
+    version: 1
+    text:
+      en: "SPECIMEN - synthetic demo data"
+  # --- ISO 15223-1 symbol titles (used as captions where the template shows captions) ---
+  PH-SYM-5.1.1:
+    title: ISO 15223-1 5.1.1
+    version: 1
+    text: {en: "Manufacturer", de: "Hersteller", fr: "Fabricant", it: "Fabbricante", es: "Fabricante", ja: "製造業者"}
+  PH-SYM-5.1.2:
+    title: ISO 15223-1 5.1.2
+    version: 1
+    text: {en: "Authorized representative", de: "Bevollmächtigter", fr: "Mandataire", it: "Mandatario", es: "Representante autorizado", ja: "欧州代理人"}
+  PH-SYM-5.1.3:
+    title: ISO 15223-1 5.1.3
+    version: 1
+    text: {en: "Date of manufacture", de: "Herstellungsdatum", fr: "Date de fabrication", it: "Data di fabbricazione", es: "Fecha de fabricación", ja: "製造年月日"}
+  PH-SYM-5.1.4:
+    title: ISO 15223-1 5.1.4
+    version: 1
+    text: {en: "Use-by date", de: "Verwendbar bis", fr: "Date limite d'utilisation", it: "Data di scadenza", es: "Fecha de caducidad", ja: "使用期限"}
+  PH-SYM-5.1.5:
+    title: ISO 15223-1 5.1.5
+    version: 1
+    text: {en: "Batch code", de: "Chargenbezeichnung", fr: "Code de lot", it: "Codice del lotto", es: "Código de lote", ja: "ロット番号"}
+  PH-SYM-5.1.6:
+    title: ISO 15223-1 5.1.6
+    version: 1
+    text: {en: "Catalogue number", de: "Artikelnummer", fr: "Référence catalogue", it: "Numero di catalogo", es: "Número de catálogo", ja: "カタログ番号"}
+  PH-SYM-5.2.3:
+    title: ISO 15223-1 5.2.3
+    version: 1
+    text: {en: "Sterilized using ethylene oxide", de: "Sterilisiert mit Ethylenoxid", fr: "Stérilisé à l'oxyde d'éthylène", it: "Sterilizzato con ossido di etilene", es: "Esterilizado con óxido de etileno", ja: "EOG滅菌"}
+  PH-SYM-5.2.6:
+    title: ISO 15223-1 5.2.6
+    version: 1
+    text: {en: "Do not resterilize", de: "Nicht erneut sterilisieren", fr: "Ne pas restériliser", it: "Non risterilizzare", es: "No reesterilizar", ja: "再滅菌禁止"}
+  PH-SYM-5.2.8:
+    title: ISO 15223-1 5.2.8
+    version: 1
+    text: {en: "Do not use if package is damaged and consult instructions for use", de: "Bei beschädigter Verpackung nicht verwenden und Gebrauchsanweisung beachten", fr: "Ne pas utiliser si l'emballage est endommagé et consulter la notice d'utilisation", it: "Non utilizzare se la confezione è danneggiata e consultare le istruzioni per l'uso", es: "No utilizar si el envase está dañado y consultar las instrucciones de uso", ja: "包装破損時は使用禁止"}
+  PH-SYM-5.3.2:
+    title: ISO 15223-1 5.3.2
+    version: 1
+    text: {en: "Keep away from sunlight", de: "Vor Sonnenlicht schützen", fr: "Conserver à l'abri de la lumière du soleil", it: "Tenere lontano dalla luce solare", es: "Mantener alejado de la luz solar", ja: "直射日光を避ける"}
+  PH-SYM-5.3.4:
+    title: ISO 15223-1 5.3.4
+    version: 1
+    text: {en: "Keep dry", de: "Trocken aufbewahren", fr: "Conserver au sec", it: "Conservare in luogo asciutto", es: "Mantener seco", ja: "水濡れ注意"}
+  PH-SYM-5.4.2:
+    title: ISO 15223-1 5.4.2
+    version: 1
+    text: {en: "Do not re-use", de: "Nicht wiederverwenden", fr: "Ne pas réutiliser", it: "Non riutilizzare", es: "No reutilizar", ja: "再使用禁止"}
+  PH-SYM-5.4.3:
+    title: ISO 15223-1 5.4.3
+    version: 1
+    text: {en: "Consult instructions for use or consult electronic instructions for use", de: "Gebrauchsanweisung oder elektronische Gebrauchsanweisung beachten", fr: "Consulter la notice d'utilisation ou la notice d'utilisation électronique", it: "Consultare le istruzioni per l'uso o le istruzioni per l'uso elettroniche", es: "Consultar las instrucciones de uso o las instrucciones de uso electrónicas", ja: "電子添文を参照"}
+  PH-SYM-5.4.4:
+    title: ISO 15223-1 5.4.4
+    version: 1
+    text: {en: "Caution", de: "Achtung", fr: "Attention", it: "Attenzione", es: "Precaución", ja: "注意"}
+  PH-SYM-5.7.7:
+    title: ISO 15223-1 5.7.7
+    version: 1
+    text: {en: "Medical device", de: "Medizinprodukt", fr: "Dispositif médical", it: "Dispositivo medico", es: "Producto sanitario", ja: "医療機器"}
+  PH-SYM-5.7.10:
+    title: ISO 15223-1 5.7.10
+    version: 1
+    text: {en: "Unique device identifier", de: "Eindeutige Produktidentifizierung", fr: "Identifiant unique des dispositifs", it: "Identificativo unico del dispositivo", es: "Identificador único del producto", ja: "固有機器識別子"}

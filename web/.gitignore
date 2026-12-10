@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+
+# Secrets - the Gemini API key lives here; never commit or zip it
+.env
+.env.*
+
+# production build (start_studio.ps1 -Prod)
+.next-prod

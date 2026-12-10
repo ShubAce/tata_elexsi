@@ -1,0 +1,1066 @@
+{
+  "version": "v1",
+  "count": 45,
+  "verdicts": {
+    "PASS": 45,
+    "PASS WITH WARNINGS": 0,
+    "FAIL": 0
+  },
+  "wall_s": 3.46,
+  "workers": 16,
+  "mean_ms_per_label": 471.5,
+  "results": [
+    {
+      "variant_id": "MTC-PB-2015_US_UNIT",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 31,
+        "fail": 0,
+        "warn": 0,
+        "na": 1,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 215.0,
+        "vision": 362.4,
+        "checks": 8.1,
+        "total": 585.5
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "d7a1c21fdddbc96308954c3b531f52a68b76b5c02fb74d3de86780ee6d8d9f74",
+      "symbols": 14
+    },
+    {
+      "variant_id": "MTC-PB-2015_US_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 33,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 293.3,
+        "vision": 320.2,
+        "checks": 13.0,
+        "total": 626.5
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "accc97bb8422310ba74da8587098fa71f5da364e9b6dc19ac269264309583725",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-2015_US_SHIPPER",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 32,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 284.7,
+        "vision": 382.4,
+        "checks": 13.9,
+        "total": 681.0
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "856384264c79fe931517dae86bec77f0803e515141d7312151277016f4f57c40",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-2015_EU_UNIT",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 47,
+        "fail": 0,
+        "warn": 0,
+        "na": 11,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 224.5,
+        "vision": 325.8,
+        "checks": 18.4,
+        "total": 568.7
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "609a95b4023e4883d732dbec2ad16b1c69d2bd331275b60f0c38aaaa57a65904",
+      "symbols": 18
+    },
+    {
+      "variant_id": "MTC-PB-2015_EU_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 41,
+        "fail": 0,
+        "warn": 0,
+        "na": 18,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 288.7,
+        "vision": 412.7,
+        "checks": 16.8,
+        "total": 718.3
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "da70d5a07d7e08e185c10b5a0b468256caba0626e598d1f2c122f51f8da58286",
+      "symbols": 17
+    },
+    {
+      "variant_id": "MTC-PB-2015_EU_SHIPPER",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 40,
+        "fail": 0,
+        "warn": 0,
+        "na": 18,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 289.4,
+        "vision": 389.7,
+        "checks": 21.0,
+        "total": 700.2
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "98f6449d469d98a69468c649ffef0a2e8e70fe59102d930cff29cfc72714cbb6",
+      "symbols": 17
+    },
+    {
+      "variant_id": "MTC-PB-2015_JP_UNIT",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 36,
+        "fail": 0,
+        "warn": 0,
+        "na": 1,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 259.4,
+        "vision": 305.5,
+        "checks": 8.6,
+        "total": 573.5
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "ee0cbca7bb58e105c4bdca10e822a4712761edb24e4369d04564dabe8070b6aa",
+      "symbols": 14
+    },
+    {
+      "variant_id": "MTC-PB-2015_JP_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 38,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 302.1,
+        "vision": 346.9,
+        "checks": 15.3,
+        "total": 664.4
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "57ab6321709a31c2032cb47b211739348707345fd111db4ea38e87b81d82c174",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-2015_JP_SHIPPER",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 37,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 305.5,
+        "vision": 368.1,
+        "checks": 15.3,
+        "total": 689.0
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "3dc9abd5761a00e0cccf7172160f67ae2b31bdf41feb9ea24a992cf1cdecd5df",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-2515_US_UNIT",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 31,
+        "fail": 0,
+        "warn": 0,
+        "na": 1,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 240.7,
+        "vision": 359.1,
+        "checks": 10.4,
+        "total": 610.2
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "ad0c4b5b27ce42a72d85ff362870334cefeef88a21367ed0fcc0ddecdbc32626",
+      "symbols": 14
+    },
+    {
+      "variant_id": "MTC-PB-2515_US_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 33,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 272.8,
+        "vision": 337.2,
+        "checks": 13.3,
+        "total": 623.3
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "1acf6fd24751e31d8c03e678c882bbc224190c0353e57cdb19ad84fab779fbb0",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-2515_US_SHIPPER",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 32,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 278.1,
+        "vision": 351.2,
+        "checks": 13.3,
+        "total": 642.6
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "c4481dbdf9eb5f1b335523af4b4c90edb48e5f54e2fc9802c062371164928a69",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-2515_EU_UNIT",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 47,
+        "fail": 0,
+        "warn": 0,
+        "na": 11,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 227.2,
+        "vision": 338.5,
+        "checks": 17.1,
+        "total": 582.8
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "2c9ae9e617cb3fbf13b7b878da0231c5824c0a736232da8d862dd9ab23b24a97",
+      "symbols": 18
+    },
+    {
+      "variant_id": "MTC-PB-2515_EU_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 41,
+        "fail": 0,
+        "warn": 0,
+        "na": 18,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 283.0,
+        "vision": 384.0,
+        "checks": 20.9,
+        "total": 687.9
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "8834d905d144939a3f5f3c58956ca9f142e37d435e08dcdb7d5dc41e4154e1ff",
+      "symbols": 17
+    },
+    {
+      "variant_id": "MTC-PB-2515_EU_SHIPPER",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 40,
+        "fail": 0,
+        "warn": 0,
+        "na": 18,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 293.1,
+        "vision": 363.4,
+        "checks": 21.5,
+        "total": 678.0
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "83da0f97b16eaf4160dbf195c25a18b97eeb8f47eab8ab03e2ab69c7ad97ecd4",
+      "symbols": 17
+    },
+    {
+      "variant_id": "MTC-PB-2515_JP_UNIT",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 36,
+        "fail": 0,
+        "warn": 0,
+        "na": 1,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 258.3,
+        "vision": 340.5,
+        "checks": 11.0,
+        "total": 609.8
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "b76aec7e3de12dc80577e06b46e348f6d019b0703ea710119bc891aaf0a2cc64",
+      "symbols": 14
+    },
+    {
+      "variant_id": "MTC-PB-2515_JP_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 38,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 244.7,
+        "vision": 122.6,
+        "checks": 15.5,
+        "total": 382.7
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "97397b770d7cc1a8259b78e4f3f24ba4b9a54e600181308006a4d158e3dff3f5",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-2515_JP_SHIPPER",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 37,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 243.3,
+        "vision": 164.7,
+        "checks": 19.4,
+        "total": 427.4
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "a18f9446efe1a66bc48feb1ccbe82b8ce848c7e1bfd60694ef74d5261ccb63ed",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-3015_US_UNIT",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 31,
+        "fail": 0,
+        "warn": 0,
+        "na": 1,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 152.0,
+        "vision": 76.1,
+        "checks": 8.3,
+        "total": 236.4
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "94be0026b4534bd12fcb374c929a228362666b8511511897088c277e4697bc42",
+      "symbols": 14
+    },
+    {
+      "variant_id": "MTC-PB-3015_US_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 33,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 237.7,
+        "vision": 120.4,
+        "checks": 19.2,
+        "total": 377.4
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "aa42eb80bb194e55a865c7a9369b7c51116d5e8d4f85846948885909ede230b9",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-3015_US_SHIPPER",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 32,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 232.5,
+        "vision": 171.0,
+        "checks": 16.2,
+        "total": 419.6
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "b249a2c483e6a7d5717c90ba165fe0a189f1fb8a08d3fbcc4c2faa28569027a0",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-3015_EU_UNIT",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 47,
+        "fail": 0,
+        "warn": 0,
+        "na": 11,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 169.9,
+        "vision": 105.9,
+        "checks": 16.1,
+        "total": 291.9
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "5bc66a44cb0657a5b7123ee3b7c7d6399471652b9fc7430217dd0286a1e6d7d8",
+      "symbols": 18
+    },
+    {
+      "variant_id": "MTC-PB-3015_EU_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 41,
+        "fail": 0,
+        "warn": 0,
+        "na": 18,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 238.7,
+        "vision": 147.7,
+        "checks": 25.3,
+        "total": 411.8
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "0f6b286e263a2870870856615639f4c7ebb2ffd1514c736d8b463f63853fcc70",
+      "symbols": 17
+    },
+    {
+      "variant_id": "MTC-PB-3015_EU_SHIPPER",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 40,
+        "fail": 0,
+        "warn": 0,
+        "na": 18,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 253.2,
+        "vision": 169.5,
+        "checks": 22.1,
+        "total": 444.8
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "672516b3034abb813c3b657235f6d9d69a7fad4c041356be7e5e09933d5e7ea4",
+      "symbols": 17
+    },
+    {
+      "variant_id": "MTC-PB-3015_JP_UNIT",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 36,
+        "fail": 0,
+        "warn": 0,
+        "na": 1,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 216.3,
+        "vision": 89.2,
+        "checks": 9.3,
+        "total": 314.8
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "ca322b90e2b916348a68f32f1aa28faa9a32653ead6d8ec49288d25482c77c51",
+      "symbols": 14
+    },
+    {
+      "variant_id": "MTC-PB-3015_JP_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 38,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 324.6,
+        "vision": 105.6,
+        "checks": 16.8,
+        "total": 447.1
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "dc839463516dcb7db972119ea007cc5215d2912479293f6e21ac057d5eedcfbb",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-3015_JP_SHIPPER",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 37,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 293.4,
+        "vision": 141.2,
+        "checks": 15.6,
+        "total": 450.3
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "152fbf79cb5bf5845cc7cb45e307be2c638f739983dfed500fb096ada5d1f8fd",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-3515_US_UNIT",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 31,
+        "fail": 0,
+        "warn": 0,
+        "na": 1,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 195.6,
+        "vision": 86.0,
+        "checks": 8.3,
+        "total": 289.8
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "bb41238b67e5a0e3dabc5fa1ba24d9bc7139d348b38d7ed8422f3fe2499994d7",
+      "symbols": 14
+    },
+    {
+      "variant_id": "MTC-PB-3515_US_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 33,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 268.5,
+        "vision": 106.1,
+        "checks": 15.2,
+        "total": 389.8
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "ddc5761368ea7aefe9a95e71071bee7799be39141a1851f9d85985250121fea2",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-3515_US_SHIPPER",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 32,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 279.3,
+        "vision": 131.3,
+        "checks": 14.3,
+        "total": 424.8
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "d38e546364408e8f9a14a83eaf2a9623c74907143a7a0267595f3a54b8f47088",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-3515_EU_UNIT",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 47,
+        "fail": 0,
+        "warn": 0,
+        "na": 11,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 206.9,
+        "vision": 126.4,
+        "checks": 13.3,
+        "total": 346.6
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "6b32568ad316ca871b5e326fc987e7424952061dbf88534ac476e338d501e0d8",
+      "symbols": 18
+    },
+    {
+      "variant_id": "MTC-PB-3515_EU_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 41,
+        "fail": 0,
+        "warn": 0,
+        "na": 18,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 275.0,
+        "vision": 126.2,
+        "checks": 18.4,
+        "total": 419.6
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "079b9d983ea2990efe72eb839de3710b2b067bd0ef57efd44c1cbb6d5d7ed624",
+      "symbols": 17
+    },
+    {
+      "variant_id": "MTC-PB-3515_EU_SHIPPER",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 40,
+        "fail": 0,
+        "warn": 0,
+        "na": 18,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 279.4,
+        "vision": 149.9,
+        "checks": 16.9,
+        "total": 446.2
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "f478f9bf73400f0b9bdce3b600b9601c41b4081f7f9cfd683179fa7bda49beb8",
+      "symbols": 17
+    },
+    {
+      "variant_id": "MTC-PB-3515_JP_UNIT",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 36,
+        "fail": 0,
+        "warn": 0,
+        "na": 1,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 220.4,
+        "vision": 84.3,
+        "checks": 8.7,
+        "total": 313.3
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "c9d94c77308a26ea1b30e2fcf9108ec89e6a3737c32b1addc00f0d357e6a93a7",
+      "symbols": 14
+    },
+    {
+      "variant_id": "MTC-PB-3515_JP_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 38,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 253.7,
+        "vision": 146.0,
+        "checks": 16.9,
+        "total": 416.6
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "24eb3f031fc07f6db166fccf22cbbac8dc7b8642cf8728c63b417f734713aece",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-3515_JP_SHIPPER",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 37,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 267.8,
+        "vision": 179.4,
+        "checks": 13.4,
+        "total": 460.6
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "ef135edc0ca646f75adb81f371165a61e4a29cd756fe8925bc65b59ccf7e20ef",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-4015_US_UNIT",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 31,
+        "fail": 0,
+        "warn": 0,
+        "na": 1,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 152.3,
+        "vision": 87.4,
+        "checks": 9.3,
+        "total": 249.0
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "571bb88e172adb4733d57639dfbf4ce22b5ffd932ac4ef46f362f0176be5afc2",
+      "symbols": 14
+    },
+    {
+      "variant_id": "MTC-PB-4015_US_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 33,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 228.0,
+        "vision": 129.6,
+        "checks": 21.4,
+        "total": 379.1
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "41e6bd9b9ba0a0728c28b85976dd9ad4a147942b67c0004487cf65c67c60e4ce",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-4015_US_SHIPPER",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 32,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 231.7,
+        "vision": 159.6,
+        "checks": 10.7,
+        "total": 402.1
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "4296088dc59d43a400f7803522d8bf4565df47310291cc1e4e5cc0fff8245649",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-4015_EU_UNIT",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 47,
+        "fail": 0,
+        "warn": 0,
+        "na": 11,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 181.5,
+        "vision": 110.9,
+        "checks": 14.8,
+        "total": 307.1
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "c156440330aa5fb1fa9f67f4c25fe874a19a18689f55b0dee18766e1ff39a891",
+      "symbols": 18
+    },
+    {
+      "variant_id": "MTC-PB-4015_EU_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 41,
+        "fail": 0,
+        "warn": 0,
+        "na": 18,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 279.0,
+        "vision": 114.0,
+        "checks": 16.9,
+        "total": 409.9
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "e66c662899262029d8297cf534802824ae37ce44a37033662bf121b3fba46777",
+      "symbols": 17
+    },
+    {
+      "variant_id": "MTC-PB-4015_EU_SHIPPER",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 40,
+        "fail": 0,
+        "warn": 0,
+        "na": 18,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 252.4,
+        "vision": 131.9,
+        "checks": 14.9,
+        "total": 399.2
+      },
+      "mdr_23_2": {
+        "applicable": 12,
+        "applicable_passed": 12,
+        "not_applicable_justified": 7
+      },
+      "failed": [],
+      "report_sha256": "94d0904ca1c7214192e8c9e2b34b5414b07ddce1c8f0163d2e995f0dee65e8ae",
+      "symbols": 17
+    },
+    {
+      "variant_id": "MTC-PB-4015_JP_UNIT",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 36,
+        "fail": 0,
+        "warn": 0,
+        "na": 1,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 221.4,
+        "vision": 90.7,
+        "checks": 8.3,
+        "total": 320.5
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "0f6ee67ef41ee3cb39d178a2dc0ecf30ef31f8b204ddf7a5ab02acab38c56d89",
+      "symbols": 14
+    },
+    {
+      "variant_id": "MTC-PB-4015_JP_BOX",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 38,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 300.9,
+        "vision": 80.5,
+        "checks": 9.0,
+        "total": 390.4
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "1b169c438a45e35fd2c79d4d897f53b0fe66527bd9432885e55ec9a208b45003",
+      "symbols": 15
+    },
+    {
+      "variant_id": "MTC-PB-4015_JP_SHIPPER",
+      "verdict": "PASS",
+      "risk_score": 0,
+      "counts": {
+        "pass": 37,
+        "fail": 0,
+        "warn": 0,
+        "na": 0,
+        "nc": 0
+      },
+      "timing_ms": {
+        "load": 280.0,
+        "vision": 120.2,
+        "checks": 8.4,
+        "total": 408.6
+      },
+      "mdr_23_2": null,
+      "failed": [],
+      "report_sha256": "4e0081274a12f7e904880f8d48c8f40e056b5112dd402c5650a4953132efd0e1",
+      "symbols": 15
+    }
+  ],
+  "scope": "all variants",
+  "report_path": "C:\\Users\\shubh\\OneDrive\\Desktop\\Tata elxsi\\Round2\\LabelTwin_PoC\\out\\reports\\verify_v1.json"
+}

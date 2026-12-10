@@ -1,0 +1,1914 @@
+{
+  "variant_id": "MTC-PB-3015_EU_BOX",
+  "identified_by": "label control number",
+  "market": "EU",
+  "pack_level": "BOX",
+  "sku": "MTC-PB-3015",
+  "lot": "26J0418",
+  "batch_identified_by": "ERP batch found in the label text",
+  "evaluated_on": "2026-11-30",
+  "artifact": {
+    "pdf": "data/demo_uploads/EU_BOX_MTC-PB-3015_defective_DEMO.pdf",
+    "png": null,
+    "text_source": "pdf",
+    "dpi": 300.0,
+    "notes": [
+      "raster rendered from PDF"
+    ],
+    "pdf_sha256": "8b90505921af172cfc872bbcd79b77d7e908e8469b3a4a64d993635d239ba9ab",
+    "png_sha256": null
+  },
+  "active_rule_packs": {
+    "EU-MDR": "1.2.1",
+    "GS1-UDI": "1.1.1",
+    "LS-001": "2.4.0"
+  },
+  "active_rule_pack_sha256": {
+    "EU-MDR": "1954d04cd70ef2593f9ac6471855f4402f0a64a938cec8bf043216c879f6e780",
+    "GS1-UDI": "5254e93e06b4bdb50de81c426843196e94ae89a351047a63201e5a36b4b6a69c",
+    "LS-001": "4b5218c5b05e9ce8b7e3fd777ff110828d9998972011e2fd8d857864d9e66257"
+  },
+  "active_symbol_pack": "ISO15223-1:2021+A1:2025",
+  "verdict": "FAIL",
+  "verdict_note": null,
+  "inconclusive_reason": null,
+  "blocking_basis": [
+    "company policy",
+    "company standard",
+    "harmonised standard (EN ISO 15223-1:2021 - presumption of conformity, MDR Art. 8)",
+    "regulation",
+    "risk control",
+    "standard (GS1)"
+  ],
+  "regulatory_status": "non-compliance found",
+  "policy_only": false,
+  "risk_score": 100,
+  "risk_partial": false,
+  "counts": {
+    "pass": 33,
+    "fail": 8,
+    "warn": 0,
+    "na": 18,
+    "nc": 0
+  },
+  "hidden_text": [],
+  "mdr_23_2": {
+    "applicable": 12,
+    "applicable_passed": 12,
+    "not_applicable_justified": 7
+  },
+  "mdr_23_3": {
+    "applicable": 0,
+    "applicable_passed": 0,
+    "not_applicable_justified": 10
+  },
+  "symbols_detected": [
+    {
+      "glyph": "ref",
+      "score": 0.967,
+      "bbox_px": [
+        1260,
+        47,
+        1386,
+        113
+      ],
+      "runner_up": "lot",
+      "family_margin": null
+    },
+    {
+      "glyph": "lot",
+      "score": 0.971,
+      "bbox_px": [
+        1201,
+        279,
+        1332,
+        348
+      ],
+      "runner_up": "md",
+      "family_margin": null
+    },
+    {
+      "glyph": "use_by",
+      "score": 0.946,
+      "bbox_px": [
+        1243,
+        365,
+        1289,
+        430
+      ],
+      "runner_up": "date_of_manufacture",
+      "family_margin": null
+    },
+    {
+      "glyph": "date_of_manufacture",
+      "score": 0.986,
+      "bbox_px": [
+        1237,
+        450,
+        1295,
+        514
+      ],
+      "runner_up": "consult_ifu",
+      "family_margin": null
+    },
+    {
+      "glyph": "sterile_eo",
+      "score": 0.976,
+      "bbox_px": [
+        47,
+        591,
+        295,
+        680
+      ],
+      "runner_up": "eu_rep",
+      "family_margin": null
+    },
+    {
+      "glyph": "md",
+      "score": 0.978,
+      "bbox_px": [
+        1596,
+        591,
+        1724,
+        680
+      ],
+      "runner_up": "lot",
+      "family_margin": null
+    },
+    {
+      "glyph": "do_not_resterilize",
+      "score": 0.983,
+      "bbox_px": [
+        380,
+        592,
+        467,
+        679
+      ],
+      "runner_up": "package_damaged",
+      "family_margin": null
+    },
+    {
+      "glyph": "do_not_reuse",
+      "score": 0.979,
+      "bbox_px": [
+        552,
+        592,
+        640,
+        679
+      ],
+      "runner_up": "package_damaged",
+      "family_margin": null
+    },
+    {
+      "glyph": "package_damaged",
+      "score": 0.989,
+      "bbox_px": [
+        725,
+        592,
+        812,
+        679
+      ],
+      "runner_up": "do_not_reuse",
+      "family_margin": null
+    },
+    {
+      "glyph": "caution",
+      "score": 0.975,
+      "bbox_px": [
+        1415,
+        594,
+        1511,
+        678
+      ],
+      "runner_up": "date_of_manufacture",
+      "family_margin": null
+    },
+    {
+      "glyph": "keep_dry",
+      "score": 0.985,
+      "bbox_px": [
+        906,
+        595,
+        977,
+        673
+      ],
+      "runner_up": "caution",
+      "family_margin": null
+    },
+    {
+      "glyph": "keep_away_from_sunlight",
+      "score": 0.976,
+      "bbox_px": [
+        1075,
+        603,
+        1152,
+        676
+      ],
+      "runner_up": "consult_ifu",
+      "family_margin": null
+    },
+    {
+      "glyph": "consult_ifu",
+      "score": 0.968,
+      "bbox_px": [
+        1246,
+        604,
+        1327,
+        673
+      ],
+      "runner_up": "ce",
+      "family_margin": null
+    },
+    {
+      "glyph": "manufacturer",
+      "score": 0.987,
+      "bbox_px": [
+        54,
+        726,
+        103,
+        781
+      ],
+      "runner_up": "caution",
+      "family_margin": null
+    },
+    {
+      "glyph": "udi",
+      "score": 0.965,
+      "bbox_px": [
+        1219,
+        735,
+        1301,
+        785
+      ],
+      "runner_up": "md",
+      "family_margin": null
+    },
+    {
+      "glyph": "ce",
+      "score": 0.98,
+      "bbox_px": [
+        1561,
+        791,
+        1695,
+        880
+      ],
+      "runner_up": "consult_ifu",
+      "family_margin": null
+    },
+    {
+      "glyph": "ec_rep",
+      "score": 0.979,
+      "bbox_px": [
+        47,
+        843,
+        204,
+        907
+      ],
+      "runner_up": "eu_rep",
+      "family_margin": 0.694
+    }
+  ],
+  "barcodes": [
+    {
+      "kind": "GS1_DATAMATRIX",
+      "hri": "(01)10614141030153(11)261018(17)291018(10)26J0418",
+      "bbox_px": [
+        1078,
+        775,
+        1198,
+        895
+      ],
+      "modules": [
+        20,
+        20
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "EU-MDR-23.2a",
+      "ref": "MDR Annex I 23.2(a)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Name or trade name of the device",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "pass",
+      "severity": "critical",
+      "message": "device name 'Medtec PTCA Balloon Catheter' found",
+      "evidence": [
+        {
+          "element": "device_name",
+          "status": "pass",
+          "message": "device name 'Medtec PTCA Balloon Catheter' found",
+          "bbox_pt": [
+            11.3,
+            11.4,
+            202.6,
+            25.9
+          ],
+          "data": {}
+        }
+      ]
+    },
+    {
+      "id": "EU-MDR-23.2b",
+      "ref": "MDR Annex I 23.2(b)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Details strictly necessary to identify the device, the contents of the packaging and, where not obvious, the intended purpose",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "pass",
+      "severity": "critical",
+      "message": "approved description present (EN, DE, FR, ES); missing language(s) IT are judged by the language-coverage clauses; size 3.0 x 15 mm, usable length 142 cm, guidewire 0.014 in (0.36 mm), NP 6 atm, RBP 14 atm - every occurrence equals ERP / PLM; REF 'MTC-PB-3015'; quantity 5",
+      "evidence": [
+        {
+          "element": "device_description",
+          "status": "pass",
+          "message": "approved description present (EN, DE, FR, ES); missing language(s) IT are judged by the language-coverage clauses",
+          "bbox_pt": [
+            11.3,
+            59.0,
+            205.8,
+            131.8
+          ],
+          "data": {
+            "per_language": {
+              "en": true,
+              "de": true,
+              "fr": true,
+              "it": false,
+              "es": true
+            }
+          }
+        },
+        {
+          "element": "device_size",
+          "status": "pass",
+          "message": "size 3.0 x 15 mm, usable length 142 cm, guidewire 0.014 in (0.36 mm), NP 6 atm, RBP 14 atm - every occurrence equals ERP / PLM",
+          "bbox_pt": [
+            11.3,
+            29.9,
+            191.6,
+            48.4
+          ],
+          "data": {
+            "found": {
+              "diameter_mm": [
+                "3"
+              ],
+              "length_mm": [
+                "15"
+              ],
+              "usable_length_cm": [
+                "142"
+              ],
+              "gw_in": [
+                "0.014"
+              ],
+              "gw_mm": [
+                "0.36"
+              ],
+              "np_atm": [
+                "6"
+              ],
+              "rbp_atm": [
+                "14"
+              ]
+            },
+            "expected": {
+              "diameter_mm": "3.0",
+              "length_mm": "15",
+              "usable_length_cm": "142",
+              "gw_in": "0.014",
+              "gw_mm": "0.36",
+              "np_atm": "6",
+              "rbp_atm": "14"
+            }
+          }
+        },
+        {
+          "element": "catalogue_number",
+          "status": "pass",
+          "message": "REF 'MTC-PB-3015'",
+          "bbox_pt": [
+            302.4,
+            11.3,
+            413.8,
+            27.1
+          ],
+          "data": {
+            "printed": "MTC-PB-3015",
+            "expected": "MTC-PB-3015",
+            "symbol_score": 0.967
+          }
+        },
+        {
+          "element": "quantity",
+          "status": "pass",
+          "message": "quantity 5",
+          "bbox_pt": [
+            385.0,
+            31.3,
+            413.8,
+            42.5
+          ],
+          "data": {
+            "printed": [
+              5
+            ],
+            "breakdowns": [],
+            "expected": {
+              "qty": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "EU-MDR-23.2c",
+      "ref": "MDR Annex I 23.2(c)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Name or registered trade name of the manufacturer and address of its registered place of business",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "pass",
+      "severity": "critical",
+      "message": "Medtec Company: name and address next to symbol",
+      "evidence": [
+        {
+          "element": "manufacturer",
+          "status": "pass",
+          "message": "Medtec Company: name and address next to symbol",
+          "bbox_pt": [
+            13.0,
+            173.3,
+            127.9,
+            198.5
+          ],
+          "data": {
+            "glyph": "manufacturer",
+            "score": 0.987,
+            "text": "Medtec Company 100 Innovation Drive Minneapolis, MN 55401, USA"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EU-MDR-23.2d",
+      "ref": "MDR Annex I 23.2(d)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Manufacturer outside the Union - name and address of the authorised representative",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "pass",
+      "severity": "critical",
+      "message": "EU Rep GmbH: name and address next to symbol; EC REP symbol (ISO 15223-1:2021) is legally acceptable until 2031-06-16 - Commission Implementing Decision (EU) 2026/1231, Art. 2 and Annex point (5), as corrected by the corrigendum OJ L 2026/90511 of 22.6.2026: the reference of EN ISO 15223-1:2021 is withdrawn from 17 June 2031, so EC REP keeps the presumption of conformity until 16 June 2031 (to be confirmed by RA)",
+      "evidence": [
+        {
+          "element": "authorised_rep",
+          "status": "pass",
+          "message": "EU Rep GmbH: name and address next to symbol; EC REP symbol (ISO 15223-1:2021) is legally acceptable until 2031-06-16 - Commission Implementing Decision (EU) 2026/1231, Art. 2 and Annex point (5), as corrected by the corrigendum OJ L 2026/90511 of 22.6.2026: the reference of EN ISO 15223-1:2021 is withdrawn from 17 June 2031, so EC REP keeps the presumption of conformity until 16 June 2031 (to be confirmed by RA)",
+          "bbox_pt": [
+            11.3,
+            202.3,
+            129.1,
+            227.7
+          ],
+          "data": {
+            "glyph": "ec_rep",
+            "score": 0.979,
+            "text": "EU Rep GmbH Musterstrasse 1 10115 Berlin, Germany",
+            "expected_glyph": "eu_rep",
+            "coexistence": {
+              "glyph": "ec_rep",
+              "accepted_until": "2031-06-16",
+              "withdrawn_from": "2031-06-17",
+              "basis": "Commission Implementing Decision (EU) 2026/1231, Art. 2 and Annex point (5), as corrected by the corrigendum OJ L 2026/90511 of 22.6.2026: the reference of EN ISO 15223-1:2021 is withdrawn from 17 June 2031, so EC REP keeps the presumption of conformity until 16 June 2031 (to be confirmed by RA)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "EU-MDR-23.2g",
+      "ref": "MDR Annex I 23.2(g)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Lot number preceded by LOT NUMBER or an equivalent symbol",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "pass",
+      "severity": "critical",
+      "message": "LOT '26J0418'",
+      "evidence": [
+        {
+          "element": "lot",
+          "status": "pass",
+          "message": "LOT '26J0418'",
+          "bbox_pt": [
+            288.2,
+            67.0,
+            364.4,
+            83.5
+          ],
+          "data": {
+            "printed": "26J0418",
+            "expected": "26J0418",
+            "symbol_score": 0.971
+          }
+        }
+      ]
+    },
+    {
+      "id": "EU-MDR-23.2h",
+      "ref": "MDR Annex I 23.2(h)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "UDI carrier (Art. 27(4), Annex VI Part C)",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "pass",
+      "severity": "critical",
+      "message": "GS1_DATAMATRIX decoded: (01)10614141030153(11)261018(17)291018(10)26J0418",
+      "evidence": [
+        {
+          "element": "udi_carrier",
+          "status": "pass",
+          "message": "GS1_DATAMATRIX decoded: (01)10614141030153(11)261018(17)291018(10)26J0418",
+          "bbox_pt": [
+            258.7,
+            186.0,
+            287.5,
+            214.8
+          ],
+          "data": {
+            "hri": "(01)10614141030153(11)261018(17)291018(10)26J0418"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EU-MDR-23.2i",
+      "ref": "MDR Annex I 23.2(i)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Time limit for using the device safely, expressed at least as year and month (unambiguous; equal to the batch record)",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "pass",
+      "severity": "critical",
+      "message": "Use-by date 18.10.2029 equals ERP batch record (printed as DD.MM.YYYY: year and month unambiguous; format judged separately)",
+      "evidence": [
+        {
+          "element": "use_by_date",
+          "status": "pass",
+          "message": "Use-by date 18.10.2029 equals ERP batch record (printed as DD.MM.YYYY: year and month unambiguous; format judged separately)",
+          "bbox_pt": [
+            298.3,
+            87.6,
+            376.1,
+            103.2
+          ],
+          "data": {
+            "printed": "18.10.2029",
+            "format": "DD.MM.YYYY",
+            "parsed": "2029-10-18",
+            "expected": "2029-10-18",
+            "iso": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "EU-MDR-23.2k",
+      "ref": "MDR Annex I 23.2(k)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Special storage and/or handling conditions",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "pass",
+      "severity": "major",
+      "message": "symbol 'keep_dry' detected (match 0.98); symbol 'keep_away_from_sunlight' detected (match 0.98)",
+      "evidence": [
+        {
+          "element": "keep_dry",
+          "status": "pass",
+          "message": "symbol 'keep_dry' detected (match 0.98)",
+          "bbox_pt": [
+            217.4,
+            142.8,
+            234.5,
+            161.5
+          ],
+          "data": {
+            "glyph": "keep_dry",
+            "score": 0.985
+          }
+        },
+        {
+          "element": "keep_away_from_sunlight",
+          "status": "pass",
+          "message": "symbol 'keep_away_from_sunlight' detected (match 0.98)",
+          "bbox_pt": [
+            258.0,
+            144.7,
+            276.5,
+            162.2
+          ],
+          "data": {
+            "glyph": "keep_away_from_sunlight",
+            "score": 0.976
+          }
+        }
+      ]
+    },
+    {
+      "id": "EU-MDR-23.2l",
+      "ref": "MDR Annex I 23.2(l)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Sterile state and sterilisation method",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "pass",
+      "severity": "critical",
+      "message": "symbol 'sterile_eo' detected (match 0.98)",
+      "evidence": [
+        {
+          "element": "sterile_state",
+          "status": "pass",
+          "message": "symbol 'sterile_eo' detected (match 0.98)",
+          "bbox_pt": [
+            11.3,
+            141.8,
+            70.8,
+            163.2
+          ],
+          "data": {
+            "glyph": "sterile_eo",
+            "score": 0.976
+          }
+        }
+      ]
+    },
+    {
+      "id": "EU-MDR-23.2m",
+      "ref": "MDR Annex I 23.2(m)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Warnings or precautions to be brought to the immediate attention of the user",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "pass",
+      "severity": "major",
+      "message": "symbol 'caution' detected (match 0.97); symbol 'package_damaged' detected (match 0.99); symbol 'do_not_resterilize' detected (match 0.98); symbol 'consult_ifu' detected (match 0.97)",
+      "evidence": [
+        {
+          "element": "caution",
+          "status": "pass",
+          "message": "symbol 'caution' detected (match 0.97)",
+          "bbox_pt": [
+            339.6,
+            142.6,
+            362.6,
+            162.7
+          ],
+          "data": {
+            "glyph": "caution",
+            "score": 0.975
+          }
+        },
+        {
+          "element": "package_damaged",
+          "status": "pass",
+          "message": "symbol 'package_damaged' detected (match 0.99)",
+          "bbox_pt": [
+            174.0,
+            142.1,
+            194.9,
+            163.0
+          ],
+          "data": {
+            "glyph": "package_damaged",
+            "score": 0.989
+          }
+        },
+        {
+          "element": "do_not_resterilize",
+          "status": "pass",
+          "message": "symbol 'do_not_resterilize' detected (match 0.98)",
+          "bbox_pt": [
+            91.2,
+            142.1,
+            112.1,
+            163.0
+          ],
+          "data": {
+            "glyph": "do_not_resterilize",
+            "score": 0.983
+          }
+        },
+        {
+          "element": "ifu_reference",
+          "status": "pass",
+          "message": "symbol 'consult_ifu' detected (match 0.97)",
+          "bbox_pt": [
+            299.0,
+            145.0,
+            318.5,
+            161.5
+          ],
+          "data": {
+            "glyph": "consult_ifu",
+            "score": 0.968
+          }
+        }
+      ]
+    },
+    {
+      "id": "EU-MDR-23.2n",
+      "ref": "MDR Annex I 23.2(n)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Indication of single use",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "pass",
+      "severity": "critical",
+      "message": "symbol 'do_not_reuse' detected (match 0.98)",
+      "evidence": [
+        {
+          "element": "single_use",
+          "status": "pass",
+          "message": "symbol 'do_not_reuse' detected (match 0.98)",
+          "bbox_pt": [
+            132.5,
+            142.1,
+            153.6,
+            163.0
+          ],
+          "data": {
+            "glyph": "do_not_reuse",
+            "score": 0.979
+          }
+        }
+      ]
+    },
+    {
+      "id": "EU-MDR-23.2q",
+      "ref": "MDR Annex I 23.2(q)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Indication that the device is a medical device",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "pass",
+      "severity": "major",
+      "message": "symbol 'md' detected (match 0.98)",
+      "evidence": [
+        {
+          "element": "md_symbol",
+          "status": "pass",
+          "message": "symbol 'md' detected (match 0.98)",
+          "bbox_pt": [
+            383.0,
+            141.8,
+            413.8,
+            163.2
+          ],
+          "data": {
+            "glyph": "md",
+            "score": 0.978
+          }
+        }
+      ]
+    },
+    {
+      "id": "EU-MDR-ART20",
+      "ref": "MDR Art. 20(5)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "CE marking followed by the identification number of the notified body",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "fail",
+      "severity": "critical",
+      "message": "notified-body number missing next to the CE marking (expected 0000)",
+      "evidence": [
+        {
+          "element": "ce_marking",
+          "status": "fail",
+          "message": "notified-body number missing next to the CE marking (expected 0000)",
+          "bbox_pt": [
+            374.6,
+            189.8,
+            406.8,
+            211.2
+          ],
+          "data": {
+            "nb_printed": null,
+            "nb_expected": "0000",
+            "height_mm": 7.54
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN-ISO15223-DATES",
+      "ref": "EN ISO 15223-1:2021 5.1.3 / 5.1.4 (harmonised standard)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Date next to the date-of-manufacture / use-by symbol written as in ISO 8601 (YYYY-MM-DD or YYYY-MM)",
+      "kind": "check",
+      "check": "symbol_date_format",
+      "basis": "harmonised standard (EN ISO 15223-1:2021 - presumption of conformity, MDR Art. 8)",
+      "status": "fail",
+      "severity": "major",
+      "message": "date next to the ISO 15223-1 5.1.4 symbol '18.10.2029' is DD.MM.YYYY - ISO 8601 (YYYY-MM-DD or YYYY-MM) required",
+      "evidence": [
+        {
+          "message": "date next to the ISO 15223-1 5.1.4 symbol '18.10.2029' is DD.MM.YYYY - ISO 8601 (YYYY-MM-DD or YYYY-MM) required",
+          "bbox_pt": [
+            298.3,
+            87.6,
+            376.1,
+            103.2
+          ],
+          "data": {
+            "printed": "18.10.2029",
+            "format": "DD.MM.YYYY"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EU-MDR-ANNEXV",
+      "ref": "MDR Annex V (CE marking)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "CE marking components at least 5 mm high (the minimum may be waived only for small-scale devices)",
+      "kind": "check",
+      "check": "ce_marking_height",
+      "basis": "regulation",
+      "status": "pass",
+      "severity": "major",
+      "message": "CE marking 7.5 mm high (minimum 5 mm)",
+      "evidence": [
+        {
+          "message": "CE marking 7.5 mm high",
+          "bbox_pt": [
+            374.6,
+            189.8,
+            406.8,
+            211.2
+          ],
+          "data": {
+            "height_mm": 7.54
+          }
+        }
+      ]
+    },
+    {
+      "id": "EU-MDR-ART10.11",
+      "ref": "MDR Art. 10(11)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Information in the official Union language(s) determined by the Member States of sale",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "fail",
+      "severity": "major",
+      "message": "language blocks DE, EN, ES, FR; missing IT",
+      "evidence": [
+        {
+          "element": "language_coverage",
+          "status": "fail",
+          "message": "language blocks DE, EN, ES, FR; missing IT",
+          "bbox_pt": [
+            11.3,
+            59.0,
+            205.8,
+            131.8
+          ],
+          "data": {
+            "found": [
+              "de",
+              "en",
+              "es",
+              "fr"
+            ],
+            "required": [
+              "en",
+              "de",
+              "fr",
+              "it",
+              "es"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "GS1-SYNTAX",
+      "ref": "GS1 General Specifications - AI definitions and element string rules",
+      "pack": "GS1-UDI@1.1.1",
+      "title": "Encoded element string is valid GS1 syntax (known AIs, lengths, character set, valid dates, FNC1)",
+      "kind": "check",
+      "check": "gs1_syntax",
+      "basis": "standard (GS1)",
+      "status": "pass",
+      "severity": "critical",
+      "message": "GS1 element strings valid",
+      "evidence": [
+        {
+          "message": "valid GS1 element string",
+          "bbox_pt": [
+            258.7,
+            186.0,
+            287.5,
+            214.8
+          ],
+          "data": {
+            "raw": "011061414103015311261018172910181026J0418",
+            "symbology_id": "]d2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "GS1-GTIN-CD",
+      "ref": "GS1 General Specifications 7.9 - check digit calculation",
+      "pack": "GS1-UDI@1.1.1",
+      "title": "GTIN-14 mod-10 check digit is correct",
+      "kind": "check",
+      "check": "gtin_check_digit",
+      "basis": "standard (GS1)",
+      "status": "pass",
+      "severity": "critical",
+      "message": "GTIN 10614141030153 check digit correct",
+      "evidence": [
+        {
+          "message": "GTIN 10614141030153 check digit correct",
+          "bbox_pt": [
+            258.7,
+            186.0,
+            287.5,
+            214.8
+          ],
+          "data": {}
+        }
+      ]
+    },
+    {
+      "id": "GS1-HRI",
+      "ref": "GS1 General Specifications - human readable interpretation (HRI) rules",
+      "pack": "GS1-UDI@1.1.1",
+      "title": "Human-readable interpretation is present and equals the encoded data",
+      "kind": "check",
+      "check": "hri_matches",
+      "basis": "standard (GS1)",
+      "status": "fail",
+      "severity": "critical",
+      "message": "HRI differs from encoded data: (10) HRI '26J0481' vs encoded '26J0418'",
+      "evidence": [
+        {
+          "message": "HRI differs from encoded data: (10) HRI '26J0481' vs encoded '26J0418'",
+          "bbox_pt": [
+            258.7,
+            186.0,
+            363.4,
+            224.5
+          ],
+          "data": {
+            "hri": "(01)10614141030153(11)261018(17)291018(10)26J0481",
+            "encoded": "(01)10614141030153(11)261018(17)291018(10)26J0418"
+          }
+        }
+      ]
+    },
+    {
+      "id": "GS1-SYMBOLOGY",
+      "ref": "ISO/IEC 16022 / ISO/IEC 15417",
+      "pack": "GS1-UDI@1.1.1",
+      "title": "Expected GS1 symbology for the pack level (GS1 DataMatrix on unit and box, GS1-128 on shipper)",
+      "kind": "check",
+      "check": "symbology",
+      "basis": "standard (GS1)",
+      "status": "pass",
+      "severity": "major",
+      "message": "expected GS1 DATAMATRIX, decoded GS1 DATAMATRIX",
+      "evidence": []
+    },
+    {
+      "id": "GS1-QZ",
+      "ref": "ISO/IEC 16022 (1X) / ISO/IEC 15417 (10X)",
+      "pack": "GS1-UDI@1.1.1",
+      "title": "Quiet zone free of print (at least 1 module for 2D, 10X for linear)",
+      "kind": "check",
+      "check": "quiet_zone",
+      "basis": "standard (GS1)",
+      "status": "pass",
+      "severity": "major",
+      "message": "quiet zone at least 1X on all sides (left 13.9X · right 3.5X · top 12.1X · bottom 13.9X)",
+      "evidence": [
+        {
+          "message": "quiet zone at least 1X on all sides (left 13.9X · right 3.5X · top 12.1X · bottom 13.9X)",
+          "bbox_pt": [
+            258.7,
+            186.0,
+            287.5,
+            214.8
+          ],
+          "data": {
+            "evaluable": true,
+            "modules": {
+              "left": 13.88,
+              "right": 3.47,
+              "top": 12.07,
+              "bottom": 13.88
+            },
+            "x_mm": 0.512
+          }
+        }
+      ]
+    },
+    {
+      "id": "GS1-XDIM",
+      "ref": "GS1 General Specifications 5.12.3 - symbol specification tables (regulated healthcare, simplified)",
+      "pack": "GS1-UDI@1.1.1",
+      "title": "Symbol dimensions within the declared symbol specification (X-dimension; GS1-128 bar height) - below the minimum blocks release",
+      "kind": "check",
+      "check": "x_dimension",
+      "basis": "standard (GS1)",
+      "status": "pass",
+      "severity": "major",
+      "message": "GS1 DATAMATRIX: X 0.512 mm (min 0.254 mm) - declared table: regulated healthcare non-retail, not scanned in general distribution",
+      "evidence": [
+        {
+          "message": "GS1 DATAMATRIX: X 0.512 mm (min 0.254 mm)",
+          "bbox_pt": [
+            258.7,
+            186.0,
+            287.5,
+            214.8
+          ],
+          "data": {}
+        }
+      ]
+    },
+    {
+      "id": "UDI-MASTER",
+      "ref": "MDR Annex VI Part C / 21 CFR 830 / company UDI procedure",
+      "pack": "GS1-UDI@1.1.1",
+      "title": "UDI-DI equals ERP GTIN for the SKU and pack level; production identifiers equal the ERP batch record",
+      "kind": "check",
+      "check": "udi_matches_master",
+      "basis": "standard (GS1)",
+      "status": "pass",
+      "severity": "critical",
+      "message": "UDI-DI and production identifiers equal ERP",
+      "evidence": [
+        {
+          "message": "UDI-DI and production identifiers equal ERP",
+          "bbox_pt": [
+            258.7,
+            186.0,
+            287.5,
+            214.8
+          ],
+          "data": {
+            "decoded": "(01)10614141030153(11)261018(17)291018(10)26J0418",
+            "expected": "(01)10614141030153(17)291018(10)26J0418(11)261018"
+          }
+        }
+      ]
+    },
+    {
+      "id": "LS-001-4.1",
+      "ref": "LS-001 4.1",
+      "pack": "LS-001@2.4.0",
+      "title": "Device name, description, size, catalogue number and quantity on every label",
+      "kind": "requirement",
+      "basis": "company standard",
+      "status": "fail",
+      "severity": "critical",
+      "message": "approved device description missing or altered for IT",
+      "evidence": [
+        {
+          "element": "device_name",
+          "status": "pass",
+          "message": "device name 'Medtec PTCA Balloon Catheter' found",
+          "bbox_pt": [
+            11.3,
+            11.4,
+            202.6,
+            25.9
+          ],
+          "data": {}
+        },
+        {
+          "element": "device_description",
+          "status": "fail",
+          "message": "approved device description missing or altered for IT",
+          "bbox_pt": [
+            11.3,
+            59.0,
+            205.8,
+            131.8
+          ],
+          "data": {
+            "per_language": {
+              "en": true,
+              "de": true,
+              "fr": true,
+              "it": false,
+              "es": true
+            }
+          }
+        },
+        {
+          "element": "device_size",
+          "status": "pass",
+          "message": "size 3.0 x 15 mm, usable length 142 cm, guidewire 0.014 in (0.36 mm), NP 6 atm, RBP 14 atm - every occurrence equals ERP / PLM",
+          "bbox_pt": [
+            11.3,
+            29.9,
+            191.6,
+            48.4
+          ],
+          "data": {
+            "found": {
+              "diameter_mm": [
+                "3"
+              ],
+              "length_mm": [
+                "15"
+              ],
+              "usable_length_cm": [
+                "142"
+              ],
+              "gw_in": [
+                "0.014"
+              ],
+              "gw_mm": [
+                "0.36"
+              ],
+              "np_atm": [
+                "6"
+              ],
+              "rbp_atm": [
+                "14"
+              ]
+            },
+            "expected": {
+              "diameter_mm": "3.0",
+              "length_mm": "15",
+              "usable_length_cm": "142",
+              "gw_in": "0.014",
+              "gw_mm": "0.36",
+              "np_atm": "6",
+              "rbp_atm": "14"
+            }
+          }
+        },
+        {
+          "element": "catalogue_number",
+          "status": "pass",
+          "message": "REF 'MTC-PB-3015'",
+          "bbox_pt": [
+            302.4,
+            11.3,
+            413.8,
+            27.1
+          ],
+          "data": {
+            "printed": "MTC-PB-3015",
+            "expected": "MTC-PB-3015",
+            "symbol_score": 0.967
+          }
+        },
+        {
+          "element": "quantity",
+          "status": "pass",
+          "message": "quantity 5",
+          "bbox_pt": [
+            385.0,
+            31.3,
+            413.8,
+            42.5
+          ],
+          "data": {
+            "printed": [
+              5
+            ],
+            "breakdowns": [],
+            "expected": {
+              "qty": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "LS-001-4.2",
+      "ref": "LS-001 4.2",
+      "pack": "LS-001@2.4.0",
+      "title": "Manufacturer, lot and use-by date on every pack level",
+      "kind": "requirement",
+      "basis": "company standard",
+      "status": "pass",
+      "severity": "critical",
+      "message": "Medtec Company: name and address next to symbol; LOT '26J0418'; Use-by date 18.10.2029 equals ERP batch record (printed as DD.MM.YYYY: year and month unambiguous; format judged separately)",
+      "evidence": [
+        {
+          "element": "manufacturer",
+          "status": "pass",
+          "message": "Medtec Company: name and address next to symbol",
+          "bbox_pt": [
+            13.0,
+            173.3,
+            127.9,
+            198.5
+          ],
+          "data": {
+            "glyph": "manufacturer",
+            "score": 0.987,
+            "text": "Medtec Company 100 Innovation Drive Minneapolis, MN 55401, USA"
+          }
+        },
+        {
+          "element": "lot",
+          "status": "pass",
+          "message": "LOT '26J0418'",
+          "bbox_pt": [
+            288.2,
+            67.0,
+            364.4,
+            83.5
+          ],
+          "data": {
+            "printed": "26J0418",
+            "expected": "26J0418",
+            "symbol_score": 0.971
+          }
+        },
+        {
+          "element": "use_by_date",
+          "status": "pass",
+          "message": "Use-by date 18.10.2029 equals ERP batch record (printed as DD.MM.YYYY: year and month unambiguous; format judged separately)",
+          "bbox_pt": [
+            298.3,
+            87.6,
+            376.1,
+            103.2
+          ],
+          "data": {
+            "printed": "18.10.2029",
+            "format": "DD.MM.YYYY",
+            "parsed": "2029-10-18",
+            "expected": "2029-10-18",
+            "iso": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "LS-001-4.3",
+      "ref": "LS-001 4.3",
+      "pack": "LS-001@2.4.0",
+      "title": "Sterility, single-use and do-not-resterilize symbols (ISO 15223-1)",
+      "kind": "requirement",
+      "basis": "company standard",
+      "status": "pass",
+      "severity": "critical",
+      "message": "symbol 'sterile_eo' detected (match 0.98); symbol 'do_not_reuse' detected (match 0.98); symbol 'do_not_resterilize' detected (match 0.98); symbol 'package_damaged' detected (match 0.99)",
+      "evidence": [
+        {
+          "element": "sterile_state",
+          "status": "pass",
+          "message": "symbol 'sterile_eo' detected (match 0.98)",
+          "bbox_pt": [
+            11.3,
+            141.8,
+            70.8,
+            163.2
+          ],
+          "data": {
+            "glyph": "sterile_eo",
+            "score": 0.976
+          }
+        },
+        {
+          "element": "single_use",
+          "status": "pass",
+          "message": "symbol 'do_not_reuse' detected (match 0.98)",
+          "bbox_pt": [
+            132.5,
+            142.1,
+            153.6,
+            163.0
+          ],
+          "data": {
+            "glyph": "do_not_reuse",
+            "score": 0.979
+          }
+        },
+        {
+          "element": "do_not_resterilize",
+          "status": "pass",
+          "message": "symbol 'do_not_resterilize' detected (match 0.98)",
+          "bbox_pt": [
+            91.2,
+            142.1,
+            112.1,
+            163.0
+          ],
+          "data": {
+            "glyph": "do_not_resterilize",
+            "score": 0.983
+          }
+        },
+        {
+          "element": "package_damaged",
+          "status": "pass",
+          "message": "symbol 'package_damaged' detected (match 0.99)",
+          "bbox_pt": [
+            174.0,
+            142.1,
+            194.9,
+            163.0
+          ],
+          "data": {
+            "glyph": "package_damaged",
+            "score": 0.989
+          }
+        }
+      ]
+    },
+    {
+      "id": "LS-001-4.4",
+      "ref": "LS-001 4.4",
+      "pack": "LS-001@2.4.0",
+      "title": "Storage symbols keep dry / keep away from sunlight",
+      "kind": "requirement",
+      "basis": "company standard",
+      "status": "pass",
+      "severity": "major",
+      "message": "symbol 'keep_dry' detected (match 0.98); symbol 'keep_away_from_sunlight' detected (match 0.98)",
+      "evidence": [
+        {
+          "element": "keep_dry",
+          "status": "pass",
+          "message": "symbol 'keep_dry' detected (match 0.98)",
+          "bbox_pt": [
+            217.4,
+            142.8,
+            234.5,
+            161.5
+          ],
+          "data": {
+            "glyph": "keep_dry",
+            "score": 0.985
+          }
+        },
+        {
+          "element": "keep_away_from_sunlight",
+          "status": "pass",
+          "message": "symbol 'keep_away_from_sunlight' detected (match 0.98)",
+          "bbox_pt": [
+            258.0,
+            144.7,
+            276.5,
+            162.2
+          ],
+          "data": {
+            "glyph": "keep_away_from_sunlight",
+            "score": 0.976
+          }
+        }
+      ]
+    },
+    {
+      "id": "LS-001-4.5",
+      "ref": "LS-001 4.5",
+      "pack": "LS-001@2.4.0",
+      "title": "UDI symbol next to the UDI carrier (ISO 15223-1 5.7.10)",
+      "kind": "requirement",
+      "basis": "company standard",
+      "status": "pass",
+      "severity": "minor",
+      "message": "symbol 'udi' detected (match 0.96)",
+      "evidence": [
+        {
+          "element": "udi_symbol",
+          "status": "pass",
+          "message": "symbol 'udi' detected (match 0.96)",
+          "bbox_pt": [
+            292.6,
+            176.4,
+            312.2,
+            188.4
+          ],
+          "data": {
+            "glyph": "udi",
+            "score": 0.965
+          }
+        }
+      ]
+    },
+    {
+      "id": "LS-001-4.6",
+      "ref": "LS-001 4.6",
+      "pack": "LS-001@2.4.0",
+      "title": "Label control number and revision printed on the label",
+      "kind": "requirement",
+      "basis": "company standard",
+      "status": "pass",
+      "severity": "major",
+      "message": "label control number LBL-PB-3015-EU-B",
+      "evidence": [
+        {
+          "element": "label_control",
+          "status": "pass",
+          "message": "label control number LBL-PB-3015-EU-B",
+          "bbox_pt": [
+            280.8,
+            238.0,
+            413.7,
+            243.6
+          ],
+          "data": {}
+        }
+      ]
+    },
+    {
+      "id": "LS-001-4.7",
+      "ref": "LS-001 4.7",
+      "pack": "LS-001@2.4.0",
+      "title": "Harmonised global symbol set - medical device, caution and consult-IFU symbols on every label",
+      "kind": "requirement",
+      "basis": "company standard",
+      "status": "pass",
+      "severity": "major",
+      "message": "symbol 'md' detected (match 0.98); symbol 'caution' detected (match 0.97); symbol 'consult_ifu' detected (match 0.97)",
+      "evidence": [
+        {
+          "element": "md_symbol",
+          "status": "pass",
+          "message": "symbol 'md' detected (match 0.98)",
+          "bbox_pt": [
+            383.0,
+            141.8,
+            413.8,
+            163.2
+          ],
+          "data": {
+            "glyph": "md",
+            "score": 0.978
+          }
+        },
+        {
+          "element": "caution",
+          "status": "pass",
+          "message": "symbol 'caution' detected (match 0.97)",
+          "bbox_pt": [
+            339.6,
+            142.6,
+            362.6,
+            162.7
+          ],
+          "data": {
+            "glyph": "caution",
+            "score": 0.975
+          }
+        },
+        {
+          "element": "ifu_reference",
+          "status": "pass",
+          "message": "symbol 'consult_ifu' detected (match 0.97)",
+          "bbox_pt": [
+            299.0,
+            145.0,
+            318.5,
+            161.5
+          ],
+          "data": {
+            "glyph": "consult_ifu",
+            "score": 0.968
+          }
+        }
+      ]
+    },
+    {
+      "id": "LS-001-4.8",
+      "ref": "LS-001 4.8",
+      "pack": "LS-001@2.4.0",
+      "title": "Date of manufacture on box and shipper labels (carried as UDI production identifier AI 11)",
+      "kind": "requirement",
+      "basis": "company standard",
+      "status": "pass",
+      "severity": "major",
+      "message": "Date of manufacture 2026-10-18 equals ERP batch record",
+      "evidence": [
+        {
+          "element": "manufacture_date",
+          "status": "pass",
+          "message": "Date of manufacture 2026-10-18 equals ERP batch record",
+          "bbox_pt": [
+            296.9,
+            108.0,
+            377.2,
+            123.4
+          ],
+          "data": {
+            "printed": "2026-10-18",
+            "format": "YYYY-MM-DD",
+            "parsed": "2026-10-18",
+            "expected": "2026-10-18",
+            "iso": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "LS-001-5.1",
+      "ref": "LS-001 5.1 (ISO 8601)",
+      "pack": "LS-001@2.4.0",
+      "title": "All dates in the format YYYY-MM-DD",
+      "kind": "check",
+      "check": "date_format",
+      "basis": "company standard",
+      "status": "fail",
+      "severity": "major",
+      "message": "1 date(s) not in YYYY-MM-DD",
+      "evidence": [
+        {
+          "message": "'18.10.2029' is DD.MM.YYYY",
+          "bbox_pt": [
+            323.5,
+            89.5,
+            376.1,
+            101.2
+          ],
+          "data": {}
+        }
+      ]
+    },
+    {
+      "id": "LS-001-5.2",
+      "ref": "LS-001 5.2",
+      "pack": "LS-001@2.4.0",
+      "title": "Use-by and manufacture dates equal the ERP batch record and the UDI production identifiers",
+      "kind": "check",
+      "check": "date_consistency",
+      "basis": "company standard",
+      "status": "pass",
+      "severity": "critical",
+      "message": "dates consistent (label text = UDI = ERP)",
+      "evidence": []
+    },
+    {
+      "id": "LS-001-6.1",
+      "ref": "LS-001 6.1",
+      "pack": "LS-001@2.4.0",
+      "title": "New label versions use symbols from the adopted ISO 15223-1 symbol-pack version (company policy)",
+      "kind": "check",
+      "check": "symbol_versions",
+      "basis": "company policy",
+      "status": "fail",
+      "severity": "major",
+      "message": "adopted symbol pack ISO15223-1:2021+A1:2025: new label versions use EU REP; EC REP detected; EC REP remains legally acceptable until 2031-06-16 - company policy / rule-pack version deviation, not a regulatory non-compliance",
+      "evidence": [
+        {
+          "message": "adopted symbol pack ISO15223-1:2021+A1:2025: new label versions use EU REP; EC REP detected; EC REP remains legally acceptable until 2031-06-16 - company policy / rule-pack version deviation, not a regulatory non-compliance",
+          "bbox_pt": [
+            11.3,
+            202.3,
+            49.0,
+            217.7
+          ],
+          "data": {
+            "margin": 0.694,
+            "detected": "ec_rep",
+            "required": "eu_rep"
+          }
+        }
+      ]
+    },
+    {
+      "id": "LS-001-6.2",
+      "ref": "LS-001 6.2",
+      "pack": "LS-001@2.4.0",
+      "title": "Label text uses approved termbase terms (no non-approved term variants)",
+      "kind": "check",
+      "check": "termbase",
+      "basis": "company policy",
+      "status": "pass",
+      "severity": "major",
+      "message": "termbase compliant (8 terms checked in EN, DE, FR, ES)",
+      "evidence": []
+    },
+    {
+      "id": "LS-001-6.3",
+      "ref": "LS-001 6.3",
+      "pack": "LS-001@2.4.0",
+      "title": "All label text is approved copy - approved phrases of the label's languages or master data (no unapproved text or claims)",
+      "kind": "check",
+      "check": "approved_text",
+      "basis": "company standard (approved copy only - supports MDR Art. 7 and FD&C Act 502(a) on misleading labeling)",
+      "status": "pass",
+      "severity": "major",
+      "message": "all 23 text lines attributed to approved phrases or master data",
+      "evidence": []
+    },
+    {
+      "id": "LS-001-6.4",
+      "ref": "LS-001 6.4",
+      "pack": "LS-001@2.4.0",
+      "title": "All text of the PDF text layer is printed - no text covered by a box, set in white or invisible (render mode 3)",
+      "kind": "check",
+      "check": "text_printed",
+      "basis": "company standard (artwork integrity - the verified text must be the printed text; MDR Annex I 23.1(a))",
+      "status": "pass",
+      "severity": "major",
+      "message": "all 31 text items of the PDF text layer are printed (confirmed on the pixels)",
+      "evidence": []
+    },
+    {
+      "id": "LS-001-7.1",
+      "ref": "LS-001 7.1",
+      "pack": "LS-001@2.4.0",
+      "title": "All print inside the safe area (at least 1.5 mm from the label edge)",
+      "kind": "check",
+      "check": "safe_area",
+      "basis": "company standard (legibility - MDR Annex I 23.1(a), 21 CFR 801.15)",
+      "status": "pass",
+      "severity": "major",
+      "message": "all print inside the safe area",
+      "evidence": []
+    },
+    {
+      "id": "LS-001-7.2",
+      "ref": "LS-001 7.2",
+      "pack": "LS-001@2.4.0",
+      "title": "No overlapping text, symbols or barcodes",
+      "kind": "check",
+      "check": "overlap",
+      "basis": "company standard (legibility - MDR Annex I 23.1(a), 21 CFR 801.15)",
+      "status": "pass",
+      "severity": "major",
+      "message": "no overlapping elements",
+      "evidence": []
+    },
+    {
+      "id": "LS-001-7.3",
+      "ref": "LS-001 7.3",
+      "pack": "LS-001@2.4.0",
+      "title": "Minimum type size - warnings, precautions and instructions 6 pt (Japanese 5.5 pt), other text 5 pt, label control / proof line 4.5 pt",
+      "kind": "check",
+      "check": "min_font",
+      "basis": "company standard (legibility - MDR Annex I 23.1(a), 21 CFR 801.15)",
+      "status": "pass",
+      "severity": "major",
+      "message": "type sizes: warnings / instructions >= 6 pt, Japanese 5.5 (smallest 7.20); other text >= 5 pt (smallest 7.20); label control >= 4.5 pt (smallest 5.00)",
+      "evidence": []
+    },
+    {
+      "id": "QMS-RC-003",
+      "ref": "ISO 14971 risk control RC-003",
+      "pack": "QMS-RMF@RMF-PF-PTCA-RX-REV-D",
+      "title": "Rated-burst-pressure warning on the shelf carton plus RBP value in the device characteristics",
+      "kind": "requirement",
+      "basis": "risk control",
+      "status": "fail",
+      "severity": "major",
+      "message": "RBP warning missing or altered for IT",
+      "evidence": [
+        {
+          "element": "warning_rbp",
+          "status": "fail",
+          "message": "RBP warning missing or altered for IT",
+          "bbox_pt": [
+            25.0,
+            67.6,
+            205.8,
+            131.8
+          ],
+          "data": {}
+        }
+      ]
+    },
+    {
+      "id": "EU-MDR-23.2e",
+      "ref": "MDR Annex I 23.2(e)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Indication that the device contains a medicinal substance or tissues/cells of human or animal origin",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "major",
+      "message": "PLM PF-PTCA-RX rev C: no medicinal substance and no tissues or cells (or derivatives) of human or animal origin.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.2f",
+      "ref": "MDR Annex I 23.2(f)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Information labelled in accordance with Section 10.4.5 (CMR / endocrine-disrupting substances)",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "major",
+      "message": "PLM material declaration: no CMR 1A/1B or endocrine-disrupting substance above 0.1 % w/w.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.2j",
+      "ref": "MDR Annex I 23.2(j)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Date of manufacture where no use-by date is given",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "major",
+      "message": "A use-by date is given (23.2(i)). The date of manufacture is still printed: on the sterile packaging (unit pouch) because 23.3(h) requires it, on box and shipper labels per company standard LS-001 4.8.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.2o",
+      "ref": "MDR Annex I 23.2(o)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Reprocessed single-use device indication",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "major",
+      "message": "Device is not a reprocessed single-use device.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.2p",
+      "ref": "MDR Annex I 23.2(p)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "The words 'custom-made device'",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "major",
+      "message": "Device is not custom-made.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.2r",
+      "ref": "MDR Annex I 23.2(r)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Substance-based devices - qualitative and quantitative composition",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "major",
+      "message": "Device is not composed of substances introduced into the body.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.2s",
+      "ref": "MDR Annex I 23.2(s)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Implantable devices - serial number or lot number",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "major",
+      "message": "Device is not implantable (transient use).",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.3a",
+      "ref": "MDR Annex I 23.3(a)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Sterile packaging - indication permitting the sterile packaging to be recognised as such",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "major",
+      "message": "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.3b",
+      "ref": "MDR Annex I 23.3(b)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Sterile packaging - declaration that the device is in a sterile condition",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "critical",
+      "message": "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.3c",
+      "ref": "MDR Annex I 23.3(c)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Sterile packaging - method of sterilisation",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "critical",
+      "message": "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.3d",
+      "ref": "MDR Annex I 23.3(d)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Sterile packaging - name and address of the manufacturer",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "critical",
+      "message": "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.3e",
+      "ref": "MDR Annex I 23.3(e)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Sterile packaging - description of the device",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "critical",
+      "message": "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.3f",
+      "ref": "MDR Annex I 23.3(f)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Sterile packaging - the words 'exclusively for clinical investigations'",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "major",
+      "message": "Device is CE-marked and placed on the market, not intended for clinical investigations (PLM); box and shipper are not the sterile packaging.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.3g",
+      "ref": "MDR Annex I 23.3(g)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Sterile packaging - the words 'custom-made device'",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "major",
+      "message": "Device is not custom-made (PLM); box and shipper are not the sterile packaging.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.3h",
+      "ref": "MDR Annex I 23.3(h)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Sterile packaging - month and year of manufacture",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "major",
+      "message": "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.3i",
+      "ref": "MDR Annex I 23.3(i)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Sterile packaging - time limit for using the device safely, at least year and month",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "critical",
+      "message": "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-23.3j",
+      "ref": "MDR Annex I 23.3(j)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Sterile packaging - instruction to check the IFU if the sterile packaging is damaged or unintentionally opened",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "major",
+      "message": "Not the sterile packaging: the sterile barrier system is the unit pouch (PLM packaging.UNIT); 23.3 applies to that label.",
+      "evidence": []
+    },
+    {
+      "id": "EU-MDR-ART13.3",
+      "ref": "MDR Art. 13(3)",
+      "pack": "EU-MDR@1.2.1",
+      "title": "Importer name, registered trade name and address on the device, its packaging or an accompanying document",
+      "kind": "requirement",
+      "basis": "regulation",
+      "status": "na",
+      "severity": "major",
+      "message": "Not printed by the manufacturer: the EU importer adds its own details (sticker on the box or an accompanying document, as Art. 13(3) allows) under the importer quality agreement recorded in RIM (EU.importer_labeling). Simplified for the PoC - to be confirmed by RA EU.",
+      "evidence": []
+    }
+  ],
+  "blind": "verifier inputs: artifact (PDF text layer + PNG pixels), master data, active rule packs",
+  "timing_ms": {
+    "load": 97.3,
+    "vision": 149.8,
+    "checks": 10.3,
+    "total": 257.3
+  }
+}

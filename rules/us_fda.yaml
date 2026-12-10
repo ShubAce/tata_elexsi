@@ -1,0 +1,54 @@
+# Rule pack (regulation as code): US FDA device labeling (21 CFR Part 801 / Part 830).
+pack_id: US-FDA
+title: 21 CFR Part 801 (labeling) and Part 830 (UDI) - label requirements
+version: 1.0.0
+effective_from: "2022-09-24"
+status: released
+owner: Regulatory Affairs US
+market: US
+source: 21 CFR 801.1, 801.5, 801.15, 801.18, 801.20, 801.40, 801.109; 21 CFR Part 830
+clauses:
+  - id: US-801.1
+    ref: 21 CFR 801.1(a)
+    title: Conspicuous name and place of business of the manufacturer, packer or distributor
+    requires: [manufacturer]
+    severity: critical
+  - id: US-801.109
+    ref: 21 CFR 801.109(b)(1)
+    title: Prescription device - "Rx only" (or "℞ only") statement
+    applies_if: "plm.prescription_device"
+    requires: [rx_only]
+    severity: critical
+  - id: US-801.5
+    ref: 21 CFR 801.5 / 801.109(c)
+    title: Adequate directions / information for use - reference to the instructions for use
+    requires: [ifu_reference]
+    severity: major
+  - id: US-801.20
+    ref: 21 CFR 801.20 and 801.40
+    title: UDI on the label and on every device package in plain-text and AIDC form
+    requires: [udi_carrier]
+    severity: critical
+  - id: US-801.40-PI
+    ref: 21 CFR 801.40 / 801.3 (production identifiers)
+    title: Production identifiers shown on the label (lot, use-by, manufacture date) are carried in the UDI
+    check: udi_pi_completeness
+    severity: critical
+  - id: US-830
+    ref: 21 CFR Part 830 (GUDID)
+    title: UDI-DI submitted to and published in GUDID
+    check: udi_database_record
+    params: {database: GUDID}
+    severity: major
+  - id: US-801.15
+    ref: 21 CFR 801.15(c)
+    title: Required label statements in the English language
+    requires: [language_coverage]
+    params: {languages: [en]}
+    severity: major
+  - id: US-801.18
+    ref: 21 CFR 801.18
+    title: Dates on the label in the format YYYY-MM-DD
+    check: date_format
+    params: {format: YYYY-MM-DD}
+    severity: major
